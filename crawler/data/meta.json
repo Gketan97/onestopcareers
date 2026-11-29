@@ -1,20 +1,20 @@
 {
   "v": 9,
-  "count": 425,
-  "updated_at": "2026-11-28T01:53:34.624Z",
+  "count": 423,
+  "updated_at": "2026-11-29T00:23:23.807Z",
   "sources": {
-    "greenhouse": 363,
-    "lever": 61,
-    "manual": 1
+    "manual": 1,
+    "greenhouse": 362,
+    "lever": 60
   },
   "cities": {
-    "Bengaluru": 282,
     "India": 14,
-    "Mumbai": 17,
+    "Bengaluru": 281,
+    "Mumbai": 16,
     "Hyderabad": 5,
     "Remote": 29,
     "Delhi NCR": 78
   },
-  "elapsed_s": 137.2,
+  "elapsed_s": 1,
   "mode": "INCREMENTAL"
 }
