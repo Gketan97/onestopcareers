@@ -1,10 +1,11 @@
 /**
- * JobScout India — Crawler v9
+ * JobScout India — Crawler v10
  * ============================
  * Reads company list from config/companies.json — no hardcoded arrays.
  * Writes data/jobs.json, data/meta.json, data/state.json.
  *
  * Run modes:
+ *   node crawler.js --diagnose   → Check every company and write data/diagnosis.json; changes no data
  *   node crawler.js              → Full run (respects 24h cooldown per company)
  *   node crawler.js --force      → Force full re-scrape of all companies
  *   node crawler.js --new-only   → Only scrape companies not yet in state.json
@@ -58,13 +59,63 @@
  *   L5 — Source is 100% India (SR/EF/WD/AZ)   → KEEP
  */
 
-import fetch from 'node-fetch';
+import nodeFetch from 'node-fetch';
 import fs from 'fs';
 import path from 'path';
+import { pathToFileURL } from 'url';
+
+// Network access goes through httpFetch so tests can substitute recorded responses.
+let httpFetch = nodeFetch;
+export function __setFetch(fn) { httpFetch = fn; }
 
 // ── ARGS ──────────────────────────────────────────────────────────────────────
-const FORCE    = process.argv.includes('--force');
+const DIAGNOSE = process.argv.includes('--diagnose');
+// Diagnose mode checks every company (ignoring the 23h cooldown) and writes a report,
+// without changing jobs.json, meta.json or state.json.
+const FORCE    = process.argv.includes('--force') || DIAGNOSE;
 const NEW_ONLY = process.argv.includes('--new-only');
+
+// ── DIAGNOSTICS ───────────────────────────────────────────────────────────────
+// Every company scrape records what actually happened, so "no jobs" can be told
+// apart from "broken": HTTP status of each request, network errors, and how many
+// postings the platform returned before the India filter.
+let current = null;
+export function beginDiag() {
+  current = { requests: 0, http: [], errors: [], received: 0 };
+  return current;
+}
+export function endDiag() {
+  const d = current;
+  current = null;
+  return d;
+}
+function noteHttp(status) {
+  if (current) { current.requests += 1; current.http.push(status); }
+}
+function noteError(message) {
+  if (current) current.errors.push(message);
+}
+/** Call with the number of postings a platform returned, before any filtering. */
+function noteReceived(n) {
+  if (current) current.received += n;
+}
+
+/**
+ * ok        — India jobs found
+ * filtered  — the platform returned jobs, but none are in India
+ * empty     — the platform answered, with no jobs at all
+ * error     — the request failed (bad company ID, moved board, broken connector, network)
+ */
+export function classifyOutcome(diag, kept) {
+  if (kept > 0) return { status: 'ok', reason: null };
+  // A 429 ("too many requests") followed by a successful retry is not a failure.
+  const httpFail = diag.http.find(s => s >= 400 && s !== 429);
+  if (httpFail) return { status: 'error', reason: `HTTP ${httpFail}` };
+  if (diag.http.length && diag.http.every(s => s === 429)) return { status: 'error', reason: 'rate limited (HTTP 429)' };
+  if (diag.errors.length && diag.http.length === 0) return { status: 'error', reason: diag.errors[0] };
+  if (diag.received > 0) return { status: 'filtered', reason: `${diag.received} jobs, none in India` };
+  return { status: 'empty', reason: null };
+}
 
 // ── SECRETS ───────────────────────────────────────────────────────────────────
 const ADZUNA_ID   = process.env.ADZUNA_APP_ID  || '';
@@ -121,15 +172,19 @@ function shouldScrape(state, method, slug, ttlMs = SCRAPE_TTL_MS) {
   return age > ttlMs;                                       // Re-scrape if stale
 }
 
-function recordState(state, method, slug, count, error = null) {
+function recordState(state, method, slug, count, error = null, outcome = null) {
   const key = stateKey(method, slug);
   const prev = state.companies[key] || {};
-  const consecutive_errors = error ? (prev.consecutive_errors || 0) + 1 : 0;
+  const status = outcome?.status || (error ? 'error' : count === 0 ? 'empty' : 'ok');
+  const reason = error || outcome?.reason || null;
+  const consecutive_errors = status === 'error' ? (prev.consecutive_errors || 0) + 1 : 0;
   state.companies[key] = {
     last_scraped: new Date().toISOString(),
     last_count: count,
-    status: error ? 'error' : count === 0 ? 'empty' : 'ok',
-    error: error || null,
+    status,
+    error: status === 'error' ? reason : null,
+    note: status === 'filtered' ? reason : undefined,
+    received: outcome?.received,
     consecutive_errors,
   };
   if (consecutive_errors === CONSECUTIVE_ERROR_WARN_THRESHOLD) {
@@ -233,7 +288,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function fetchJSON(url, options = {}, retries = 3) {
   for (let i = 0; i < retries; i++) {
     try {
-      const r = await fetch(url, {
+      const r = await httpFetch(url, {
         headers: {
           'User-Agent': 'JobScout/9.0 (github.com/Gketan97/onestopcareers)',
           ...options.headers,
@@ -241,6 +296,7 @@ async function fetchJSON(url, options = {}, retries = 3) {
         signal: AbortSignal.timeout(15000),
         ...options,
       });
+      noteHttp(r.status);
       if (r.status === 429) {
         const wait = 2 ** i * 2000;
         console.log(`  ⏳ Rate limited on ${url.split('?')[0]}, waiting ${wait/1000}s...`);
@@ -253,6 +309,7 @@ async function fetchJSON(url, options = {}, retries = 3) {
       }
       return await r.json();
     } catch (e) {
+      noteError(e.message);
       console.log(`  ✗ Fetch error (attempt ${i + 1}): ${e.message}`);
       if (i < retries - 1) await sleep(2 ** i * 1000);
     }
@@ -264,7 +321,7 @@ async function fetchJSON(url, options = {}, retries = 3) {
 async function postJSON(url, body, retries = 3) {
   for (let i = 0; i < retries; i++) {
     try {
-      const r = await fetch(url, {
+      const r = await httpFetch(url, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -274,6 +331,7 @@ async function postJSON(url, body, retries = 3) {
         body: JSON.stringify(body),
         signal: AbortSignal.timeout(15000),
       });
+      noteHttp(r.status);
       if (r.status === 429) {
         await sleep(2 ** i * 2000);
         continue;
@@ -284,6 +342,7 @@ async function postJSON(url, body, retries = 3) {
       }
       return await r.json();
     } catch (e) {
+      noteError(e.message);
       console.log(`  ✗ POST error (attempt ${i + 1}): ${e.message}`);
       if (i < retries - 1) await sleep(2 ** i * 1000);
     }
@@ -323,6 +382,7 @@ function hashStr(s) {
 async function fetchGreenhouse(co) {
   const d = await fetchJSON(`https://boards-api.greenhouse.io/v1/boards/${co.s}/jobs?content=false`);
   if (!d) return [];
+  noteReceived((d.jobs || []).length);
   const jobs = [];
   for (const j of (d.jobs || [])) {
     const loc = j.location?.name || '';
@@ -347,6 +407,7 @@ async function fetchGreenhouse(co) {
 async function fetchLever(co) {
   const d = await fetchJSON(`https://api.lever.co/v0/postings/${co.s}?mode=json`);
   if (!d || !Array.isArray(d)) return [];
+  noteReceived(d.length);
   const jobs = [];
   for (const j of d) {
     const loc = j.categories?.location || j.workplaceType || '';
@@ -368,23 +429,42 @@ async function fetchLever(co) {
   return jobs;
 }
 
+/**
+ * Ashby public posting API — https://developers.ashbyhq.com/docs/public-job-posting-api
+ * GET api.ashbyhq.com/posting-api/job-board/{board} returns { apiVersion, jobs: [...] } in one
+ * response (no paging). Each job has title, location, secondaryLocations, department, team,
+ * isListed, isRemote, publishedAt and jobUrl.
+ * (Before v10 this read `jobPostings` / `locationName` / `publishedDate`, which the API does not
+ * return — so every Ashby company came back empty.)
+ */
+export function ashbyLocations(j) {
+  const extra = (j.secondaryLocations || []).map(l => (typeof l === 'string' ? l : l?.location)).filter(Boolean);
+  return [j.location, ...extra].filter(Boolean);
+}
+
 async function fetchAshby(co) {
   const d = await fetchJSON(`https://api.ashbyhq.com/posting-api/job-board/${co.s}`);
   if (!d) return [];
+  const list = (d.jobs || []).filter(j => j.isListed !== false);
+  noteReceived(list.length);
   const jobs = [];
-  for (const j of (d.jobPostings || [])) {
-    const loc = j.locationName || '';
-    if (classifyIndia(loc, co.t, 'ashby') === 'skip') continue;
+  for (const j of list) {
+    // A role listed in several places counts as India if any of its locations is in India.
+    const locs = ashbyLocations(j);
+    const loc = locs.find(l => classifyIndia(l, co.t, 'ashby') !== 'skip')
+      ?? (locs.length === 0 && classifyIndia('', co.t, 'ashby') !== 'skip' ? '' : null);
+    if (loc === null || loc === undefined) continue;
     jobs.push(makeJob({
       id:        `ab-${j.id}`,
       title:     j.title,
       company:   co.n,
       location:  loc,
-      dept:      j.departmentName || '',
+      mode:      j.isRemote ? 'remote' : undefined,
+      dept:      j.department || j.team || '',
       url:       j.jobUrl || `https://jobs.ashbyhq.com/${co.s}/${j.id}`,
       color:     co.c,
       tier:      co.t,
-      posted_at: j.publishedDate ? j.publishedDate.slice(0, 10) : '',
+      posted_at: j.publishedAt ? String(j.publishedAt).slice(0, 10) : '',
       src:       'ashby',
     }));
   }
@@ -392,69 +472,96 @@ async function fetchAshby(co) {
   return jobs;
 }
 
+/**
+ * Workable public widget API — GET apply.workable.com/api/v1/widget/accounts/{account}
+ * returns { name, jobs: [...] } in one response. Each job has title, shortcode, department,
+ * city/state/country and locations[], published_on, url and shortlink.
+ * (Before v10 this sent GET to /api/v3/accounts/{account}/jobs, which only accepts POST —
+ * so every Workable company came back empty.)
+ */
+export function workableLocations(j) {
+  const fromList = (j.locations || [])
+    .filter(l => !l.hidden)
+    .map(l => [l.city, l.region, l.country].filter(Boolean).join(', '));
+  const single = [j.city, j.state, j.country].filter(Boolean).join(', ');
+  return [...fromList, single].filter(Boolean);
+}
+
 async function fetchWorkable(co) {
+  const d = await fetchJSON(`https://apply.workable.com/api/v1/widget/accounts/${co.s}`);
+  if (!d) return [];
+  const list = d.jobs || [];
+  noteReceived(list.length);
   const jobs = [];
-  let offset = 0;
-  while (true) {
-    const d = await fetchJSON(
-      `https://apply.workable.com/api/v3/accounts/${co.s}/jobs?limit=50&offset=${offset}`
-    );
-    if (!d?.results?.length) break;
-    for (const j of d.results) {
-      const loc = j.location?.city
-        ? `${j.location.city}, ${j.location.country || ''}`
-        : '';
-      if (classifyIndia(loc, co.t, 'workable') === 'skip') continue;
-      jobs.push(makeJob({
-        id:        `wk-${j.shortcode || j.id}`,
-        title:     j.title,
-        company:   co.n,
-        location:  loc,
-        dept:      j.department || '',
-        url:       `https://apply.workable.com/${co.s}/j/${j.shortcode || j.id}`,
-        color:     co.c,
-        tier:      co.t,
-        posted_at: j.published_on ? j.published_on.slice(0, 10) : '',
-        src:       'workable',
-      }));
-    }
-    if (!d.next) break;
-    offset += 50;
-    await sleep(500);
+  for (const j of list) {
+    const loc = workableLocations(j).find(l => classifyIndia(l, co.t, 'workable') !== 'skip');
+    if (loc === undefined) continue;
+    jobs.push(makeJob({
+      id:        `wk-${j.shortcode || j.code || hashStr(co.n + j.title)}`,
+      title:     j.title,
+      company:   co.n,
+      location:  loc,
+      mode:      j.telecommuting ? 'remote' : undefined,
+      dept:      j.department || '',
+      url:       j.url || j.shortlink || `https://apply.workable.com/${co.s}/j/${j.shortcode}`,
+      color:     co.c,
+      tier:      co.t,
+      posted_at: (j.published_on || j.created_at || '').slice(0, 10),
+      src:       'workable',
+    }));
   }
+  await sleep(300);
   return jobs;
 }
 
-async function fetchSmartRecruiters(co) {
-  const jobs = [];
+/**
+ * SmartRecruiters public Posting API. We ask for India postings with country=in; if a company's
+ * board returns nothing that way, we fetch all postings once and keep those whose location
+ * country is India — so a filter mismatch can't silently empty a company.
+ */
+async function fetchSmartRecruitersPages(co, countryFilter) {
+  const out = [];
   let offset = 0;
   while (true) {
+    const q = countryFilter ? `country=${countryFilter}&` : '';
     const d = await fetchJSON(
-      `https://api.smartrecruiters.com/v1/companies/${co.s}/postings?country=IN&limit=100&offset=${offset}&status=PUBLISHED`
+      `https://api.smartrecruiters.com/v1/companies/${co.s}/postings?${q}limit=100&offset=${offset}`
     );
     if (!d?.content?.length) break;
-    for (const j of d.content) {
-      const city = j.location?.city || '';
-      jobs.push(makeJob({
-        id:        `sr-${j.id}`,
-        title:     j.name,
-        company:   co.n,
-        location:  city ? `${city}, India` : 'India',
-        dept:      j.department?.label || '',
-        url:       j.ref || '',
-        color:     co.c,
-        tier:      co.t,
-        posted_at: j.releasedDate ? j.releasedDate.slice(0, 10) : '',
-        src:       'smartrecruiters',
-      }));
-    }
-    // Guard: totalFound may be missing
-    const total = d.totalFound ?? d.totalElements ?? (d.content.length < 100 ? offset + d.content.length : offset + 200);
+    out.push(...d.content);
+    const total = d.totalFound ?? d.totalElements ?? offset + d.content.length;
     offset += 100;
     if (offset >= total || d.content.length < 100) break;
     await sleep(500);
   }
-  return jobs;
+  return out;
+}
+
+async function fetchSmartRecruiters(co) {
+  let postings = await fetchSmartRecruitersPages(co, 'in');
+  if (postings.length === 0) {
+    const all = await fetchSmartRecruitersPages(co, null);
+    noteReceived(all.length);
+    postings = all.filter(j => String(j.location?.country || '').toLowerCase() === 'in');
+  } else {
+    noteReceived(postings.length);
+  }
+  return postings.map(j => {
+    const city = j.location?.city || '';
+    return makeJob({
+      id:        `sr-${j.id}`,
+      title:     j.name,
+      company:   co.n,
+      location:  city ? `${city}, India` : 'India',
+      mode:      j.location?.remote ? 'remote' : undefined,
+      dept:      j.department?.label || '',
+      url:       j.ref || `https://jobs.smartrecruiters.com/${co.s}/${j.id}`,
+      color:     co.c,
+      tier:      co.t,
+      posted_at: j.releasedDate ? String(j.releasedDate).slice(0, 10) : '',
+      src:       'smartrecruiters',
+    });
+  });
 }
 
 async function fetchEightfold(co) {
@@ -466,6 +573,7 @@ async function fetchEightfold(co) {
     const url = `https://${co.host}/api/apply/v2/jobs?domain=${co.tenant}&location=India&count=10${cursor ? `&cursor=${cursor}` : ''}`;
     const d = await fetchJSON(url);
     if (!d?.positions?.length) break;
+    noteReceived(d.positions.length);
     for (const j of d.positions) {
       jobs.push(makeJob({
         id:        `ef-${j.id}`,
@@ -493,133 +601,124 @@ async function fetchEightfold(co) {
 }
 
 /**
- * Workday — POST-based API used by Target India, Walmart, SAP etc.
- * Pattern: POST to https://{tenant}.wd5.myworkdayjobs.com/wday/cxs/{tenant}/{board}/jobs
- * Body: { limit: 20, offset: 0, searchText: "", appliedFacets: { "locations": ["India"] } }
+ * Workday career sites (Target India, Walmart, SAP…).
+ * POST {api_base} where api_base looks like
+ *   https://{tenant}.wd{N}.myworkdayjobs.com/wday/cxs/{tenant}/{site}/jobs
+ * Body: { limit, offset, searchText, appliedFacets }.
  *
- * The locationFacetKey may vary by tenant — we try both "locations" and "primaryLocation".
- * We paginate until total is exhausted.
+ * v10 fixes:
+ *  - postedOn is text ("Posted Today", "Posted 3 Days Ago", "Posted 30+ Days Ago"), not a date.
+ *    Passing it to new Date() threw "Invalid time value" and failed the whole company.
+ *  - Location filters use internal IDs, not "India". We read the facets Workday returns on the
+ *    first page and pick the one whose label is India.
+ *  - Job links are built from the board's own host and site name, not a hard-coded wd5 host.
  */
+export function parseWorkdayPosted(text, now = new Date()) {
+  if (!text) return '';
+  const t = String(text).toLowerCase();
+  const day = new Date(now);
+  if (t.includes('today')) return day.toISOString().slice(0, 10);
+  if (t.includes('yesterday')) {
+    day.setUTCDate(day.getUTCDate() - 1);
+    return day.toISOString().slice(0, 10);
+  }
+  const m = t.match(/(\d+)\+?\s*days?/);
+  if (m) {
+    day.setUTCDate(day.getUTCDate() - Number(m[1]));
+    return day.toISOString().slice(0, 10);
+  }
+  const parsed = Date.parse(text);
+  return Number.isNaN(parsed) ? '' : new Date(parsed).toISOString().slice(0, 10);
+}
+
+/** Find the facet value for India: an exact "India" label first, then a country-level facet. */
+export function findIndiaFacet(facets) {
+  const found = [];
+  const walk = (list, param) => {
+    for (const f of list || []) {
+      const p = f.facetParameter || param;
+      if (f.descriptor && f.id && /\bindia\b/i.test(f.descriptor)) {
+        found.push({ field: p, id: f.id, label: f.descriptor });
+      }
+      if (f.values) walk(f.values, p);
+    }
+  };
+  walk(facets, null);
+  return (
+    found.find(f => f.label.trim().toLowerCase() === 'india') ||
+    found.find(f => /country/i.test(f.field || '')) ||
+    found[0] ||
+    null
+  );
+}
+
+/** https://{host}/wday/cxs/{tenant}/{site}/jobs → { origin, site } for public job links. */
+export function workdayBoard(apiBase) {
+  try {
+    const u = new URL(apiBase);
+    const m = u.pathname.match(/\/wday\/cxs\/[^/]+\/([^/]+)\/jobs/);
+    return { origin: u.origin, site: m ? m[1] : '' };
+  } catch {
+    return { origin: '', site: '' };
+  }
+}
+
+export function workdayJobUrl(apiBase, externalPath) {
+  if (!externalPath) return '';
+  if (externalPath.startsWith('http')) return externalPath;
+  const { origin, site } = workdayBoard(apiBase);
+  return `${origin}${site ? `/${site}` : ''}${externalPath}`;
+}
+
 async function fetchWorkday(co) {
-  const jobs = [];
   const base = co.api_base;
   if (!base) {
     console.log(`  ⚠️  No api_base for Workday company ${co.n}`);
+    noteError('missing api_base in companies.json');
     return [];
   }
-
   const PAGE_SIZE = 20;
+  const toJob = (j) => makeJob({
+    id:        `wd-${hashStr(co.n + j.title + (j.externalPath || ''))}`,
+    title:     j.title,
+    company:   co.n,
+    location:  j.locationsText || j.primaryLocation || 'India',
+    dept:      j.jobFunctionSummary || '',
+    url:       workdayJobUrl(base, j.externalPath),
+    color:     co.c,
+    tier:      co.t,
+    posted_at: parseWorkdayPosted(j.postedOn),
+    src:       'workday',
+  });
+
+  // First page, unfiltered: tells us the total and the available location facets.
+  const first = await postJSON(base, { limit: PAGE_SIZE, offset: 0, searchText: '', appliedFacets: {} });
+  if (!first) return [];
+  const india = co.notes?.includes('India-specific') ? null : findIndiaFacet(first.facets);
+  const facets = india ? { [india.field]: [india.id] } : {};
+  const keep = (j) =>
+    india || co.notes?.includes('India-specific') ||
+    classifyIndia(j.locationsText || j.primaryLocation || '', co.t, 'workday') !== 'skip';
+
+  const jobs = [];
+  let page = first;
   let offset = 0;
-  let total = null;
-
-  // Try "India" as location facet value — Workday uses internal codes, try common ones
-  const locationKeys = ['India', 'IND', 'IN'];
-  const facetFields  = ['locations', 'primaryLocation', 'locationCountry'];
-
-  // We'll try each combo until we get results
-  let workingFacet = null;
-  let workingKey   = null;
-
-  outer:
-  for (const field of facetFields) {
-    for (const key of locationKeys) {
-      const body = {
-        limit: PAGE_SIZE,
-        offset: 0,
-        searchText: '',
-        appliedFacets: { [field]: [key] },
-      };
-      const d = await postJSON(base, body);
-      if (d?.jobPostings?.length || d?.total > 0) {
-        workingFacet = field;
-        workingKey   = key;
-        total = d.total || d.jobPostings?.length || 0;
-        // Process this first page
-        for (const j of (d.jobPostings || [])) {
-          jobs.push(makeJob({
-            id:        `wd-${hashStr(co.n + j.title + j.externalPath)}`,
-            title:     j.title,
-            company:   co.n,
-            location:  j.locationsText || j.primaryLocation || 'India',
-            dept:      j.jobFunctionSummary || '',
-            url:       j.externalPath
-              ? (j.externalPath.startsWith('http') ? j.externalPath : `https://${co.tenant}.wd5.myworkdayjobs.com${j.externalPath}`)
-              : '',
-            color:     co.c,
-            tier:      co.t,
-            posted_at: j.postedOn ? new Date(j.postedOn).toISOString().slice(0, 10) : '',
-            src:       'workday',
-          }));
-        }
-        offset = PAGE_SIZE;
-        break outer;
-      }
-      await sleep(300);
-    }
+  if (india) {
+    page = await postJSON(base, { limit: PAGE_SIZE, offset: 0, searchText: '', appliedFacets: facets });
+    if (!page) return [];
   }
-
-  // If no facet worked, try no location filter (get all, then accept all as India since it's company's India board)
-  if (!workingFacet && jobs.length === 0) {
-    const body = { limit: PAGE_SIZE, offset: 0, searchText: '' };
-    const d = await postJSON(base, body);
-    if (d?.jobPostings?.length) {
-      total = d.total || d.jobPostings.length;
-      workingFacet = null; // signal: no location filter
-      for (const j of (d.jobPostings || [])) {
-        const loc = j.locationsText || j.primaryLocation || '';
-        // For India-specific boards (like Target India), accept all
-        if (co.notes?.includes('India-specific') || classifyIndia(loc, co.t, 'workday') !== 'skip') {
-          jobs.push(makeJob({
-            id:        `wd-${hashStr(co.n + j.title + (j.externalPath||''))}`,
-            title:     j.title,
-            company:   co.n,
-            location:  loc || 'India',
-            dept:      j.jobFunctionSummary || '',
-            url:       j.externalPath
-              ? (j.externalPath.startsWith('http') ? j.externalPath : `https://${co.tenant}.wd5.myworkdayjobs.com${j.externalPath}`)
-              : '',
-            color:     co.c,
-            tier:      co.t,
-            posted_at: j.postedOn ? new Date(j.postedOn).toISOString().slice(0, 10) : '',
-            src:       'workday',
-          }));
-        }
-      }
-      offset = PAGE_SIZE;
-    }
-  }
-
-  // Paginate remaining pages
-  while (offset < (total || 0)) {
-    const body = workingFacet
-      ? { limit: PAGE_SIZE, offset, searchText: '', appliedFacets: { [workingFacet]: [workingKey] } }
-      : { limit: PAGE_SIZE, offset, searchText: '' };
-    const d = await postJSON(base, body);
-    if (!d?.jobPostings?.length) break;
-    for (const j of (d.jobPostings || [])) {
-      const loc = j.locationsText || j.primaryLocation || '';
-      if (!workingFacet && classifyIndia(loc, co.t, 'workday') === 'skip') continue;
-      jobs.push(makeJob({
-        id:        `wd-${hashStr(co.n + j.title + (j.externalPath||''))}`,
-        title:     j.title,
-        company:   co.n,
-        location:  loc || 'India',
-        dept:      j.jobFunctionSummary || '',
-        url:       j.externalPath
-          ? (j.externalPath.startsWith('http') ? j.externalPath : `https://${co.tenant}.wd5.myworkdayjobs.com${j.externalPath}`)
-          : '',
-        color:     co.c,
-        tier:      co.t,
-        posted_at: j.postedOn ? new Date(j.postedOn).toISOString().slice(0, 10) : '',
-        src:       'workday',
-      }));
-    }
-    total = d.total || total; // update total in case it changed
+  let total = page.total || 0;
+  while (true) {
+    const list = page.jobPostings || [];
+    noteReceived(list.length);
+    for (const j of list) if (keep(j)) jobs.push(toJob(j));
     offset += PAGE_SIZE;
-    if (d.jobPostings.length < PAGE_SIZE) break; // last page
+    if (list.length < PAGE_SIZE || offset >= total) break;
     await sleep(500);
+    page = await postJSON(base, { limit: PAGE_SIZE, offset, searchText: '', appliedFacets: facets });
+    if (!page) break;
+    total = page.total || total;
   }
-
   return jobs;
 }
 
@@ -743,7 +842,7 @@ async function fetchJSearch(query) {
   const jobs = [];
   try {
     const url = `https://api.openwebninja.com/jsearch/search-v2?query=${encodeURIComponent(query)}&country=in`;
-    const r = await fetch(url, {
+    const r = await httpFetch(url, {
       headers: { 'x-api-key': JSEARCH_KEY },
       signal: AbortSignal.timeout(15000),
     });
@@ -785,6 +884,7 @@ async function scrapeCompany(method, co, state) {
     return null; // null = use cached jobs
   }
 
+  beginDiag();
   try {
     let jobs;
     if      (method === 'greenhouse')     jobs = await fetchGreenhouse(co);
@@ -801,15 +901,84 @@ async function scrapeCompany(method, co, state) {
     }
 
     const count = jobs.length;
-    console.log(`  ✓  ${co.n} — ${count} India jobs`);
-    recordState(state, method, slug, count);
+    const diag = endDiag();
+    const outcome = { ...classifyOutcome(diag, count), received: diag.received };
+    const icon = { ok: '✓', filtered: '·', empty: '○', error: '✗' }[outcome.status];
+    console.log(`  ${icon}  ${co.n} — ${outcome.status}: ${count} India jobs${outcome.reason ? ` (${outcome.reason})` : ''}`);
+    recordState(state, method, slug, count, null, outcome);
+    RUN.push({ method, company: co.n, slug, ...outcome, jobs: count });
+    // A failed request must not wipe this company's jobs off the site: keep its cached jobs
+    // (they still age out after 30 days if the problem persists).
+    if (outcome.status === 'error') return null;
     return jobs;
 
   } catch (e) {
+    endDiag();
     console.log(`  ✗  ${co.n} — error: ${e.message}`);
     recordState(state, method, slug, 0, e.message);
-    return [];
+    RUN.push({ method, company: co.n, slug, status: 'error', reason: e.message, received: 0, jobs: 0 });
+    return null;
   }
+}
+
+// ── RUN REPORT ────────────────────────────────────────────────────────────────
+// One entry per company scraped this run (cached companies are not re-checked).
+export const RUN = [];
+
+/** Per-source counts of each outcome, plus the companies behind every non-ok outcome. */
+export function summarise(run) {
+  const bySource = {};
+  for (const r of run) {
+    const s = (bySource[r.method] ??= { companies: 0, ok: 0, filtered: 0, empty: 0, error: 0, jobs: 0, received: 0, problems: [] });
+    s.companies += 1;
+    s[r.status] += 1;
+    s.jobs += r.jobs;
+    s.received += r.received || 0;
+    if (r.status !== 'ok') s.problems.push({ company: r.company, slug: r.slug, status: r.status, reason: r.reason });
+  }
+  return bySource;
+}
+
+/**
+ * A run is unhealthy (and the workflow fails, so GitHub emails the owner) when a whole
+ * platform fails, or the job count collapses — instead of quietly publishing fewer jobs.
+ */
+export function assessHealth(bySource, total, previousTotal) {
+  const problems = [];
+  for (const [method, s] of Object.entries(bySource)) {
+    if (s.companies >= 3 && s.error === s.companies) problems.push(`All ${s.companies} ${method} companies failed`);
+  }
+  // A collapse also means we keep publishing the last good feed rather than this one.
+  let protect = false;
+  if (total === 0) { problems.push('No jobs at all'); protect = true; }
+  else if (previousTotal >= 50 && total < previousTotal * 0.5) {
+    problems.push(`Job count fell from ${previousTotal} to ${total}`);
+    protect = true;
+  }
+  return { healthy: problems.length === 0, protect, problems };
+}
+
+/** Markdown for the GitHub Actions run page. */
+export function reportMarkdown(title, bySource, health) {
+  const lines = [`## ${title}`, ''];
+  if (health) lines.push(health.healthy ? '**Healthy.**' : `**Unhealthy:** ${health.problems.join('; ')}`, '');
+  lines.push('| Source | Companies | ✓ OK | · No India jobs | ○ Empty | ✗ Error | India jobs | All jobs seen |');
+  lines.push('| --- | --- | --- | --- | --- | --- | --- | --- |');
+  for (const [m, s] of Object.entries(bySource)) {
+    lines.push(`| ${m} | ${s.companies} | ${s.ok} | ${s.filtered} | ${s.empty} | ${s.error} | ${s.jobs} | ${s.received} |`);
+  }
+  for (const [m, s] of Object.entries(bySource)) {
+    const errs = s.problems.filter(p => p.status === 'error' || p.status === 'empty');
+    if (!errs.length) continue;
+    lines.push('', `### ${m}: empty or failing (${errs.length})`, '');
+    for (const p of errs.slice(0, 40)) lines.push(`- ${p.company} (\`${p.slug}\`): ${p.status}${p.reason ? ` — ${p.reason}` : ''}`);
+    if (errs.length > 40) lines.push(`- …and ${errs.length - 40} more (see diagnosis.json)`);
+  }
+  return lines.join('\n') + '\n';
+}
+
+function writeStepSummary(markdown) {
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, markdown);
 }
 
 // ── DEDUP ─────────────────────────────────────────────────────────────────────
@@ -866,7 +1035,7 @@ async function fetchGoogleSheet() {
   if (!GSHEET_CSV_URL) { console.log('  ⚠️  GSHEET_CSV_URL not set — skipping'); return []; }
   console.log('  ↳ Fetching Google Sheet...');
   try {
-    const r = await fetch(GSHEET_CSV_URL, {
+    const r = await httpFetch(GSHEET_CSV_URL, {
       headers: { 'User-Agent': 'JobScout/9.0' },
       signal: AbortSignal.timeout(15000),
     });
@@ -902,7 +1071,7 @@ async function fetchGoogleSheet() {
 
 // ── MAIN ──────────────────────────────────────────────────────────────────────
 async function main() {
-  const mode = FORCE ? 'FORCE' : NEW_ONLY ? 'NEW-ONLY' : 'INCREMENTAL';
+  const mode = DIAGNOSE ? 'DIAGNOSE' : FORCE ? 'FORCE' : NEW_ONLY ? 'NEW-ONLY' : 'INCREMENTAL';
   console.log(`\n🚀 JobScout Crawler v9 — mode: ${mode}`);
   console.log(`   ${new Date().toISOString()}\n`);
 
@@ -911,7 +1080,8 @@ async function main() {
 
   // Load existing jobs.json so we can merge when skipping companies
   let existingJobs = [];
-  if (!FORCE) {
+  // Always loaded (even with --force): companies that error keep their previous jobs.
+  {
     try {
       const existing = JSON.parse(fs.readFileSync(JOBS_F, 'utf8'));
       existingJobs = existing.jobs || [];
@@ -1043,6 +1213,21 @@ async function main() {
 
 
 
+  // Diagnose mode: report what every company returned, then stop without changing any data.
+  if (DIAGNOSE) {
+    const bySource = summarise(RUN);
+    const dataDir = path.join(ROOT, 'data');
+    if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
+    fs.writeFileSync(path.join(dataDir, 'diagnosis.json'), JSON.stringify({
+      at: new Date().toISOString(), bySource, companies: RUN,
+    }, null, 2));
+    const md = reportMarkdown('Crawler diagnosis', bySource, null);
+    writeStepSummary(md);
+    console.log('\n' + md);
+    console.log('🩺 Diagnosis written to data/diagnosis.json — jobs.json, meta.json and state.json were not changed.\n');
+    return;
+  }
+
   // Google Sheet manual jobs
   console.log('\n── GOOGLE SHEET ──');
   const sheetJobs = await fetchGoogleSheet();
@@ -1086,18 +1271,33 @@ async function main() {
   console.log(`Sources:`, sources);
   console.log(`Cities:`, cities);
 
+  // Run health: fail loudly instead of quietly publishing fewer jobs.
+  const previousTotal = state.last_run_count || 0;
+  const bySource = summarise(RUN);
+  const health = assessHealth(bySource, fresh.length, previousTotal);
+  if (!fs.existsSync(path.join(ROOT, 'data'))) fs.mkdirSync(path.join(ROOT, 'data'), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, 'data', 'run-report.json'), JSON.stringify({
+    at: new Date().toISOString(), mode, count: fresh.length, previous: previousTotal, ...health, bySource,
+  }, null, 2));
+  writeStepSummary(reportMarkdown(`Crawler run — ${fresh.length} jobs`, bySource, health));
+  if (!health.healthy) console.log(`\n🚨 Unhealthy run: ${health.problems.join('; ')}`);
+
+  if (health.protect) {
+    console.log('🛡  Keeping the last published jobs.json and meta.json — this run looks broken.');
+  }
+
   // Write output
   const dataDir = path.join(ROOT, 'data');
   if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
 
-  fs.writeFileSync(JOBS_F, JSON.stringify({
+  if (!health.protect) fs.writeFileSync(JOBS_F, JSON.stringify({
     v: 9,
     count: fresh.length,
     updated_at: new Date().toISOString(),
     jobs: fresh,
   }));
 
-  fs.writeFileSync(META_F, JSON.stringify({
+  if (!health.protect) fs.writeFileSync(META_F, JSON.stringify({
     v: 9,
     count: fresh.length,
     updated_at: new Date().toISOString(),
@@ -1109,10 +1309,20 @@ async function main() {
 
   // Update + save state
   state.last_full_run  = FORCE || !NEW_ONLY ? new Date().toISOString() : state.last_full_run;
-  state.last_run_count = fresh.length;
+  if (!health.protect) state.last_run_count = fresh.length;
   saveState(state);
 
-  console.log('\n✅ Done — wrote data/jobs.json, data/meta.json, data/state.json\n');
+  console.log(health.protect
+    ? '\n⚠️  Done — kept the previous jobs.json and meta.json; wrote state.json and run-report.json\n'
+    : '\n✅ Done — wrote data/jobs.json, data/meta.json, data/state.json, data/run-report.json\n');
 }
 
-main().catch(e => { console.error('Fatal:', e); process.exit(1); });
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch(e => { console.error('Fatal:', e); process.exit(1); });
+}
+
+export {
+  classifyIndia, detectFn, detectSeniority, makeJob, dedup, fetchJSON,
+  fetchGreenhouse, fetchLever, fetchAshby, fetchWorkable, fetchSmartRecruiters, fetchEightfold, fetchWorkday,
+  scrapeCompany, recordState, main,
+};

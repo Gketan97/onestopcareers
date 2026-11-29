@@ -7,7 +7,8 @@ on:
   push:
     paths:
       - 'crawler/config/companies.json'
-  # Manual trigger — choose full or new-only
+  # Manual trigger — choose a mode. "diagnose" checks every company and reports what each
+  # returned, without changing any data (see the run's Summary page for the report).
   workflow_dispatch:
     inputs:
       mode:
@@ -19,6 +20,7 @@ on:
           - incremental
           - force
           - new-only
+          - diagnose
 jobs:
   crawl:
     name: Crawl jobs
@@ -45,12 +47,15 @@ jobs:
           node-version: '20'
       - name: Install dependencies
         run: npm install
+      # Broken crawler code must never publish: tests run before every crawl.
+      - name: Run crawler tests
+        run: npm test
       - name: Determine run mode
         id: mode
         run: |
           # Manual dispatch — use selected mode
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "args=${{ inputs.mode == 'force' && '--force' || inputs.mode == 'new-only' && '--new-only' || '' }}" >> $GITHUB_OUTPUT
+            echo "args=${{ inputs.mode == 'force' && '--force' || inputs.mode == 'new-only' && '--new-only' || inputs.mode == 'diagnose' && '--diagnose' || '' }}" >> $GITHUB_OUTPUT
             echo "label=${{ inputs.mode }}" >> $GITHUB_OUTPUT
           # Push to companies.json — only scrape new companies
           elif [ "${{ github.event_name }}" = "push" ]; then
@@ -68,12 +73,19 @@ jobs:
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           JSEARCH_KEY:    ${{ secrets.JSEARCH_KEY }}
           GSHEET_CSV_URL: ${{ secrets.GSHEET_CSV_URL }}
+      - name: Save the diagnosis report
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'diagnose' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: crawler-diagnosis
+          path: crawler/data/diagnosis.json
       - name: Commit updated data
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.mode == 'diagnose') }}
         run: |
           git config user.name  "JobScout Bot"
           git config user.email "bot@onestopcareers"
           # Always commit data files
-          git add data/jobs.json data/meta.json data/state.json
+          git add data/jobs.json data/meta.json data/state.json data/run-report.json
           # Only commit if there are changes
           if git diff --cached --quiet; then
             echo "No changes to commit"
@@ -83,6 +95,7 @@ jobs:
             git push
           fi
       - name: Purge jsDelivr cache
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.mode == 'diagnose') }}
         # Added 2026-08-26, after discovering the manual-jobs bug fix had
         # committed and pushed correctly but stayed invisible on the live
         # site for a while — jsDelivr's branch-based (@main) caching
@@ -95,3 +108,10 @@ jobs:
         run: |
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/crawler/data/jobs.json" || true
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/crawler/data/meta.json" || true
+      # Runs last, so a warning never blocks saving a good partial update. An unhealthy run
+      # (a whole platform failing, or the job count collapsing) fails here, and GitHub emails
+      # the repository owner. Details are on the run's Summary page and in data/run-report.json.
+      - name: Check run health
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.mode == 'diagnose') }}
+        run: |
+          node -e "const r=require('./data/run-report.json'); if (!r.healthy) { console.error('Unhealthy run: ' + r.problems.join('; ')); process.exit(1) } else { console.log('Healthy run: ' + r.count + ' jobs') }"

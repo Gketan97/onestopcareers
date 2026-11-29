@@ -48,3 +48,38 @@ This crawler runs on its own schedule, completely independent of any
 frontend deploy — pushing frontend changes does not trigger a crawl, and
 a crawl completing does not trigger a frontend deploy (the frontend reads
 `data/jobs.json` from a CDN, not from a local build-time import).
+
+## v10: diagnosis, run health and connector fixes (29 Nov 2026)
+
+**Every company now gets an outcome** in `data/state.json` and the run summary:
+
+| Outcome | Meaning | What to do |
+| --- | --- | --- |
+| `ok` | India jobs found | Nothing |
+| `filtered` | The platform returned jobs, none in India | Nothing, or remove the company if it never hires in India |
+| `empty` | The platform answered with no jobs | Usually fine; check the board if it stays empty for weeks |
+| `error` | The request failed (reason recorded, e.g. `HTTP 404`) | A wrong board ID or a moved board: fix it in `config/companies.json` |
+
+Before v10, failed requests were recorded as `empty`, so broken connectors and wrong IDs were invisible.
+
+**Diagnose mode** — *Actions → JobScout Crawler → Run workflow → mode: diagnose*. Checks every company, writes a
+report to the run's **Summary** page (and `data/diagnosis.json`, downloadable from the run), and changes no data.
+Locally: `npm run diagnose`.
+
+**Run health** — each run writes `data/run-report.json`. A run is unhealthy when every company on a platform fails,
+or the job count falls below half of the last run. Unhealthy runs fail the workflow's last step, so GitHub emails
+the repository owner. If the count collapses, the last good `jobs.json` is kept instead of publishing the collapsed
+one. A company whose request fails keeps its previous jobs (they still age out after 30 days).
+
+**Connector fixes**
+
+- **Ashby** read fields the API doesn’t return (`jobPostings`, `locationName`, `publishedDate`); now reads the
+  documented `jobs[]`, `location`, `secondaryLocations`, `publishedAt`, and skips unlisted roles.
+- **Workable** sent GET to an endpoint that only accepts POST; now uses the public widget API
+  (`apply.workable.com/api/v1/widget/accounts/{account}`).
+- **Workday** crashed on text dates (“Posted 3 Days Ago” → “Invalid time value”); now parses them, finds the
+  India location filter from Workday’s own facets instead of guessing, and builds links from the board’s host and
+  site name.
+- **SmartRecruiters** falls back to all postings, filtered by country, if the India filter returns nothing.
+
+**Tests** — `npm test` (Node’s built-in runner, sample responses, no network). They also run before every crawl.
