@@ -21,6 +21,10 @@ on:
           - force
           - new-only
           - diagnose
+# Shared with board discovery, so the two never commit at the same time.
+concurrency:
+  group: crawler-data
+  cancel-in-progress: false
 jobs:
   crawl:
     name: Crawl jobs
@@ -92,6 +96,7 @@ jobs:
           else
             JOBS=$(node -e "const d=require('./data/meta.json');console.log(d.count)")
             git commit -m "chore: crawl ${{ steps.mode.outputs.label }} — ${JOBS} jobs [skip ci]"
+            git pull --rebase
             git push
           fi
       - name: Purge jsDelivr cache

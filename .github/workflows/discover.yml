@@ -1,0 +1,68 @@
+name: JobScout Board Discovery
+# Finds job boards from Common Crawl's public index, checks each one live, and keeps boards with
+# India jobs in crawler/config/discovered.json (read by the daily crawl). Never changes jobs.json.
+on:
+  schedule:
+    # 2nd of each month, 9:00 PM UTC: read Common Crawl's newest archives for new boards, then check.
+    - cron: '0 21 2 * *'
+    # Every Sunday, 9:00 PM UTC: only check boards already known (clears the backlog faster).
+    - cron: '0 21 * * 0'
+  workflow_dispatch:
+    inputs:
+      platforms:
+        description: 'Platforms (comma-separated), or "all"'
+        required: true
+        default: 'all'
+      max_probes:
+        description: 'Most boards to check in this run'
+        required: true
+        default: '3000'
+      read_common_crawl:
+        description: 'Read Common Crawl for new boards (slower); off = only check known boards'
+        type: boolean
+        default: true
+# Shared with the daily crawl, so the two never commit at the same time.
+concurrency:
+  group: crawler-data
+  cancel-in-progress: false
+jobs:
+  discover:
+    name: Discover boards
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 300
+    defaults:
+      run:
+        working-directory: crawler
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install dependencies
+        run: npm install
+      - name: Run crawler tests
+        run: npm test
+      - name: Discover and check boards
+        run: |
+          ARGS="--max-probes ${{ inputs.max_probes || '3000' }}"
+          PLATFORMS="${{ inputs.platforms || 'all' }}"
+          if [ "$PLATFORMS" != "all" ]; then ARGS="$ARGS --platforms $PLATFORMS"; fi
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 21 * * 0" ]; then ARGS="$ARGS --skip-crawl"; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.read_common_crawl }}" = "false" ]; then ARGS="$ARGS --skip-crawl"; fi
+          echo "node discover.js $ARGS"
+          node discover.js $ARGS
+      - name: Commit discovered boards
+        run: |
+          git config user.name  "JobScout Bot"
+          git config user.email "bot@onestopcareers"
+          git add config/discovered.json data/discover-state.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            BOARDS=$(node -e "const d=require('./config/discovered.json');console.log(Object.values(d.platforms).flat().length)")
+            git commit -m "chore: board discovery — ${BOARDS} boards with India jobs [skip ci]"
+            git pull --rebase
+            git push
+          fi

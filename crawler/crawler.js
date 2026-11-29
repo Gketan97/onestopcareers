@@ -95,6 +95,10 @@ function noteHttp(status) {
 function noteError(message) {
   if (current) current.errors.push(message);
 }
+/** A fallback that recovered from a failed request clears that failure from the record. */
+function forgetFailures() {
+  if (current) current.http = current.http.filter(s => s < 400);
+}
 /** Call with the number of postings a platform returned, before any filtering. */
 function noteReceived(n) {
   if (current) current.received += n;
@@ -141,7 +145,31 @@ const JSEARCH_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 const CONSECUTIVE_ERROR_WARN_THRESHOLD = 5;
 
 // ── LOAD CONFIG ───────────────────────────────────────────────────────────────
-const CONFIG = JSON.parse(fs.readFileSync(COMPANIES_F, 'utf8'));
+const DISCOVERED_F = path.join(ROOT, 'config', 'discovered.json');
+
+/**
+ * Manual companies.json plus boards found by discover.js. Manual entries always win: a discovered
+ * board is added only when no manual entry has the same id (active or not), so marking a company
+ * `"status": "inactive"` in companies.json keeps it off even if discovery finds it again.
+ */
+export function mergeDiscovered(config, discovered) {
+  const merged = { ...config };
+  for (const [method, boards] of Object.entries(discovered?.platforms || {})) {
+    const manual = Array.isArray(config[method]) ? config[method] : [];
+    // A company can be identified by its board id, its API address or its host: any match counts.
+    const ids = (c) => [c.s, c.api_base, c.host].filter(Boolean).map((v) => String(v).toLowerCase());
+    const known = new Set(manual.flatMap(ids));
+    const extra = boards.filter((b) => !ids(b).some((id) => known.has(id)));
+    merged[method] = [...manual, ...extra];
+  }
+  return merged;
+}
+
+function readJSON(file, fallback) {
+  try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; }
+}
+
+const CONFIG = mergeDiscovered(readJSON(COMPANIES_F, {}), readJSON(DISCOVERED_F, null));
 
 // ── LOAD + SAVE STATE ─────────────────────────────────────────────────────────
 function loadState() {
@@ -311,6 +339,26 @@ async function fetchJSON(url, options = {}, retries = 3) {
     } catch (e) {
       noteError(e.message);
       console.log(`  ✗ Fetch error (attempt ${i + 1}): ${e.message}`);
+      if (i < retries - 1) await sleep(2 ** i * 1000);
+    }
+  }
+  return null;
+}
+
+// Text/HTML variant (Zoho Recruit embeds its job list in the careers page)
+async function fetchText(url, retries = 3) {
+  for (let i = 0; i < retries; i++) {
+    try {
+      const r = await httpFetch(url, {
+        headers: { 'User-Agent': 'JobScout/10 (github.com/Gketan97/onestopcareers)', Accept: 'text/html' },
+        signal: AbortSignal.timeout(15000),
+      });
+      noteHttp(r.status);
+      if (r.status === 429) { await sleep(2 ** i * 2000); continue; }
+      if (!r.ok) return null;
+      return await r.text();
+    } catch (e) {
+      noteError(e.message);
       if (i < retries - 1) await sleep(2 ** i * 1000);
     }
   }
@@ -691,21 +739,38 @@ async function fetchWorkday(co) {
     src:       'workday',
   });
 
-  // First page, unfiltered: tells us the total and the available location facets.
-  const first = await postJSON(base, { limit: PAGE_SIZE, offset: 0, searchText: '', appliedFacets: {} });
+  // First page, unfiltered: tells us the total and the available location facets. Some tenants
+  // reject an empty appliedFacets object (HTTP 422), so the body is retried without it.
+  let bodyBase = { searchText: '', appliedFacets: {} };
+  let first = await postJSON(base, { limit: PAGE_SIZE, offset: 0, ...bodyBase });
+  if (!first) {
+    bodyBase = { searchText: '' };
+    first = await postJSON(base, { limit: PAGE_SIZE, offset: 0, ...bodyBase });
+    if (first) forgetFailures();
+  }
   if (!first) return [];
-  const india = co.notes?.includes('India-specific') ? null : findIndiaFacet(first.facets);
-  const facets = india ? { [india.field]: [india.id] } : {};
+  let india = co.notes?.includes('India-specific') ? null : findIndiaFacet(first.facets);
+  let facets = india ? { [india.field]: [india.id] } : {};
   const keep = (j) =>
-    india || co.notes?.includes('India-specific') ||
-    classifyIndia(j.locationsText || j.primaryLocation || '', co.t, 'workday') !== 'skip';
+    Boolean(india) || co.notes?.includes('India-specific') ||
+    // Unfiltered results are checked by their real location: 'workday' is a trusted-India source
+    // only when the India facet was applied, so it is not passed as the source here.
+    classifyIndia(j.locationsText || j.primaryLocation || '', co.t, 'workday-unfiltered') !== 'skip';
 
   const jobs = [];
   let page = first;
   let offset = 0;
   if (india) {
-    page = await postJSON(base, { limit: PAGE_SIZE, offset: 0, searchText: '', appliedFacets: facets });
-    if (!page) return [];
+    const filtered = await postJSON(base, { limit: PAGE_SIZE, offset: 0, searchText: '', appliedFacets: facets });
+    if (filtered) {
+      page = filtered;
+    } else {
+      // The tenant rejected the India filter (e.g. HTTP 422): read everything and filter by location.
+      india = null;
+      facets = {};
+      forgetFailures();
+      page = first;
+    }
   }
   let total = page.total || 0;
   while (true) {
@@ -715,9 +780,142 @@ async function fetchWorkday(co) {
     offset += PAGE_SIZE;
     if (list.length < PAGE_SIZE || offset >= total) break;
     await sleep(500);
-    page = await postJSON(base, { limit: PAGE_SIZE, offset, searchText: '', appliedFacets: facets });
+    page = await postJSON(base, india
+      ? { limit: PAGE_SIZE, offset, searchText: '', appliedFacets: facets }
+      : { limit: PAGE_SIZE, offset, ...bodyBase });
     if (!page) break;
     total = page.total || total;
+  }
+  return jobs;
+}
+
+/**
+ * Keka career portals — GET https://{board}.keka.com/careers/api/jobs/default/active returns every
+ * open posting in one request (the same call the careers page makes). Field names follow freehire's
+ * Keka adapter (MIT).
+ */
+async function fetchKeka(co) {
+  const base = `https://${co.s}.keka.com/careers`;
+  const d = await fetchJSON(`${base}/api/jobs/default/active`);
+  if (!Array.isArray(d)) return [];
+  noteReceived(d.length);
+  const jobs = [];
+  for (const j of d) {
+    const locs = (j.jobLocations || []).map(l => [l.city, l.state, l.countryName].filter(Boolean).join(', ')).filter(Boolean);
+    const loc = locs.find(l => classifyIndia(l, co.t ?? 2, 'keka') !== 'skip')
+      ?? (locs.length === 0 && classifyIndia('', co.t ?? 2, 'keka') !== 'skip' ? '' : undefined);
+    if (loc === undefined) continue;
+    jobs.push(makeJob({
+      id:        `kk-${co.s}-${j.id}`,
+      title:     j.title,
+      company:   co.n,
+      location:  loc,
+      url:       `${base}/jobdetails/${j.id}`,
+      color:     co.c,
+      tier:      co.t ?? 2,
+      posted_at: (j.publishedOn || '').slice(0, 10),
+      src:       'keka',
+    }));
+  }
+  await sleep(200);
+  return jobs;
+}
+
+/** The careers page's hidden <input id="jobs" value="…">, decoded back to JSON. */
+export function zohoJobsFromHtml(html) {
+  const input = String(html || '').match(/<input[^>]*\bid=["']jobs["'][^>]*>/i)?.[0];
+  if (!input) return null;
+  const value = input.match(/\bvalue=(["'])([\s\S]*?)\1/)?.[2];
+  if (value === undefined) return null;
+  const decoded = value
+    .replace(/&quot;|&#34;|&#x22;/g, '"').replace(/&#39;|&#x27;|&apos;/g, "'")
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  try {
+    const list = JSON.parse(decoded);
+    return Array.isArray(list) ? list : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Zoho Recruit career sites — the board is the careers host (e.g. "acme.zohorecruit.in"). The page
+ * at /jobs/Careers embeds every opening as JSON in a hidden input, so one fetch lists the board.
+ * Field names follow freehire's Zoho adapter (MIT).
+ */
+async function fetchZoho(co) {
+  const base = `https://${co.s}`;
+  const html = await fetchText(`${base}/jobs/Careers`);
+  if (html === null) return [];
+  const list = zohoJobsFromHtml(html);
+  if (!list) { noteError('no job list on careers page'); return []; }
+  const open = list.filter(o => o.Publish !== false && o.id);
+  noteReceived(open.length);
+  const jobs = [];
+  for (const o of open) {
+    const loc = [o.City, o.State, o.Country].filter(Boolean).join(', ');
+    if (classifyIndia(loc, co.t ?? 2, 'zohorecruit') === 'skip') continue;
+    jobs.push(makeJob({
+      id:        `zr-${hashStr(co.s)}-${o.id}`,
+      title:     o.Posting_Title || o.Job_Opening_Name,
+      company:   co.n,
+      location:  loc,
+      mode:      o.Remote_Job ? 'remote' : undefined,
+      url:       `${base}/jobs/Careers/${o.id}`,
+      color:     co.c,
+      tier:      co.t ?? 2,
+      posted_at: String(o.Date_Opened || '').replace(/\\/g, '').slice(0, 10),
+      src:       'zohorecruit',
+    }));
+  }
+  await sleep(300);
+  return jobs;
+}
+
+/**
+ * Oracle Recruiting Cloud — board "host/site" (e.g. "acme.fa.ocs.oraclecloud.com/CX_1"). Public GET
+ * JSON, newest first; we stop once postings are older than the 30-day window (or at the API's
+ * 10,000 offset cap). Endpoint and fields follow freehire's Oracle adapter (MIT).
+ */
+export function oracleBoard(board) {
+  const i = String(board || '').indexOf('/');
+  return i > 0 ? { host: board.slice(0, i), site: board.slice(i + 1) } : null;
+}
+
+async function fetchOracle(co) {
+  const b = oracleBoard(co.s);
+  if (!b) { noteError('board must look like host/site'); return []; }
+  const cutoff = new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10);
+  const LIMIT = 100;
+  const jobs = [];
+  for (let offset = 0; offset < 10000; offset += LIMIT) {
+    const url = `https://${b.host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions` +
+      `?onlyData=true&expand=requisitionList.secondaryLocations` +
+      `&finder=findReqs;siteNumber=${b.site},limit=${LIMIT},offset=${offset},sortBy=POSTING_DATES_DESC`;
+    const d = await fetchJSON(url);
+    const page = d?.items?.[0];
+    const list = page?.requisitionList || [];
+    noteReceived(list.length);
+    for (const r of list) {
+      const locs = [r.PrimaryLocation, ...(r.secondaryLocations || []).map(l => l.Name)].filter(Boolean);
+      const loc = locs.find(l => classifyIndia(l, co.t ?? 3, 'oracle') !== 'skip');
+      if (loc === undefined) continue;
+      jobs.push(makeJob({
+        id:        `or-${hashStr(b.host)}-${r.Id}`,
+        title:     r.Title,
+        company:   co.n,
+        location:  loc,
+        url:       `https://${b.host}/hcmUI/CandidateExperience/en/sites/${b.site}/job/${r.Id}`,
+        color:     co.c,
+        tier:      co.t ?? 3,
+        posted_at: String(r.PostedDate || '').slice(0, 10),
+        src:       'oracle',
+      }));
+    }
+    const total = page?.TotalJobsCount ?? 0;
+    const oldest = list.at(-1)?.PostedDate || '';
+    if (list.length < LIMIT || offset + LIMIT >= total || (oldest && oldest.slice(0, 10) < cutoff)) break;
+    await sleep(400);
   }
   return jobs;
 }
@@ -894,6 +1092,9 @@ async function scrapeCompany(method, co, state) {
     else if (method === 'smartrecruiters')jobs = await fetchSmartRecruiters(co);
     else if (method === 'eightfold')      jobs = await fetchEightfold(co);
     else if (method === 'workday')        jobs = await fetchWorkday(co);
+    else if (method === 'keka')           jobs = await fetchKeka(co);
+    else if (method === 'zohorecruit')    jobs = await fetchZoho(co);
+    else if (method === 'oracle')         jobs = await fetchOracle(co);
     else if (method === 'adzuna_mnc')     jobs = await fetchAdzunaMNC(co);
     else {
       console.log(`  ⚠️  Unknown method: ${method}`);
@@ -1095,7 +1296,7 @@ async function main() {
   const skippedCompanies = new Set(); // companies we skipped (will use existing)
 
   // Scrape each method/source group
-  const methods = ['greenhouse','lever','ashby','workable','smartrecruiters','eightfold','workday'];
+  const methods = ['greenhouse','lever','ashby','workable','smartrecruiters','eightfold','workday','keka','zohorecruit','oracle'];
   for (const method of methods) {
     const companies = (CONFIG[method] || []).filter(co => (co.status || 'active') === 'active');
     if (!companies.length) continue;
@@ -1324,5 +1525,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
 export {
   classifyIndia, detectFn, detectSeniority, makeJob, dedup, fetchJSON,
   fetchGreenhouse, fetchLever, fetchAshby, fetchWorkable, fetchSmartRecruiters, fetchEightfold, fetchWorkday,
-  scrapeCompany, recordState, main,
+  scrapeCompany, recordState, main, fetchKeka, fetchZoho, fetchOracle, fetchText,
 };

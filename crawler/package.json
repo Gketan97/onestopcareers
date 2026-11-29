@@ -1,11 +1,12 @@
 {
   "name": "jobscout-crawler",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "module",
   "scripts": {
     "crawl": "node crawler.js",
     "test": "node --test",
-    "diagnose": "node crawler.js --diagnose"
+    "diagnose": "node crawler.js --diagnose",
+    "discover": "node discover.js"
   },
   "dependencies": {
     "node-fetch": "^3.3.2"

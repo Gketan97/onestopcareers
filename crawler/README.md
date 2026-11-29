@@ -83,3 +83,47 @@ one. A company whose request fails keeps its previous jobs (they still age out a
 - **SmartRecruiters** falls back to all postings, filtered by country, if the India filter returns nothing.
 
 **Tests** — `npm test` (Node’s built-in runner, sample responses, no network). They also run before every crawl.
+
+## v11: board discovery and Indian platforms (29 Nov 2026)
+
+**Companies are discovered, not guessed.** `discover.js` reads Common Crawl's public URL index for every
+board address on each supported platform, recognises each as a company board, checks it live through
+the same connector the daily crawl uses, and keeps boards with at least one India job in
+`config/discovered.json`. The daily crawl reads that file together with `config/companies.json`.
+
+- **Manual entries always win.** A discovered board is added only if `companies.json` has no entry with
+  the same board id or API address. To keep a company off the site, add it to `companies.json` with
+  `"status": "inactive"`. To rename a discovered company, add it to `companies.json` with the name you want.
+- **Oracle boards** have host names that are codes (`fa-evmr-saasfaprod1…`), so they are held back as
+  `"status": "needs-name"` until you add them to `companies.json` with a real company name.
+- **Incremental:** `data/discover-state.json` remembers every board and when it was checked. Boards with
+  India jobs are re-checked after 30 days, others after 90.
+- **Schedule** (`.github/workflows/discover.yml`): monthly on the 2nd (reads Common Crawl, then checks),
+  weekly on Sundays (checks known boards only), or manually with a choice of platforms and size. The run's
+  **Summary** page shows, per platform: boards found, checked, with India jobs, without, empty, failing.
+
+**Platforms**
+
+| Platform | Discovered from | Notes |
+| --- | --- | --- |
+| Greenhouse, Lever, Ashby, Workable, SmartRecruiters | their board hosts | Public JSON feeds |
+| Workday | `*.myworkdayjobs.com` | India filter from Workday's own facets; falls back to reading everything (checked by location) if a tenant rejects the filter |
+| **Keka** (new) | `*.keka.com/careers` | `…/careers/api/jobs/default/active`, one request per company |
+| **Zoho Recruit** (new) | `*.zohorecruit.in/.com/.eu` | Job list embedded in the careers page, one request per company |
+| **Oracle Recruiting Cloud** (new) | `*.oraclecloud.com/…/CandidateExperience/…` | Public JSON, newest first; stops at the 30-day window |
+
+Not included, by decision: **Darwinbox** (its job API is behind Cloudflare and refuses non-browser clients;
+reading it would mean disguising the crawler), **Naukri, Instahyre, Cutshort, LinkedIn, Indeed** (terms
+forbid scraping, and links would go to them rather than the company), **Adzuna** (ad-redirect links;
+disabled since 20 Aug 2026). Planned next: SAP SuccessFactors, iCIMS, Freshteam.
+
+**Ground rules:** only the public job feeds a company's own careers page uses; no logins; no getting
+around bot protection; the crawler identifies itself (User-Agent with this repository); requests are
+paced, and discovery checks one board at a time; every job links to the company's original posting.
+
+**Credits.** The discovery method and the field mappings for Keka, Zoho Recruit and Oracle follow
+[freehire](https://github.com/strelov1/freehire) (MIT) and
+[job-board-aggregator](https://github.com/Feashliaa/job-board-aggregator) (MIT). Their code was used as a
+reference; none of their data is used (freehire's data licence requires a paid plan for products offered
+to others, and job-board-aggregator's datasets need permission for commercial use). Board URLs come from
+[Common Crawl](https://commoncrawl.org).
