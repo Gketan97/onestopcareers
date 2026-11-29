@@ -46,7 +46,7 @@ jobs:
         run: npm test
       - name: Discover and check boards
         run: |
-          ARGS="--max-probes ${{ inputs.max_probes || '3000' }}"
+          ARGS="--max-probes ${{ inputs.max_probes || '3000' }} --time-budget-min 240"
           PLATFORMS="${{ inputs.platforms || 'all' }}"
           if [ "$PLATFORMS" != "all" ]; then ARGS="$ARGS --platforms $PLATFORMS"; fi
           if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 21 * * 0" ]; then ARGS="$ARGS --skip-crawl"; fi
@@ -54,14 +54,17 @@ jobs:
           echo "node discover.js $ARGS"
           node discover.js $ARGS
       - name: Commit discovered boards
+        # Runs even if discovery failed or was cut off, so saved progress is never lost.
+        if: ${{ always() }}
         run: |
           git config user.name  "JobScout Bot"
           git config user.email "bot@onestopcareers"
-          git add config/discovered.json data/discover-state.json
+          # Add whichever files exist: a run cut off early may only have saved its progress.
+          for f in config/discovered.json data/discover-state.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            BOARDS=$(node -e "const d=require('./config/discovered.json');console.log(Object.values(d.platforms).flat().length)")
+            BOARDS=$(node -e "try{const d=require('./config/discovered.json');console.log(Object.values(d.platforms).flat().length)}catch{console.log('progress only')}")
             git commit -m "chore: board discovery — ${BOARDS} boards with India jobs [skip ci]"
             git pull --rebase
             git push

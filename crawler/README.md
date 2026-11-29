@@ -127,3 +127,33 @@ paced, and discovery checks one board at a time; every job links to the company'
 reference; none of their data is used (freehire's data licence requires a paid plan for products offered
 to others, and job-board-aggregator's datasets need permission for commercial use). Board URLs come from
 [Common Crawl](https://commoncrawl.org).
+
+**Common Crawl outages (v11.1).** The index is often overloaded. Temporary errors (429, 500, 502, 503, 504)
+and dropped connections are retried with growing waits (up to a minute). If a filtered query keeps failing,
+it is asked again without the filter; if a monthly archive still won't answer, it is skipped and listed under
+**Common Crawl problems** in the run's Summary. An outage never stops a run: known boards are still checked,
+and the next run tries the index again.
+
+## v12: safeguards planned before the first full discovery run (30 Nov 2026)
+
+- **Never lose a long run.** Discovery stops cleanly at a time budget (`--time-budget-min`, 240 by default,
+  under GitHub's 300) and saves `data/discover-state.json` every 200 boards; the workflow commits whatever
+  was saved even if the run was cut off. The next run continues where it stopped.
+- **Rate limits aren't broken boards.** After 5 refusals in a row (HTTP 403/429), a platform is paused for
+  the rest of the run and its remaining boards stay unchecked. Boards that errored are re-checked after
+  7 days (India boards after 30, others after 90).
+- **Only recent India jobs count.** A board is kept only if it has India jobs posted in the last 30 days
+  (undated jobs count).
+- **India filter uses whole words.** "Indiana" and "Indianapolis" no longer count as India. Unknown
+  locations count as India only for Keka boards and Zoho Recruit's India region (`.zohorecruit.in`).
+- **A lean site feed.** `data/jobs.json` (what the website loads) has every role we prepare people for plus
+  the newest 1,500 other roles, at most 5,000 jobs; `data/jobs-all.json` has every fresh job.
+- **Closed jobs leave within a week.** Jobs kept from cache for a failing company must have been seen in
+  the last 7 days (each job carries `seen_at`).
+- **Cut-off results are reported**, and boards are recorded as Common Crawl results stream in (no URL lists
+  kept in memory).
+
+**Alarm that doesn't depend on GitHub:** the website's `/api/jobs-health` returns 503 when the feed is more
+than 36 hours old. Point a free uptime monitor at it (see the site's README).
+
+**Taking a company off the site:** add it to `config/companies.json` with `"status": "inactive"`.

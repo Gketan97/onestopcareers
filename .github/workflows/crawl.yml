@@ -89,7 +89,7 @@ jobs:
           git config user.name  "JobScout Bot"
           git config user.email "bot@onestopcareers"
           # Always commit data files
-          git add data/jobs.json data/meta.json data/state.json data/run-report.json
+          git add data/jobs.json data/jobs-all.json data/meta.json data/state.json data/run-report.json
           # Only commit if there are changes
           if git diff --cached --quiet; then
             echo "No changes to commit"

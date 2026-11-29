@@ -6,7 +6,7 @@ import {
   __setFetch, beginDiag, classifyOutcome, endDiag, fetchKeka, fetchOracle, fetchWorkday, fetchZoho,
   mergeDiscovered, zohoJobsFromHtml,
 } from '../crawler.js';
-import { dueBoards, prettyName, runDiscovery } from '../discover.js';
+import { discoveryMarkdown, dueBoards, prettyName, runDiscovery } from '../discover.js';
 
 /** A fake network for both the crawler and Common Crawl. Rules: [match, status?, body]. */
 function fakeNet(rules) {
@@ -215,7 +215,10 @@ describe('a discovery run', () => {
     // A second run soon after re-checks nothing; after 31 days only the India board is due.
     const again = await runDiscovery({ fetchFn: fn, platforms: ['greenhouse', 'keka'], state: r.state, now: now + 3600000, skipCrawl: true, log: () => {} });
     assert.equal(again.summary.greenhouse.probed, 0);
-    assert.deepEqual(dueBoards(r.state, ['greenhouse', 'keka'], now + 31 * 86400000, 10).sort(), ['greenhouse:indiaco', 'keka:minfy']);
+    // Failed boards are re-checked after 7 days; India boards after 30; others after 90.
+    assert.deepEqual(dueBoards(r.state, ['greenhouse', 'keka'], now + 8 * 86400000, 10), ['greenhouse:gone']);
+    assert.deepEqual(dueBoards(r.state, ['greenhouse', 'keka'], now + 31 * 86400000, 10).sort(), ['greenhouse:gone', 'greenhouse:indiaco', 'keka:minfy']);
+    assert.deepEqual(dueBoards(r.state, ['greenhouse', 'keka'], now + 91 * 86400000, 10).length, 4);
   });
 
   it('holds back Oracle boards until they have a readable company name', async () => {
@@ -228,5 +231,70 @@ describe('a discovery run', () => {
   it('turns board ids into readable names', () => {
     assert.equal(prettyName('acme-labs'), 'Acme Labs');
     assert.equal(prettyName('acme.zohorecruit.in'), 'Acme');
+  });
+});
+
+describe('Common Crawl outages (the 502 seen on the first real run)', () => {
+  const COLL = { match: 'collinfo.json', body: [{ id: 'CC-2', 'cdx-api': 'https://cc/CC-2-index' }, { id: 'CC-1', 'cdx-api': 'https://cc/CC-1-index' }] };
+
+  it('retries temporary server errors (502, 504, 500) and then succeeds', async () => {
+    let calls = 0;
+    const statuses = [502, 504, 500];
+    const { fn } = fakeNet([COLL]);
+    const flaky = async (url, o) => (calls++ < statuses.length ? { status: statuses[calls - 1], ok: false, text: async () => '' } : fn(url, o));
+    assert.equal((await latestCrawls(flaky, 1, fast))[0].id, 'CC-2');
+    assert.equal(calls, 4);
+  });
+
+  it('asks again without the server-side filter if the filtered query keeps failing', async () => {
+    const problems = [];
+    const { fn } = fakeNet([
+      { match: (u) => u.includes('filter='), status: 502, body: '' },
+      { match: 'showNumPages=true', body: '{"pages":1}' },
+      { match: 'page=0', body: '{"url":"https://minfy.keka.com/careers"}\n{"url":"https://minfy.keka.com/hrms"}\n' },
+    ]);
+    const urls = await listUrls(fn, [{ id: 'CC-2', api: 'https://cc/CC-2-index' }], '*.keka.com', {
+      filter: '~url:/careers', keep: (u) => u.includes('/careers'), opts: fast, onProblem: (m) => problems.push(m),
+    });
+    assert.deepEqual([...urls], ['https://minfy.keka.com/careers']);
+    assert.equal(problems.length, 1);
+    assert.match(problems[0], /CC-2 \*\.keka\.com \(filtered\): .*502/);
+  });
+
+  it('skips a crawl that will not answer, keeps the others, and reports it', async () => {
+    const problems = [];
+    const { fn } = fakeNet([
+      { match: 'CC-2', status: 502, body: '' },
+      { match: (u) => u.includes('CC-1') && u.includes('showNumPages'), body: '{"pages":1}' },
+      { match: (u) => u.includes('CC-1') && u.includes('page=0'), body: '{"url":"https://jobs.lever.co/cred/1"}\n' },
+    ]);
+    const crawls = [{ id: 'CC-2', api: 'https://cc/CC-2-index' }, { id: 'CC-1', api: 'https://cc/CC-1-index' }];
+    const urls = await listUrls(fn, crawls, 'jobs.lever.co/*', { opts: fast, onProblem: (m) => problems.push(m) });
+    assert.deepEqual([...urls], ['https://jobs.lever.co/cred/1']);
+    assert.equal(problems.length, 1);
+    assert.match(problems[0], /^CC-2 jobs\.lever\.co\/\*: Common Crawl kept failing \(HTTP 502\)/);
+  });
+
+  it('a full outage never stops the run: known boards are still checked and the problem is reported', async () => {
+    const recent = new Date().toISOString();
+    const { fn } = fakeNet([
+      { match: 'commoncrawl.org', status: 502, body: '' },
+      { match: 'minfy.keka.com/careers/api/jobs/default/active', body: [{ id: 5, title: 'Analyst', jobLocations: [{ city: 'Chennai', countryName: 'India' }], publishedOn: recent }] },
+    ]);
+    const state = { boards: { 'keka:minfy': { platform: 'keka', board: 'minfy', checked: null, india: 0, total: 0 } } };
+    const r = await runDiscovery({ fetchFn: fn, platforms: ['keka'], state, ccOpts: fast, log: () => {} });
+    assert.equal(r.summary.keka.probed, 1);
+    assert.deepEqual(r.discovered.platforms.keka.map((b) => b.s), ['minfy']);
+    assert.equal(r.problems.length, 1);
+    assert.match(r.problems[0], /list of crawls/);
+  });
+});
+
+describe('the discovery summary', () => {
+  it('lists Common Crawl problems so a partial run is visible', () => {
+    const md = discoveryMarkdown({ keka: { found: 0, newBoards: 0, probed: 0, india: 0, noIndia: 0, empty: 0, error: 0 } },
+      { platforms: {} }, 0, ['CC-2 *.keka.com: Common Crawl kept failing (HTTP 502)']);
+    assert.match(md, /### Common Crawl problems \(1\)/);
+    assert.match(md, /- CC-2 \*\.keka\.com: Common Crawl kept failing \(HTTP 502\)/);
   });
 });

@@ -132,6 +132,8 @@ const COMPANIES_F  = path.join(ROOT, 'config', 'companies.json');
 const STATE_F      = path.join(ROOT, 'data',   'state.json');
 const JOBS_F       = path.join(ROOT, 'data',   'jobs.json');
 const META_F       = path.join(ROOT, 'data',   'meta.json');
+// v12: jobs.json is the lean feed the website loads; jobs-all.json keeps every fresh job.
+const ALL_F        = path.join(ROOT, 'data',   'jobs-all.json');
 
 // How long before we re-scrape a company (23h — gives buffer for daily 6am IST run)
 const SCRAPE_TTL_MS = 23 * 60 * 60 * 1000;
@@ -247,16 +249,46 @@ const NON_INDIA = [
   'hungary','romania','ukraine','israel','tel aviv','brazil','mexico',
 ];
 
+/** `term` appears in `text` as a whole word (no letter on either side). */
+export const PRESERVE_DAYS = 7;
+
+/**
+ * The lean feed the website loads: every role we prepare people for, plus the newest other roles,
+ * newest first, capped — so pages stay fast however much discovery finds (v12).
+ */
+export const SITE_FEED = { otherRoles: 1500, total: 5000 };
+export function siteFeed(jobs, limits = SITE_FEED) {
+  const newest = [...jobs].sort((a, b) => String(b.posted_at || '').localeCompare(String(a.posted_at || '')));
+  let others = 0;
+  const out = [];
+  for (const j of newest) {
+    if (out.length >= limits.total) break;
+    if (j.fn === 'other' || !j.fn) {
+      if (others >= limits.otherRoles) continue;
+      others += 1;
+    }
+    out.push(j);
+  }
+  return out;
+}
+
+export function hasWord(text, term) {
+  if (!text.includes(term)) return false;
+  const esc = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(^|[^a-z])${esc}([^a-z]|$)`).test(text);
+}
+
 // L5 sources — always India, no classification needed
 const TRUSTED_INDIA_SOURCES = new Set(['smartrecruiters','eightfold','workday','adzuna_mnc','adzuna_city']);
 
 function classifyIndia(location, tier, src) {
   if (TRUSTED_INDIA_SOURCES.has(src)) return 'india';
   const loc = (location || '').toLowerCase().trim();
-  if (loc.includes('india') || loc === 'in') return 'india';
-  if (INDIA_CITIES.some(c => loc.includes(c))) return 'india';
-  if (INDIA_STATES.some(s => loc.includes(s))) return 'india';
-  if (NON_INDIA.some(c => loc.includes(c))) return 'skip';
+  // Whole words only: "India" and "Pune" match, "Indiana" and "Indianapolis" don't (v12).
+  if (hasWord(loc, 'india') || loc === 'in') return 'india';
+  if (INDIA_CITIES.some(c => hasWord(loc, c))) return 'india';
+  if (INDIA_STATES.some(s => hasWord(loc, s))) return 'india';
+  if (NON_INDIA.some(c => hasWord(loc, c))) return 'skip';
   if (!loc || ['remote','global','worldwide','anywhere'].includes(loc)) {
     return (tier === 1 || tier === 2) ? 'india' : 'skip';
   }
@@ -1284,7 +1316,7 @@ async function main() {
   // Always loaded (even with --force): companies that error keep their previous jobs.
   {
     try {
-      const existing = JSON.parse(fs.readFileSync(JOBS_F, 'utf8'));
+      const existing = JSON.parse(fs.readFileSync(fs.existsSync(ALL_F) ? ALL_F : JOBS_F, 'utf8'));
       existingJobs = existing.jobs || [];
       console.log(`📦 Loaded ${existingJobs.length} existing jobs from cache\n`);
     } catch {
@@ -1438,7 +1470,13 @@ async function main() {
   let allJobs;
   if (skippedCompanies.size > 0 && existingJobs.length > 0) {
     console.log(`\n── Merging ${skippedCompanies.size} skipped companies from cache ──`);
-    const preserved = existingJobs.filter(j => skippedCompanies.has(j.company));
+    // A job kept from cache must have been seen within the last 7 days: if a company keeps failing,
+    // its jobs leave the site within a week instead of pointing at closed postings for a month (v12).
+    const nowIso = new Date().toISOString();
+    const preserved = existingJobs
+      .filter(j => skippedCompanies.has(j.company))
+      .map(j => ({ ...j, seen_at: j.seen_at || nowIso }))
+      .filter(j => Date.now() - Date.parse(j.seen_at) <= PRESERVE_DAYS * 86400000);
     console.log(`   Preserved ${preserved.length} cached jobs`);
     allJobs = [...freshJobs, ...preserved];
   } else {
@@ -1491,12 +1529,14 @@ async function main() {
   const dataDir = path.join(ROOT, 'data');
   if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
 
-  if (!health.protect) fs.writeFileSync(JOBS_F, JSON.stringify({
-    v: 9,
-    count: fresh.length,
-    updated_at: new Date().toISOString(),
-    jobs: fresh,
-  }));
+  const stamp = new Date().toISOString();
+  const all = fresh.map(j => ({ ...j, seen_at: j.seen_at || stamp }));
+  const lean = siteFeed(all);
+  if (!health.protect) {
+    fs.writeFileSync(ALL_F, JSON.stringify({ v: 9, count: all.length, updated_at: stamp, jobs: all }));
+    fs.writeFileSync(JOBS_F, JSON.stringify({ v: 9, count: lean.length, total: all.length, updated_at: stamp, jobs: lean }));
+    if (lean.length < all.length) console.log(`🪶 Site feed: ${lean.length} of ${all.length} jobs (full list in jobs-all.json)`);
+  }
 
   if (!health.protect) fs.writeFileSync(META_F, JSON.stringify({
     v: 9,
@@ -1525,5 +1565,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
 export {
   classifyIndia, detectFn, detectSeniority, makeJob, dedup, fetchJSON,
   fetchGreenhouse, fetchLever, fetchAshby, fetchWorkable, fetchSmartRecruiters, fetchEightfold, fetchWorkday,
-  scrapeCompany, recordState, main, fetchKeka, fetchZoho, fetchOracle, fetchText,
+  scrapeCompany, recordState, main, ALL_F, fetchKeka, fetchZoho, fetchOracle, fetchText,
 };
