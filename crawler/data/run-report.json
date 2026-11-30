@@ -1,0 +1,1026 @@
+{
+  "at": "2026-11-30T05:22:17.130Z",
+  "mode": "INCREMENTAL",
+  "count": 577,
+  "previous": 423,
+  "healthy": false,
+  "protect": false,
+  "problems": [
+    "All 3 eightfold companies failed"
+  ],
+  "bySource": {
+    "greenhouse": {
+      "companies": 115,
+      "ok": 18,
+      "filtered": 11,
+      "empty": 1,
+      "error": 85,
+      "jobs": 443,
+      "received": 6338,
+      "problems": [
+        {
+          "company": "PhonePe",
+          "slug": "phonepe",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Zepto",
+          "slug": "zepto",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Nykaa",
+          "slug": "nykaa",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Swiggy",
+          "slug": "swiggy",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Zomato",
+          "slug": "zomato",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Dream11",
+          "slug": "dream11",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Delhivery",
+          "slug": "delhivery",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "PolicyBazaar",
+          "slug": "policybazaar",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "PharmEasy",
+          "slug": "pharmeasy",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Moglix",
+          "slug": "moglix",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Acko",
+          "slug": "acko",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Digit",
+          "slug": "digit",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Zetwerk",
+          "slug": "zetwerk",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Porter",
+          "slug": "porter",
+          "status": "filtered",
+          "reason": "4 jobs, none in India"
+        },
+        {
+          "company": "Juspay",
+          "slug": "juspay",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Cashfree",
+          "slug": "cashfree",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Smallcase",
+          "slug": "smallcase",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "KreditBee",
+          "slug": "kreditbee",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Cars24",
+          "slug": "cars24",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Spinny",
+          "slug": "spinny",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Shiprocket",
+          "slug": "shiprocket",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Innovaccer",
+          "slug": "innovaccer",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "MoEngage",
+          "slug": "moengage",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "LambdaTest",
+          "slug": "lambdatest",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Sprinklr",
+          "slug": "sprinklr",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Darwinbox",
+          "slug": "darwinbox",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "LeadSquared",
+          "slug": "leadsquared",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Whatfix",
+          "slug": "whatfix",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Zerodha",
+          "slug": "zerodha",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "BharatPe",
+          "slug": "bharatpe",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Perfios",
+          "slug": "perfios",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Moneyview",
+          "slug": "moneyview",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Lenskart",
+          "slug": "lenskart",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "BlackBuck",
+          "slug": "blackbuck",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "HealthifyMe",
+          "slug": "healthifyme",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Cure.fit",
+          "slug": "curefit",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Urban Company",
+          "slug": "urbancompany",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Innoviti",
+          "slug": "innoviti",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Mintifi",
+          "slug": "mintifi",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Ninjacart",
+          "slug": "ninjacart",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "DeHaat",
+          "slug": "dehaat",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Vedantu",
+          "slug": "vedantu",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "upGrad",
+          "slug": "upgrad",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Testbook",
+          "slug": "testbook",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Eruditus",
+          "slug": "eruditus",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Simplilearn",
+          "slug": "simplilearn",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Visa",
+          "slug": "visa",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Mastercard",
+          "slug": "mastercard",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "PayPal",
+          "slug": "paypal",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Uber",
+          "slug": "uber",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Adobe",
+          "slug": "adobe",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Salesforce",
+          "slug": "salesforce",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Cisco",
+          "slug": "cisco",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "IBM",
+          "slug": "ibm",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Expedia",
+          "slug": "expedia",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Booking.com",
+          "slug": "bookingcom",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "GE",
+          "slug": "ge",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Honeywell",
+          "slug": "honeywell",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Siemens",
+          "slug": "siemens",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Medtronic",
+          "slug": "medtronic",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Deloitte",
+          "slug": "deloitte",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Accenture",
+          "slug": "accenture",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Capgemini",
+          "slug": "capgemini",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "ThoughtWorks",
+          "slug": "thoughtworks",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "TCS",
+          "slug": "tcs",
+          "status": "filtered",
+          "reason": "87 jobs, none in India"
+        },
+        {
+          "company": "Infosys",
+          "slug": "infosys",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Wipro",
+          "slug": "wipro",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "HCL Tech",
+          "slug": "hcltech",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "LTIMindtree",
+          "slug": "ltimindtree",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Persistent",
+          "slug": "persistent",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "EPAM",
+          "slug": "epam",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "ServiceNow",
+          "slug": "servicenow",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Cloudflare",
+          "slug": "cloudflare",
+          "status": "filtered",
+          "reason": "534 jobs, none in India"
+        },
+        {
+          "company": "Qualcomm",
+          "slug": "qualcomm",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Intel",
+          "slug": "intel",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Samsung",
+          "slug": "samsung",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Netflix",
+          "slug": "netflix",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Airtable",
+          "slug": "airtable",
+          "status": "filtered",
+          "reason": "7 jobs, none in India"
+        },
+        {
+          "company": "Asana",
+          "slug": "asana",
+          "status": "filtered",
+          "reason": "107 jobs, none in India"
+        },
+        {
+          "company": "HubSpot",
+          "slug": "hubspot",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Amplitude",
+          "slug": "amplitude",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Intercom",
+          "slug": "intercom",
+          "status": "filtered",
+          "reason": "135 jobs, none in India"
+        },
+        {
+          "company": "Braze",
+          "slug": "braze",
+          "status": "filtered",
+          "reason": "357 jobs, none in India"
+        },
+        {
+          "company": "Klaviyo",
+          "slug": "klaviyo",
+          "status": "filtered",
+          "reason": "124 jobs, none in India"
+        },
+        {
+          "company": "Gong",
+          "slug": "gong",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Zendesk",
+          "slug": "zendesk",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Rippling",
+          "slug": "rippling",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Snowflake",
+          "slug": "snowflake",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Confluent",
+          "slug": "confluent",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "CrowdStrike",
+          "slug": "crowdstrike",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Palo Alto",
+          "slug": "paloaltonetworks",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Supabase",
+          "slug": "supabase",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "dbt Labs",
+          "slug": "dbtlabs",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Reddit",
+          "slug": "reddit",
+          "status": "filtered",
+          "reason": "149 jobs, none in India"
+        },
+        {
+          "company": "Pinterest",
+          "slug": "pinterest",
+          "status": "filtered",
+          "reason": "164 jobs, none in India"
+        },
+        {
+          "company": "DoorDash",
+          "slug": "doordash",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Discord",
+          "slug": "discord",
+          "status": "filtered",
+          "reason": "30 jobs, none in India"
+        }
+      ]
+    },
+    "lever": {
+      "companies": 26,
+      "ok": 4,
+      "filtered": 0,
+      "empty": 0,
+      "error": 22,
+      "jobs": 296,
+      "received": 1136,
+      "problems": [
+        {
+          "company": "BrowserStack",
+          "slug": "browserstack",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Chargebee",
+          "slug": "chargebee",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "CleverTap",
+          "slug": "clevertap",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Postman",
+          "slug": "postman",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Unacademy",
+          "slug": "unacademy",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Scaler",
+          "slug": "scaler",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Rapido",
+          "slug": "rapido",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Mamaearth",
+          "slug": "mamaearth",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Pristyn Care",
+          "slug": "pristyncare",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Springworks",
+          "slug": "springworks",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Khatabook",
+          "slug": "khatabook",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Apna",
+          "slug": "apna",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Udaan",
+          "slug": "udaan",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Rebel Foods",
+          "slug": "rebelfoods",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Canva",
+          "slug": "canva",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "GitLab",
+          "slug": "gitlab",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Shopify",
+          "slug": "shopify",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Typeform",
+          "slug": "typeform",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Hotjar",
+          "slug": "hotjar",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Procore",
+          "slug": "procore",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Substack",
+          "slug": "substack",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Quizlet",
+          "slug": "quizlet",
+          "status": "error",
+          "reason": "HTTP 404"
+        }
+      ]
+    },
+    "ashby": {
+      "companies": 22,
+      "ok": 3,
+      "filtered": 6,
+      "empty": 3,
+      "error": 10,
+      "jobs": 14,
+      "received": 682,
+      "problems": [
+        {
+          "company": "Razorpay",
+          "slug": "razorpay",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Setu",
+          "slug": "setu",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Jupiter",
+          "slug": "jupiter",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Fi Money",
+          "slug": "fi",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Navi",
+          "slug": "navi",
+          "status": "filtered",
+          "reason": "4 jobs, none in India"
+        },
+        {
+          "company": "BharatPe",
+          "slug": "bharatpe",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Linear",
+          "slug": "linear",
+          "status": "filtered",
+          "reason": "30 jobs, none in India"
+        },
+        {
+          "company": "Vercel",
+          "slug": "vercel",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Ramp",
+          "slug": "ramp",
+          "status": "filtered",
+          "reason": "183 jobs, none in India"
+        },
+        {
+          "company": "Loom",
+          "slug": "loom",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Retool",
+          "slug": "retool",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Mistral AI",
+          "slug": "mistral",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Perplexity",
+          "slug": "perplexity",
+          "status": "filtered",
+          "reason": "150 jobs, none in India"
+        },
+        {
+          "company": "Neon",
+          "slug": "neon",
+          "status": "filtered",
+          "reason": "1 jobs, none in India"
+        },
+        {
+          "company": "Raycast",
+          "slug": "raycast",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Resend",
+          "slug": "resend",
+          "status": "filtered",
+          "reason": "11 jobs, none in India"
+        },
+        {
+          "company": "Jar",
+          "slug": "jar",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Campsite",
+          "slug": "campsite",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Runway",
+          "slug": "runwayml",
+          "status": "error",
+          "reason": "HTTP 404"
+        }
+      ]
+    },
+    "workable": {
+      "companies": 5,
+      "ok": 0,
+      "filtered": 0,
+      "empty": 3,
+      "error": 2,
+      "jobs": 0,
+      "received": 0,
+      "problems": [
+        {
+          "company": "Atlassian",
+          "slug": "witatl",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Freshworks",
+          "slug": "freshworks",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Zoho",
+          "slug": "zoho",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Exotel",
+          "slug": "exotel",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Haptik",
+          "slug": "haptik",
+          "status": "error",
+          "reason": "HTTP 404"
+        }
+      ]
+    },
+    "smartrecruiters": {
+      "companies": 4,
+      "ok": 1,
+      "filtered": 0,
+      "empty": 3,
+      "error": 0,
+      "jobs": 30,
+      "received": 30,
+      "problems": [
+        {
+          "company": "Visa India",
+          "slug": "Visa",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Booking.com",
+          "slug": "Booking",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Zalando",
+          "slug": "Zalando",
+          "status": "empty",
+          "reason": null
+        }
+      ]
+    },
+    "eightfold": {
+      "companies": 3,
+      "ok": 0,
+      "filtered": 0,
+      "empty": 0,
+      "error": 3,
+      "jobs": 0,
+      "received": 0,
+      "problems": [
+        {
+          "company": "American Express",
+          "slug": "aexp.eightfold.ai",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Mastercard",
+          "slug": "mastercard.eightfold.ai",
+          "status": "error",
+          "reason": "request to https://mastercard.eightfold.ai/api/apply/v2/jobs?domain=mastercard.com&location=India&count=10 failed, reason: getaddrinfo ENOTFOUND mastercard.eightfold.ai"
+        },
+        {
+          "company": "Wells Fargo",
+          "slug": "wellsfargo.eightfold.ai",
+          "status": "error",
+          "reason": "HTTP 403"
+        }
+      ]
+    },
+    "workday": {
+      "companies": 9,
+      "ok": 2,
+      "filtered": 0,
+      "empty": 0,
+      "error": 7,
+      "jobs": 184,
+      "received": 184,
+      "problems": [
+        {
+          "company": "Target India",
+          "slug": "Target India",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Walmart",
+          "slug": "Walmart",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "SAP",
+          "slug": "SAP",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "KPMG India",
+          "slug": "KPMG India",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "Texas Instruments",
+          "slug": "Texas Instruments",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "Micron",
+          "slug": "Micron",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Lowe's India",
+          "slug": "Lowe's India",
+          "status": "error",
+          "reason": "HTTP 404"
+        }
+      ]
+    }
+  }
+}

@@ -13,1296 +13,1497 @@
       }
     }
   },
-  "last_full_run": "2026-11-29T00:23:23.807Z",
-  "last_run_count": 423,
+  "last_full_run": "2026-11-30T05:22:17.136Z",
+  "last_run_count": 577,
   "companies": {
     "greenhouse:razorpaysoftwareprivatelimited": {
-      "last_scraped": "2026-11-28T01:51:17.716Z",
+      "last_scraped": "2026-11-30T05:21:24.844Z",
       "last_count": 23,
       "status": "ok",
       "error": null,
+      "received": 23,
       "consecutive_errors": 0
     },
     "greenhouse:phonepe": {
-      "last_scraped": "2026-11-28T01:51:17.778Z",
+      "last_scraped": "2026-11-30T05:21:24.929Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:groww": {
-      "last_scraped": "2026-11-28T01:51:18.034Z",
+      "last_scraped": "2026-11-30T05:21:25.133Z",
       "last_count": 9,
       "status": "ok",
       "error": null,
+      "received": 9,
       "consecutive_errors": 0
     },
     "greenhouse:inmobi": {
-      "last_scraped": "2026-11-28T01:51:18.248Z",
+      "last_scraped": "2026-11-30T05:21:25.326Z",
       "last_count": 49,
       "status": "ok",
       "error": null,
+      "received": 63,
       "consecutive_errors": 0
     },
     "greenhouse:zepto": {
-      "last_scraped": "2026-11-28T01:51:18.307Z",
+      "last_scraped": "2026-11-30T05:21:25.358Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:nykaa": {
-      "last_scraped": "2026-11-28T01:51:18.365Z",
+      "last_scraped": "2026-11-30T05:21:25.399Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:swiggy": {
-      "last_scraped": "2026-11-28T01:51:18.425Z",
+      "last_scraped": "2026-11-30T05:21:25.432Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:zomato": {
-      "last_scraped": "2026-11-28T01:51:18.495Z",
+      "last_scraped": "2026-11-30T05:21:25.470Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:dream11": {
-      "last_scraped": "2026-11-28T01:51:18.555Z",
+      "last_scraped": "2026-11-30T05:21:25.509Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:delhivery": {
-      "last_scraped": "2026-11-28T01:51:18.614Z",
+      "last_scraped": "2026-11-30T05:21:25.545Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:policybazaar": {
-      "last_scraped": "2026-11-28T01:51:18.674Z",
+      "last_scraped": "2026-11-30T05:21:25.578Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:pharmeasy": {
-      "last_scraped": "2026-11-28T01:51:18.733Z",
+      "last_scraped": "2026-11-30T05:21:25.611Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:moglix": {
-      "last_scraped": "2026-11-28T01:51:18.798Z",
+      "last_scraped": "2026-11-30T05:21:25.646Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:acko": {
-      "last_scraped": "2026-11-28T01:51:18.858Z",
+      "last_scraped": "2026-11-30T05:21:25.679Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:digit": {
-      "last_scraped": "2026-11-28T01:51:19.069Z",
+      "last_scraped": "2026-11-30T05:21:25.872Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "greenhouse:zetwerk": {
-      "last_scraped": "2026-11-28T01:51:19.141Z",
+      "last_scraped": "2026-11-30T05:21:25.906Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:porter": {
-      "last_scraped": "2026-11-28T01:51:19.352Z",
+      "last_scraped": "2026-11-30T05:21:26.093Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "4 jobs, none in India",
+      "received": 4,
       "consecutive_errors": 0
     },
     "greenhouse:juspay": {
-      "last_scraped": "2026-11-28T01:51:19.412Z",
+      "last_scraped": "2026-11-30T05:21:26.125Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:cashfree": {
-      "last_scraped": "2026-11-28T01:51:19.471Z",
+      "last_scraped": "2026-11-30T05:21:26.159Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:smallcase": {
-      "last_scraped": "2026-11-28T01:51:19.530Z",
+      "last_scraped": "2026-11-30T05:21:26.191Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:kreditbee": {
-      "last_scraped": "2026-11-28T01:51:19.588Z",
+      "last_scraped": "2026-11-30T05:21:26.222Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:cars24": {
-      "last_scraped": "2026-11-28T01:51:19.649Z",
+      "last_scraped": "2026-11-30T05:21:26.260Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:spinny": {
-      "last_scraped": "2026-11-28T01:51:19.708Z",
+      "last_scraped": "2026-11-30T05:21:26.294Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:shiprocket": {
-      "last_scraped": "2026-11-28T01:51:19.769Z",
+      "last_scraped": "2026-11-30T05:21:26.341Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:innovaccer": {
-      "last_scraped": "2026-11-28T01:51:19.833Z",
+      "last_scraped": "2026-11-30T05:21:26.377Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:moengage": {
-      "last_scraped": "2026-11-28T01:51:19.893Z",
+      "last_scraped": "2026-11-30T05:21:26.416Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:lambdatest": {
-      "last_scraped": "2026-11-28T01:51:19.953Z",
+      "last_scraped": "2026-11-30T05:21:26.450Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:sprinklr": {
-      "last_scraped": "2026-11-28T01:51:20.013Z",
+      "last_scraped": "2026-11-30T05:21:26.486Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:darwinbox": {
-      "last_scraped": "2026-11-28T01:51:20.072Z",
+      "last_scraped": "2026-11-30T05:21:26.523Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:leadsquared": {
-      "last_scraped": "2026-11-28T01:51:20.158Z",
+      "last_scraped": "2026-11-30T05:21:26.560Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:whatfix": {
-      "last_scraped": "2026-11-28T01:51:20.220Z",
+      "last_scraped": "2026-11-30T05:21:26.594Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:zerodha": {
-      "last_scraped": "2026-11-28T01:51:20.280Z",
+      "last_scraped": "2026-11-30T05:21:26.633Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:bharatpe": {
-      "last_scraped": "2026-11-28T01:51:20.343Z",
+      "last_scraped": "2026-11-30T05:21:26.666Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:perfios": {
-      "last_scraped": "2026-11-28T01:51:20.402Z",
+      "last_scraped": "2026-11-30T05:21:26.704Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:moneyview": {
-      "last_scraped": "2026-11-28T01:51:20.462Z",
+      "last_scraped": "2026-11-30T05:21:26.740Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:lenskart": {
-      "last_scraped": "2026-11-28T01:51:20.524Z",
+      "last_scraped": "2026-11-30T05:21:26.774Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:blackbuck": {
-      "last_scraped": "2026-11-28T01:51:20.583Z",
+      "last_scraped": "2026-11-30T05:21:26.810Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:healthifyme": {
-      "last_scraped": "2026-11-28T01:51:20.643Z",
+      "last_scraped": "2026-11-30T05:21:26.845Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:curefit": {
-      "last_scraped": "2026-11-28T01:51:20.702Z",
+      "last_scraped": "2026-11-30T05:21:26.880Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:urbancompany": {
-      "last_scraped": "2026-11-28T01:51:20.762Z",
+      "last_scraped": "2026-11-30T05:21:26.909Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:innoviti": {
-      "last_scraped": "2026-11-28T01:51:20.820Z",
+      "last_scraped": "2026-11-30T05:21:26.944Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:mintifi": {
-      "last_scraped": "2026-11-28T01:51:20.878Z",
+      "last_scraped": "2026-11-30T05:21:26.981Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:ninjacart": {
-      "last_scraped": "2026-11-28T01:51:20.937Z",
+      "last_scraped": "2026-11-30T05:21:27.017Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:dehaat": {
-      "last_scraped": "2026-11-28T01:51:20.995Z",
+      "last_scraped": "2026-11-30T05:21:27.052Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:vedantu": {
-      "last_scraped": "2026-11-28T01:51:21.056Z",
+      "last_scraped": "2026-11-30T05:21:27.088Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:upgrad": {
-      "last_scraped": "2026-11-28T01:51:21.113Z",
+      "last_scraped": "2026-11-30T05:21:27.119Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:testbook": {
-      "last_scraped": "2026-11-28T01:51:21.172Z",
+      "last_scraped": "2026-11-30T05:21:27.155Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:eruditus": {
-      "last_scraped": "2026-11-28T01:51:21.289Z",
+      "last_scraped": "2026-11-30T05:21:27.288Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:simplilearn": {
-      "last_scraped": "2026-11-28T01:51:21.457Z",
+      "last_scraped": "2026-11-30T05:21:27.320Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:visa": {
-      "last_scraped": "2026-11-28T01:51:21.563Z",
+      "last_scraped": "2026-11-30T05:21:27.354Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:mastercard": {
-      "last_scraped": "2026-11-28T01:51:21.625Z",
+      "last_scraped": "2026-11-30T05:21:27.393Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:paypal": {
-      "last_scraped": "2026-11-28T01:51:21.684Z",
+      "last_scraped": "2026-11-30T05:21:27.428Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:uber": {
-      "last_scraped": "2026-11-28T01:51:21.747Z",
+      "last_scraped": "2026-11-30T05:21:27.468Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:adobe": {
-      "last_scraped": "2026-11-28T01:51:21.805Z",
+      "last_scraped": "2026-11-30T05:21:27.505Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:salesforce": {
-      "last_scraped": "2026-11-28T01:51:21.865Z",
+      "last_scraped": "2026-11-30T05:21:27.541Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:cisco": {
-      "last_scraped": "2026-11-28T01:51:21.923Z",
+      "last_scraped": "2026-11-30T05:21:27.578Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:ibm": {
-      "last_scraped": "2026-11-28T01:51:21.982Z",
+      "last_scraped": "2026-11-30T05:21:27.613Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:expedia": {
-      "last_scraped": "2026-11-28T01:51:22.045Z",
+      "last_scraped": "2026-11-30T05:21:27.646Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:bookingcom": {
-      "last_scraped": "2026-11-28T01:51:22.104Z",
+      "last_scraped": "2026-11-30T05:21:27.683Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:ge": {
-      "last_scraped": "2026-11-28T01:51:22.165Z",
+      "last_scraped": "2026-11-30T05:21:27.719Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:honeywell": {
-      "last_scraped": "2026-11-28T01:51:22.228Z",
+      "last_scraped": "2026-11-30T05:21:27.754Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:siemens": {
-      "last_scraped": "2026-11-28T01:51:22.287Z",
+      "last_scraped": "2026-11-30T05:21:27.798Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:medtronic": {
-      "last_scraped": "2026-11-28T01:51:22.348Z",
+      "last_scraped": "2026-11-30T05:21:27.830Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:deloitte": {
-      "last_scraped": "2026-11-28T01:51:22.405Z",
+      "last_scraped": "2026-11-30T05:21:27.865Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:accenture": {
-      "last_scraped": "2026-11-28T01:51:22.466Z",
+      "last_scraped": "2026-11-30T05:21:27.900Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:capgemini": {
-      "last_scraped": "2026-11-28T01:51:22.527Z",
+      "last_scraped": "2026-11-30T05:21:27.952Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:thoughtworks": {
-      "last_scraped": "2026-11-28T01:51:22.594Z",
+      "last_scraped": "2026-11-30T05:21:27.997Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:tcs": {
-      "last_scraped": "2026-11-28T01:51:22.958Z",
+      "last_scraped": "2026-11-30T05:21:28.208Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "87 jobs, none in India",
+      "received": 87,
       "consecutive_errors": 0
     },
     "greenhouse:infosys": {
-      "last_scraped": "2026-11-28T01:51:23.016Z",
+      "last_scraped": "2026-11-30T05:21:28.244Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:wipro": {
-      "last_scraped": "2026-11-28T01:51:23.076Z",
+      "last_scraped": "2026-11-30T05:21:28.279Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:hcltech": {
-      "last_scraped": "2026-11-28T01:51:23.136Z",
+      "last_scraped": "2026-11-30T05:21:28.315Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:ltimindtree": {
-      "last_scraped": "2026-11-28T01:51:23.198Z",
+      "last_scraped": "2026-11-30T05:21:28.368Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:persistent": {
-      "last_scraped": "2026-11-28T01:51:23.259Z",
+      "last_scraped": "2026-11-30T05:21:28.421Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:epam": {
-      "last_scraped": "2026-11-28T01:51:23.424Z",
+      "last_scraped": "2026-11-30T05:21:28.470Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:servicenow": {
-      "last_scraped": "2026-11-28T01:51:23.574Z",
+      "last_scraped": "2026-11-30T05:21:28.504Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:cloudflare": {
-      "last_scraped": "2026-11-28T01:51:23.863Z",
+      "last_scraped": "2026-11-30T05:21:28.714Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "534 jobs, none in India",
+      "received": 534,
       "consecutive_errors": 0
     },
     "greenhouse:datadog": {
-      "last_scraped": "2026-11-28T01:51:24.120Z",
+      "last_scraped": "2026-11-30T05:21:28.917Z",
       "last_count": 7,
       "status": "ok",
       "error": null,
+      "received": 392,
       "consecutive_errors": 0
     },
     "greenhouse:qualcomm": {
-      "last_scraped": "2026-11-28T01:51:24.183Z",
+      "last_scraped": "2026-11-30T05:21:28.957Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:intel": {
-      "last_scraped": "2026-11-28T01:51:24.245Z",
+      "last_scraped": "2026-11-30T05:21:28.994Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:samsung": {
-      "last_scraped": "2026-11-28T01:51:24.306Z",
+      "last_scraped": "2026-11-30T05:21:29.025Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:netflix": {
-      "last_scraped": "2026-11-28T01:51:24.377Z",
+      "last_scraped": "2026-11-30T05:21:29.059Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:stripe": {
-      "last_scraped": "2026-11-28T01:51:24.605Z",
+      "last_scraped": "2026-11-30T05:21:29.293Z",
       "last_count": 42,
       "status": "ok",
       "error": null,
+      "received": 769,
       "consecutive_errors": 0
     },
     "greenhouse:anthropic": {
-      "last_scraped": "2026-11-28T01:51:24.829Z",
+      "last_scraped": "2026-11-30T05:21:29.493Z",
       "last_count": 7,
       "status": "ok",
       "error": null,
+      "received": 634,
       "consecutive_errors": 0
     },
     "greenhouse:figma": {
-      "last_scraped": "2026-11-28T01:51:25.043Z",
+      "last_scraped": "2026-11-30T05:21:29.684Z",
       "last_count": 2,
       "status": "ok",
       "error": null,
+      "received": 140,
       "consecutive_errors": 0
     },
     "greenhouse:coinbase": {
-      "last_scraped": "2026-11-28T01:51:25.399Z",
+      "last_scraped": "2026-11-30T05:21:29.880Z",
       "last_count": 10,
       "status": "ok",
       "error": null,
+      "received": 257,
       "consecutive_errors": 0
     },
     "greenhouse:airtable": {
-      "last_scraped": "2026-11-28T01:51:25.610Z",
+      "last_scraped": "2026-11-30T05:21:30.080Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "7 jobs, none in India",
+      "received": 7,
       "consecutive_errors": 0
     },
     "greenhouse:asana": {
-      "last_scraped": "2026-11-28T01:51:25.828Z",
+      "last_scraped": "2026-11-30T05:21:30.270Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "107 jobs, none in India",
+      "received": 107,
       "consecutive_errors": 0
     },
     "greenhouse:hubspot": {
-      "last_scraped": "2026-11-28T01:51:25.889Z",
+      "last_scraped": "2026-11-30T05:21:30.311Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:amplitude": {
-      "last_scraped": "2026-11-28T01:51:25.951Z",
+      "last_scraped": "2026-11-30T05:21:30.347Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:intercom": {
-      "last_scraped": "2026-11-28T01:51:26.167Z",
+      "last_scraped": "2026-11-30T05:21:30.535Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "135 jobs, none in India",
+      "received": 135,
       "consecutive_errors": 0
     },
     "greenhouse:fivetran": {
-      "last_scraped": "2026-11-28T01:51:26.383Z",
+      "last_scraped": "2026-11-30T05:21:30.725Z",
       "last_count": 25,
       "status": "ok",
       "error": null,
+      "received": 200,
       "consecutive_errors": 0
     },
     "greenhouse:twilio": {
-      "last_scraped": "2026-11-28T01:51:26.597Z",
+      "last_scraped": "2026-11-30T05:21:30.916Z",
       "last_count": 16,
       "status": "ok",
       "error": null,
+      "received": 114,
       "consecutive_errors": 0
     },
     "greenhouse:mixpanel": {
-      "last_scraped": "2026-11-28T01:51:26.809Z",
+      "last_scraped": "2026-11-30T05:21:31.105Z",
       "last_count": 4,
       "status": "ok",
       "error": null,
+      "received": 41,
       "consecutive_errors": 0
     },
     "greenhouse:braze": {
-      "last_scraped": "2026-11-28T01:51:27.167Z",
+      "last_scraped": "2026-11-30T05:21:31.299Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "357 jobs, none in India",
+      "received": 357,
       "consecutive_errors": 0
     },
     "greenhouse:klaviyo": {
-      "last_scraped": "2026-11-28T01:51:27.489Z",
+      "last_scraped": "2026-11-30T05:21:31.485Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "124 jobs, none in India",
+      "received": 124,
       "consecutive_errors": 0
     },
     "greenhouse:gong": {
-      "last_scraped": "2026-11-28T01:51:27.548Z",
+      "last_scraped": "2026-11-30T05:21:31.520Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:zendesk": {
-      "last_scraped": "2026-11-28T01:51:27.604Z",
+      "last_scraped": "2026-11-30T05:21:31.557Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:okta": {
-      "last_scraped": "2026-11-28T01:51:27.860Z",
+      "last_scraped": "2026-11-30T05:21:31.754Z",
       "last_count": 104,
       "status": "ok",
       "error": null,
+      "received": 359,
       "consecutive_errors": 0
     },
     "greenhouse:rippling": {
-      "last_scraped": "2026-11-28T01:51:27.919Z",
+      "last_scraped": "2026-11-30T05:21:31.788Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:snowflake": {
-      "last_scraped": "2026-11-28T01:51:27.978Z",
+      "last_scraped": "2026-11-30T05:21:31.822Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:databricks": {
-      "last_scraped": "2026-11-28T01:51:28.213Z",
-      "last_count": 60,
+      "last_scraped": "2026-11-30T05:21:32.033Z",
+      "last_count": 58,
       "status": "ok",
       "error": null,
+      "received": 887,
       "consecutive_errors": 0
     },
     "greenhouse:mongodb": {
-      "last_scraped": "2026-11-28T01:51:28.447Z",
+      "last_scraped": "2026-11-30T05:21:32.243Z",
       "last_count": 70,
       "status": "ok",
       "error": null,
+      "received": 423,
       "consecutive_errors": 0
     },
     "greenhouse:confluent": {
-      "last_scraped": "2026-11-28T01:51:28.509Z",
+      "last_scraped": "2026-11-30T05:21:32.277Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:crowdstrike": {
-      "last_scraped": "2026-11-28T01:51:28.694Z",
+      "last_scraped": "2026-11-30T05:21:32.311Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:paloaltonetworks": {
-      "last_scraped": "2026-11-28T01:51:28.751Z",
+      "last_scraped": "2026-11-30T05:21:32.343Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:newrelic": {
-      "last_scraped": "2026-11-28T01:51:28.964Z",
-      "last_count": 5,
+      "last_scraped": "2026-11-30T05:21:32.532Z",
+      "last_count": 4,
       "status": "ok",
       "error": null,
+      "received": 41,
       "consecutive_errors": 0
     },
     "greenhouse:supabase": {
-      "last_scraped": "2026-11-28T01:51:29.025Z",
+      "last_scraped": "2026-11-30T05:21:32.568Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:dbtlabs": {
-      "last_scraped": "2026-11-28T01:51:29.084Z",
+      "last_scraped": "2026-11-30T05:21:32.603Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:reddit": {
-      "last_scraped": "2026-11-28T01:51:29.298Z",
+      "last_scraped": "2026-11-30T05:21:32.794Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "149 jobs, none in India",
+      "received": 149,
       "consecutive_errors": 0
     },
     "greenhouse:pinterest": {
-      "last_scraped": "2026-11-28T01:51:29.516Z",
+      "last_scraped": "2026-11-30T05:21:32.984Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "164 jobs, none in India",
+      "received": 164,
       "consecutive_errors": 0
     },
     "greenhouse:airbnb": {
-      "last_scraped": "2026-11-28T01:51:29.744Z",
+      "last_scraped": "2026-11-30T05:21:33.174Z",
       "last_count": 11,
       "status": "ok",
       "error": null,
+      "received": 199,
       "consecutive_errors": 0
     },
     "greenhouse:doordash": {
-      "last_scraped": "2026-11-28T01:51:29.807Z",
+      "last_scraped": "2026-11-30T05:21:33.218Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "greenhouse:discord": {
-      "last_scraped": "2026-11-28T01:51:30.017Z",
+      "last_scraped": "2026-11-30T05:21:33.403Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "30 jobs, none in India",
+      "received": 30,
       "consecutive_errors": 0
     },
     "greenhouse:duolingo": {
-      "last_scraped": "2026-11-28T01:51:30.235Z",
+      "last_scraped": "2026-11-30T05:21:33.593Z",
       "last_count": 1,
       "status": "ok",
       "error": null,
+      "received": 54,
       "consecutive_errors": 0
     },
     "greenhouse:coursera": {
-      "last_scraped": "2026-11-28T01:51:30.450Z",
+      "last_scraped": "2026-11-30T05:21:33.778Z",
       "last_count": 1,
       "status": "ok",
       "error": null,
+      "received": 35,
       "consecutive_errors": 0
     },
     "lever:meesho": {
-      "last_scraped": "2026-11-28T01:51:30.886Z",
+      "last_scraped": "2026-11-30T05:21:33.973Z",
       "last_count": 63,
       "status": "ok",
       "error": null,
+      "received": 63,
       "consecutive_errors": 0
     },
     "lever:cred": {
-      "last_scraped": "2026-11-28T01:51:31.087Z",
+      "last_scraped": "2026-11-30T05:21:34.188Z",
       "last_count": 10,
       "status": "ok",
       "error": null,
+      "received": 10,
       "consecutive_errors": 0
     },
     "lever:paytm": {
-      "last_scraped": "2026-11-28T01:51:31.726Z",
+      "last_scraped": "2026-11-30T05:21:34.453Z",
       "last_count": 198,
       "status": "ok",
       "error": null,
+      "received": 198,
       "consecutive_errors": 0
     },
     "lever:browserstack": {
-      "last_scraped": "2026-11-28T01:51:31.768Z",
+      "last_scraped": "2026-11-30T05:21:34.505Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:chargebee": {
-      "last_scraped": "2026-11-28T01:51:31.807Z",
+      "last_scraped": "2026-11-30T05:21:34.512Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:clevertap": {
-      "last_scraped": "2026-11-28T01:51:31.848Z",
+      "last_scraped": "2026-11-30T05:21:34.966Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:postman": {
-      "last_scraped": "2026-11-28T01:51:31.890Z",
+      "last_scraped": "2026-11-30T05:21:34.973Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:unacademy": {
-      "last_scraped": "2026-11-28T01:51:31.929Z",
+      "last_scraped": "2026-11-30T05:21:34.980Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:scaler": {
-      "last_scraped": "2026-11-28T01:51:31.968Z",
+      "last_scraped": "2026-11-30T05:21:34.987Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:rapido": {
-      "last_scraped": "2026-11-28T01:51:32.009Z",
+      "last_scraped": "2026-11-30T05:21:35.345Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:mamaearth": {
-      "last_scraped": "2026-11-28T01:51:32.050Z",
+      "last_scraped": "2026-11-30T05:21:35.351Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:pristyncare": {
-      "last_scraped": "2026-11-28T01:51:32.090Z",
+      "last_scraped": "2026-11-30T05:21:35.357Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:springworks": {
-      "last_scraped": "2026-11-28T01:51:32.135Z",
+      "last_scraped": "2026-11-30T05:21:38.683Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:khatabook": {
-      "last_scraped": "2026-11-28T01:51:32.176Z",
+      "last_scraped": "2026-11-30T05:21:38.697Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:apna": {
-      "last_scraped": "2026-11-28T01:51:32.217Z",
+      "last_scraped": "2026-11-30T05:21:38.705Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:udaan": {
-      "last_scraped": "2026-11-28T01:51:32.552Z",
+      "last_scraped": "2026-11-30T05:21:38.714Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:rebelfoods": {
-      "last_scraped": "2026-11-28T01:51:32.592Z",
+      "last_scraped": "2026-11-30T05:21:38.720Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:canva": {
-      "last_scraped": "2026-11-28T01:51:32.632Z",
+      "last_scraped": "2026-11-30T05:21:38.829Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:gitlab": {
-      "last_scraped": "2026-11-28T01:51:32.769Z",
+      "last_scraped": "2026-11-30T05:21:39.171Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:shopify": {
-      "last_scraped": "2026-11-28T01:51:32.810Z",
+      "last_scraped": "2026-11-30T05:21:39.186Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:typeform": {
-      "last_scraped": "2026-11-28T01:51:32.851Z",
+      "last_scraped": "2026-11-30T05:21:39.193Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:hotjar": {
-      "last_scraped": "2026-11-28T01:51:32.900Z",
+      "last_scraped": "2026-11-30T05:21:39.200Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:veeva": {
-      "last_scraped": "2026-11-28T01:51:35.083Z",
-      "last_count": 27,
+      "last_scraped": "2026-11-30T05:21:39.983Z",
+      "last_count": 25,
       "status": "ok",
       "error": null,
+      "received": 865,
       "consecutive_errors": 0
     },
     "lever:procore": {
-      "last_scraped": "2026-11-28T01:51:36.284Z",
+      "last_scraped": "2026-11-30T05:21:40.019Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:substack": {
-      "last_scraped": "2026-11-28T01:51:36.324Z",
+      "last_scraped": "2026-11-30T05:21:40.026Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "lever:quizlet": {
-      "last_scraped": "2026-11-28T01:51:36.370Z",
+      "last_scraped": "2026-11-30T05:21:40.207Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:razorpay": {
-      "last_scraped": "2026-11-28T01:51:36.515Z",
+      "last_scraped": "2026-11-30T05:21:40.336Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:setu": {
-      "last_scraped": "2026-11-28T01:51:36.616Z",
+      "last_scraped": "2026-11-30T05:21:40.431Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:jupiter": {
-      "last_scraped": "2026-11-28T01:51:36.722Z",
+      "last_scraped": "2026-11-30T05:21:40.535Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:fi": {
-      "last_scraped": "2026-11-28T01:51:36.832Z",
+      "last_scraped": "2026-11-30T05:21:40.626Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:navi": {
-      "last_scraped": "2026-11-28T01:51:37.069Z",
+      "last_scraped": "2026-11-30T05:21:40.792Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "4 jobs, none in India",
+      "received": 4,
       "consecutive_errors": 0
     },
     "ashby:bharatpe": {
-      "last_scraped": "2026-11-28T01:51:37.302Z",
+      "last_scraped": "2026-11-30T05:21:40.887Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:linear": {
-      "last_scraped": "2026-11-28T01:51:37.482Z",
+      "last_scraped": "2026-11-30T05:21:41.056Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "30 jobs, none in India",
+      "received": 30,
       "consecutive_errors": 0
     },
     "ashby:notion": {
-      "last_scraped": "2026-11-28T01:51:37.711Z",
-      "last_count": 0,
-      "status": "empty",
+      "last_scraped": "2026-11-30T05:21:41.261Z",
+      "last_count": 2,
+      "status": "ok",
       "error": null,
+      "received": 173,
       "consecutive_errors": 0
     },
     "ashby:vercel": {
-      "last_scraped": "2026-11-28T01:51:37.966Z",
+      "last_scraped": "2026-11-30T05:21:41.424Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "ashby:ramp": {
-      "last_scraped": "2026-11-28T01:51:38.212Z",
+      "last_scraped": "2026-11-30T05:21:41.627Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "183 jobs, none in India",
+      "received": 183,
       "consecutive_errors": 0
     },
     "ashby:loom": {
-      "last_scraped": "2026-11-28T01:51:38.453Z",
+      "last_scraped": "2026-11-30T05:21:41.870Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "ashby:retool": {
-      "last_scraped": "2026-11-28T01:51:38.569Z",
+      "last_scraped": "2026-11-30T05:21:41.971Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:elevenlabs": {
-      "last_scraped": "2026-11-28T01:51:38.765Z",
-      "last_count": 0,
-      "status": "empty",
+      "last_scraped": "2026-11-30T05:21:42.156Z",
+      "last_count": 7,
+      "status": "ok",
       "error": null,
+      "received": 106,
       "consecutive_errors": 0
     },
     "ashby:mistral": {
-      "last_scraped": "2026-11-28T01:51:38.855Z",
+      "last_scraped": "2026-11-30T05:21:42.262Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:perplexity": {
-      "last_scraped": "2026-11-28T01:51:39.051Z",
+      "last_scraped": "2026-11-30T05:21:42.450Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "150 jobs, none in India",
+      "received": 150,
       "consecutive_errors": 0
     },
     "ashby:neon": {
-      "last_scraped": "2026-11-28T01:51:39.223Z",
+      "last_scraped": "2026-11-30T05:21:42.700Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "1 jobs, none in India",
+      "received": 1,
       "consecutive_errors": 0
     },
     "ashby:raycast": {
-      "last_scraped": "2026-11-28T01:51:39.542Z",
+      "last_scraped": "2026-11-30T05:21:42.938Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "ashby:resend": {
-      "last_scraped": "2026-11-28T01:51:39.725Z",
+      "last_scraped": "2026-11-30T05:21:43.107Z",
       "last_count": 0,
-      "status": "empty",
+      "status": "filtered",
       "error": null,
+      "note": "11 jobs, none in India",
+      "received": 11,
       "consecutive_errors": 0
     },
     "ashby:jar": {
-      "last_scraped": "2026-11-28T01:51:39.827Z",
+      "last_scraped": "2026-11-30T05:21:43.200Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:campsite": {
-      "last_scraped": "2026-11-28T01:51:39.925Z",
+      "last_scraped": "2026-11-30T05:21:43.320Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:runwayml": {
-      "last_scraped": "2026-11-28T01:51:40.030Z",
+      "last_scraped": "2026-11-30T05:21:43.414Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "ashby:anyscale": {
-      "last_scraped": "2026-11-28T01:51:40.207Z",
-      "last_count": 0,
-      "status": "empty",
+      "last_scraped": "2026-11-30T05:21:43.583Z",
+      "last_count": 5,
+      "status": "ok",
       "error": null,
+      "received": 24,
       "consecutive_errors": 0
     },
     "workable:witatl": {
-      "last_scraped": "2026-11-28T01:51:40.390Z",
+      "last_scraped": "2026-11-30T05:21:43.732Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "workable:freshworks": {
-      "last_scraped": "2026-11-28T01:51:40.486Z",
+      "last_scraped": "2026-11-30T05:21:44.317Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "workable:zoho": {
-      "last_scraped": "2026-11-28T01:51:40.593Z",
+      "last_scraped": "2026-11-30T05:21:44.729Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "workable:exotel": {
-      "last_scraped": "2026-11-28T01:51:40.697Z",
+      "last_scraped": "2026-11-30T05:21:45.152Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "workable:haptik": {
-      "last_scraped": "2026-11-28T01:51:40.789Z",
+      "last_scraped": "2026-11-30T05:21:45.257Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "smartrecruiters:Freshworks": {
-      "last_scraped": "2026-11-28T01:51:41.068Z",
-      "last_count": 0,
-      "status": "empty",
+      "last_scraped": "2026-11-30T05:21:45.598Z",
+      "last_count": 30,
+      "status": "ok",
       "error": null,
+      "received": 30,
       "consecutive_errors": 0
     },
     "smartrecruiters:Visa": {
-      "last_scraped": "2026-11-28T01:51:41.276Z",
+      "last_scraped": "2026-11-30T05:21:46.005Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "smartrecruiters:Booking": {
-      "last_scraped": "2026-11-28T01:51:41.483Z",
+      "last_scraped": "2026-11-30T05:21:46.438Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "smartrecruiters:Zalando": {
-      "last_scraped": "2026-11-28T01:51:41.679Z",
+      "last_scraped": "2026-11-30T05:21:46.867Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
+      "received": 0,
       "consecutive_errors": 0
     },
     "eightfold:aexp.eightfold.ai": {
-      "last_scraped": "2026-11-28T01:51:41.919Z",
+      "last_scraped": "2026-11-30T05:21:46.992Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "eightfold:mastercard.eightfold.ai": {
-      "last_scraped": "2026-11-28T01:51:44.987Z",
+      "last_scraped": "2026-11-30T05:21:50.002Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "request to https://mastercard.eightfold.ai/api/apply/v2/jobs?domain=mastercard.com&location=India&count=10 failed, reason: getaddrinfo ENOTFOUND mastercard.eightfold.ai",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "eightfold:wellsfargo.eightfold.ai": {
-      "last_scraped": "2026-11-28T01:51:45.236Z",
+      "last_scraped": "2026-11-30T05:21:50.138Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 403",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "workday:Target India": {
-      "last_scraped": "2026-11-28T01:51:51.557Z",
+      "last_scraped": "2026-11-30T05:21:50.467Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "workday:Walmart": {
-      "last_scraped": "2026-11-28T01:51:57.683Z",
+      "last_scraped": "2026-11-30T05:21:50.766Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 422",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "workday:SAP": {
-      "last_scraped": "2026-11-28T01:52:05.722Z",
+      "last_scraped": "2026-11-30T05:21:54.327Z",
       "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
+      "status": "error",
+      "error": "HTTP 422",
+      "received": 0,
+      "consecutive_errors": 1
     },
     "workday:Workday": {
-      "last_scraped": "2026-11-28T01:52:48.791Z",
-      "last_count": 0,
-      "status": "error",
-      "error": "Invalid time value",
-      "consecutive_errors": 12
+      "last_scraped": "2026-11-30T05:21:58.430Z",
+      "last_count": 16,
+      "status": "ok",
+      "error": null,
+      "received": 16,
+      "consecutive_errors": 0
     },
     "workday:KPMG India": {
-      "last_scraped": "2026-11-28T01:52:54.777Z",
-      "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
-    },
-    "workday:Texas Instruments": {
-      "last_scraped": "2026-11-28T01:53:00.656Z",
-      "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
-    },
-    "workday:Micron": {
-      "last_scraped": "2026-11-28T01:53:05.064Z",
-      "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
-    },
-    "workday:Lowe's India": {
-      "last_scraped": "2026-11-28T01:53:11.503Z",
-      "last_count": 0,
-      "status": "empty",
-      "error": null,
-      "consecutive_errors": 0
-    },
-    "workday:Applied Materials": {
-      "last_scraped": "2026-11-28T01:53:33.617Z",
+      "last_scraped": "2026-11-30T05:21:58.682Z",
       "last_count": 0,
       "status": "error",
-      "error": "Invalid time value",
-      "consecutive_errors": 228
+      "error": "HTTP 422",
+      "received": 0,
+      "consecutive_errors": 1
+    },
+    "workday:Texas Instruments": {
+      "last_scraped": "2026-11-30T05:22:00.949Z",
+      "last_count": 0,
+      "status": "error",
+      "error": "HTTP 422",
+      "received": 0,
+      "consecutive_errors": 1
+    },
+    "workday:Micron": {
+      "last_scraped": "2026-11-30T05:22:01.356Z",
+      "last_count": 0,
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
+    },
+    "workday:Lowe's India": {
+      "last_scraped": "2026-11-30T05:22:03.755Z",
+      "last_count": 0,
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
+    },
+    "workday:Applied Materials": {
+      "last_scraped": "2026-11-30T05:22:16.233Z",
+      "last_count": 168,
+      "status": "ok",
+      "error": null,
+      "received": 168,
+      "consecutive_errors": 0
     },
     "adzuna_mnc:JPMorgan Chase": {
       "last_scraped": "2026-08-15T19:26:09.876Z",
