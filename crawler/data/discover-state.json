@@ -1,0 +1,171 @@
+{
+ "boards": {
+  "zohorecruit:alfabet.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "alfabet.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 59,
+   "status": "filtered",
+   "reason": "59 jobs, none in India"
+  },
+  "zohorecruit:argopartners.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "argopartners.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 18,
+   "status": "filtered",
+   "reason": "18 jobs, none in India"
+  },
+  "zohorecruit:barraqueiro.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "barraqueiro.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 43,
+   "status": "filtered",
+   "reason": "43 jobs, none in India"
+  },
+  "zohorecruit:fortevillageresort.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "fortevillageresort.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
+  },
+  "zohorecruit:gcgrp.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "gcgrp.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 10,
+   "status": "filtered",
+   "reason": "10 jobs, none in India"
+  },
+  "zohorecruit:ict4you.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "ict4you.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 22,
+   "status": "filtered",
+   "reason": "22 jobs, none in India"
+  },
+  "zohorecruit:ifirma.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "ifirma.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
+  },
+  "zohorecruit:internationalmidwives.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "internationalmidwives.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
+  },
+  "zohorecruit:isconsulting.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "isconsulting.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 0,
+   "status": "empty"
+  },
+  "zohorecruit:jacheteenespagne.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "jacheteenespagne.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
+  },
+  "zohorecruit:jemchildcaresolutions.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "jemchildcaresolutions.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 29,
+   "status": "filtered",
+   "reason": "29 jobs, none in India"
+  },
+  "zohorecruit:newstartgermany.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "newstartgermany.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 36,
+   "status": "filtered",
+   "reason": "36 jobs, none in India"
+  },
+  "zohorecruit:orson-consulting.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "orson-consulting.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 14,
+   "status": "filtered",
+   "reason": "14 jobs, none in India"
+  },
+  "zohorecruit:principedipiemonte.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "principedipiemonte.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 0,
+   "status": "empty"
+  },
+  "zohorecruit:procyonweb.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "procyonweb.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 0,
+   "status": "empty"
+  },
+  "zohorecruit:twodotsdigital.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "twodotsdigital.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
+  },
+  "zohorecruit:wannado.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "wannado.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 9,
+   "status": "filtered",
+   "reason": "9 jobs, none in India"
+  },
+  "zohorecruit:wolq.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "wolq.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
+  },
+  "zohorecruit:yamm.zohorecruit.eu": {
+   "platform": "zohorecruit",
+   "board": "yamm.zohorecruit.eu",
+   "checked": "2026-11-30T05:22:39.490Z",
+   "india": 0,
+   "total": 0,
+   "status": "empty"
+  }
+ }
+}
