@@ -298,3 +298,19 @@ describe('the discovery summary', () => {
     assert.match(md, /- CC-2 \*\.keka\.com: Common Crawl kept failing \(HTTP 502\)/);
   });
 });
+
+describe('archives that reject the server-side filter (HTTP 400, seen on the first real run)', () => {
+  it('fall back quietly and stop sending the filter for that pattern', async () => {
+    const problems = [];
+    const { fn, calls } = fakeNet([
+      { match: (u) => u.includes('filter='), status: 400, body: '' },
+      { match: 'showNumPages=true', body: '{"pages":1}' },
+      { match: 'page=0', body: '{"url":"https://acme.zohorecruit.in/jobs/Careers"}\n' },
+    ]);
+    const crawls = [{ id: 'CC-2', api: 'https://cc/CC-2-index' }, { id: 'CC-1', api: 'https://cc/CC-1-index' }];
+    const urls = await listUrls(fn, crawls, '*.zohorecruit.in', { filter: '~url:/jobs', opts: fast, onProblem: (m) => problems.push(m) });
+    assert.equal(urls.size, 1);
+    assert.deepEqual(problems, [], 'a rejected filter is not a problem');
+    assert.equal(calls.filter((c) => c.url.includes('filter=')).length, 1, 'the filter is sent once, then dropped');
+  });
+});

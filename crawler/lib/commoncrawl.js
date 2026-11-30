@@ -58,8 +58,9 @@ export async function latestCrawls(fetchFn, count = 3, opts) {
  */
 export async function listUrls(fetchFn, crawls, pattern, { keep = () => true, filter, maxPagesPerCrawl = 200, opts, onProblem = () => {} } = {}) {
   const urls = new Set();
+  let noFilter = false;
   for (const crawl of crawls) {
-    const attempts = filter ? [filter, null] : [null];
+    const attempts = filter && !noFilter ? [filter, null] : [null];
     for (const f of attempts) {
       // `filter` narrows huge domains server-side ("~url:x" = URL contains x).
       const q = `${crawl.api}?url=${pattern}&output=json&fl=url${f ? `&filter=${encodeURIComponent(f)}` : ''}`;
@@ -68,6 +69,12 @@ export async function listUrls(fetchFn, crawls, pattern, { keep = () => true, fi
         const info = await getText(fetchFn, `${q}&showNumPages=true&pageSize=1`, opts);
         try { pages = JSON.parse(info || '{"pages":0}').pages || 0; } catch { pages = 0; }
       } catch (e) {
+        // HTTP 400: this archive rejects the server-side filter. Not a problem worth reporting:
+        // ask without it (`keep` still filters), and stop sending it for this pattern.
+        if (f && e.status === 400) {
+          noFilter = true;
+          continue;
+        }
         onProblem(`${crawl.id} ${pattern}${f ? ' (filtered)' : ''}: ${e.message}`);
         continue; // try without the filter, or give up on this crawl
       }

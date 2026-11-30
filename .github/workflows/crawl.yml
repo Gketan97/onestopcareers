@@ -50,7 +50,7 @@ jobs:
         with:
           node-version: '20'
       - name: Install dependencies
-        run: npm install
+        run: npm ci
       # Broken crawler code must never publish: tests run before every crawl.
       - name: Run crawler tests
         run: npm test
@@ -96,7 +96,7 @@ jobs:
           else
             JOBS=$(node -e "const d=require('./data/meta.json');console.log(d.count)")
             git commit -m "chore: crawl ${{ steps.mode.outputs.label }} — ${JOBS} jobs [skip ci]"
-            git pull --rebase
+            git pull --rebase --autostash
             git push
           fi
       - name: Purge jsDelivr cache

@@ -41,7 +41,7 @@ jobs:
         with:
           node-version: '20'
       - name: Install dependencies
-        run: npm install
+        run: npm ci
       - name: Run crawler tests
         run: npm test
       - name: Discover and check boards
@@ -66,6 +66,6 @@ jobs:
           else
             BOARDS=$(node -e "try{const d=require('./config/discovered.json');console.log(Object.values(d.platforms).flat().length)}catch{console.log('progress only')}")
             git commit -m "chore: board discovery — ${BOARDS} boards with India jobs [skip ci]"
-            git pull --rebase
+            git pull --rebase --autostash
             git push
           fi

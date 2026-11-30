@@ -157,3 +157,9 @@ and the next run tries the index again.
 than 36 hours old. Point a free uptime monitor at it (see the site's README).
 
 **Taking a company off the site:** add it to `config/companies.json` with `"status": "inactive"`.
+
+**v12.1 (30 Nov 2026):** both workflows install with `npm ci` (exactly what the lock file says, without
+rewriting it) and pull with `git pull --rebase --autostash`. Before this, `npm install` rewrote the
+tracked `package-lock.json` on GitHub's machine, so the pull before pushing refused to run ("cannot pull
+with rebase: You have unstaged changes") and runs failed to save. An archive that rejects Common Crawl's
+server-side filter (HTTP 400) is now asked without it, quietly.
