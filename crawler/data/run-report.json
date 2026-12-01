@@ -1,8 +1,8 @@
 {
-  "at": "2026-11-30T05:22:17.130Z",
+  "at": "2026-12-01T08:55:16.788Z",
   "mode": "INCREMENTAL",
-  "count": 577,
-  "previous": 423,
+  "count": 613,
+  "previous": 577,
   "healthy": false,
   "protect": false,
   "problems": [
@@ -15,8 +15,8 @@
       "filtered": 11,
       "empty": 1,
       "error": 85,
-      "jobs": 443,
-      "received": 6338,
+      "jobs": 442,
+      "received": 6278,
       "problems": [
         {
           "company": "PhonePe",
@@ -406,7 +406,7 @@
           "company": "TCS",
           "slug": "tcs",
           "status": "filtered",
-          "reason": "87 jobs, none in India"
+          "reason": "86 jobs, none in India"
         },
         {
           "company": "Infosys",
@@ -454,7 +454,7 @@
           "company": "Cloudflare",
           "slug": "cloudflare",
           "status": "filtered",
-          "reason": "534 jobs, none in India"
+          "reason": "539 jobs, none in India"
         },
         {
           "company": "Qualcomm",
@@ -484,13 +484,13 @@
           "company": "Airtable",
           "slug": "airtable",
           "status": "filtered",
-          "reason": "7 jobs, none in India"
+          "reason": "8 jobs, none in India"
         },
         {
           "company": "Asana",
           "slug": "asana",
           "status": "filtered",
-          "reason": "107 jobs, none in India"
+          "reason": "104 jobs, none in India"
         },
         {
           "company": "HubSpot",
@@ -508,19 +508,19 @@
           "company": "Intercom",
           "slug": "intercom",
           "status": "filtered",
-          "reason": "135 jobs, none in India"
+          "reason": "132 jobs, none in India"
         },
         {
           "company": "Braze",
           "slug": "braze",
           "status": "filtered",
-          "reason": "357 jobs, none in India"
+          "reason": "358 jobs, none in India"
         },
         {
           "company": "Klaviyo",
           "slug": "klaviyo",
           "status": "filtered",
-          "reason": "124 jobs, none in India"
+          "reason": "125 jobs, none in India"
         },
         {
           "company": "Gong",
@@ -580,13 +580,13 @@
           "company": "Reddit",
           "slug": "reddit",
           "status": "filtered",
-          "reason": "149 jobs, none in India"
+          "reason": "150 jobs, none in India"
         },
         {
           "company": "Pinterest",
           "slug": "pinterest",
           "status": "filtered",
-          "reason": "164 jobs, none in India"
+          "reason": "159 jobs, none in India"
         },
         {
           "company": "DoorDash",
@@ -598,7 +598,7 @@
           "company": "Discord",
           "slug": "discord",
           "status": "filtered",
-          "reason": "30 jobs, none in India"
+          "reason": "29 jobs, none in India"
         }
       ]
     },
@@ -608,8 +608,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 22,
-      "jobs": 296,
-      "received": 1136,
+      "jobs": 290,
+      "received": 1131,
       "problems": [
         {
           "company": "BrowserStack",
@@ -806,7 +806,7 @@
           "company": "Ramp",
           "slug": "ramp",
           "status": "filtered",
-          "reason": "183 jobs, none in India"
+          "reason": "181 jobs, none in India"
         },
         {
           "company": "Loom",
@@ -830,7 +830,7 @@
           "company": "Perplexity",
           "slug": "perplexity",
           "status": "filtered",
-          "reason": "150 jobs, none in India"
+          "reason": "148 jobs, none in India"
         },
         {
           "company": "Neon",
@@ -975,8 +975,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 7,
-      "jobs": 184,
-      "received": 184,
+      "jobs": 183,
+      "received": 183,
       "problems": [
         {
           "company": "Target India",
