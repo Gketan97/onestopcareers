@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-02T15:33:17.060Z",
+  "at": "2026-12-03T20:08:26.306Z",
   "mode": "INCREMENTAL",
-  "count": 623,
-  "previous": 613,
+  "count": 626,
+  "previous": 623,
   "healthy": false,
   "protect": false,
   "problems": [
@@ -15,8 +15,8 @@
       "filtered": 11,
       "empty": 1,
       "error": 85,
-      "jobs": 452,
-      "received": 6291,
+      "jobs": 450,
+      "received": 6325,
       "problems": [
         {
           "company": "PhonePe",
@@ -100,7 +100,7 @@
           "company": "Porter",
           "slug": "porter",
           "status": "filtered",
-          "reason": "4 jobs, none in India"
+          "reason": "5 jobs, none in India"
         },
         {
           "company": "Juspay",
@@ -454,7 +454,7 @@
           "company": "Cloudflare",
           "slug": "cloudflare",
           "status": "filtered",
-          "reason": "544 jobs, none in India"
+          "reason": "543 jobs, none in India"
         },
         {
           "company": "Qualcomm",
@@ -484,13 +484,13 @@
           "company": "Airtable",
           "slug": "airtable",
           "status": "filtered",
-          "reason": "8 jobs, none in India"
+          "reason": "9 jobs, none in India"
         },
         {
           "company": "Asana",
           "slug": "asana",
           "status": "filtered",
-          "reason": "102 jobs, none in India"
+          "reason": "107 jobs, none in India"
         },
         {
           "company": "HubSpot",
@@ -514,13 +514,13 @@
           "company": "Braze",
           "slug": "braze",
           "status": "filtered",
-          "reason": "363 jobs, none in India"
+          "reason": "376 jobs, none in India"
         },
         {
           "company": "Klaviyo",
           "slug": "klaviyo",
           "status": "filtered",
-          "reason": "125 jobs, none in India"
+          "reason": "130 jobs, none in India"
         },
         {
           "company": "Gong",
@@ -580,13 +580,13 @@
           "company": "Reddit",
           "slug": "reddit",
           "status": "filtered",
-          "reason": "148 jobs, none in India"
+          "reason": "160 jobs, none in India"
         },
         {
           "company": "Pinterest",
           "slug": "pinterest",
           "status": "filtered",
-          "reason": "154 jobs, none in India"
+          "reason": "151 jobs, none in India"
         },
         {
           "company": "DoorDash",
@@ -598,7 +598,7 @@
           "company": "Discord",
           "slug": "discord",
           "status": "filtered",
-          "reason": "30 jobs, none in India"
+          "reason": "31 jobs, none in India"
         }
       ]
     },
@@ -608,8 +608,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 22,
-      "jobs": 289,
-      "received": 1145,
+      "jobs": 287,
+      "received": 1148,
       "problems": [
         {
           "company": "BrowserStack",
@@ -752,7 +752,7 @@
       "empty": 3,
       "error": 10,
       "jobs": 14,
-      "received": 681,
+      "received": 660,
       "problems": [
         {
           "company": "Razorpay",
@@ -806,7 +806,7 @@
           "company": "Ramp",
           "slug": "ramp",
           "status": "filtered",
-          "reason": "181 jobs, none in India"
+          "reason": "173 jobs, none in India"
         },
         {
           "company": "Loom",
@@ -830,7 +830,7 @@
           "company": "Perplexity",
           "slug": "perplexity",
           "status": "filtered",
-          "reason": "146 jobs, none in India"
+          "reason": "145 jobs, none in India"
         },
         {
           "company": "Neon",
@@ -848,7 +848,7 @@
           "company": "Resend",
           "slug": "resend",
           "status": "filtered",
-          "reason": "11 jobs, none in India"
+          "reason": "8 jobs, none in India"
         },
         {
           "company": "Jar",
@@ -917,8 +917,8 @@
       "filtered": 0,
       "empty": 3,
       "error": 0,
-      "jobs": 22,
-      "received": 22,
+      "jobs": 23,
+      "received": 23,
       "problems": [
         {
           "company": "Visa India",
@@ -975,8 +975,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 7,
-      "jobs": 183,
-      "received": 183,
+      "jobs": 182,
+      "received": 182,
       "problems": [
         {
           "company": "Target India",
