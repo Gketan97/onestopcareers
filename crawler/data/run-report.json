@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-05T01:40:49.194Z",
+  "at": "2026-12-06T00:52:08.855Z",
   "mode": "INCREMENTAL",
-  "count": 609,
-  "previous": 626,
+  "count": 600,
+  "previous": 609,
   "healthy": false,
   "protect": false,
   "problems": [
@@ -15,8 +15,8 @@
       "filtered": 11,
       "empty": 1,
       "error": 85,
-      "jobs": 446,
-      "received": 6326,
+      "jobs": 445,
+      "received": 6331,
       "problems": [
         {
           "company": "PhonePe",
@@ -454,7 +454,7 @@
           "company": "Cloudflare",
           "slug": "cloudflare",
           "status": "filtered",
-          "reason": "538 jobs, none in India"
+          "reason": "539 jobs, none in India"
         },
         {
           "company": "Qualcomm",
@@ -508,7 +508,7 @@
           "company": "Intercom",
           "slug": "intercom",
           "status": "filtered",
-          "reason": "127 jobs, none in India"
+          "reason": "130 jobs, none in India"
         },
         {
           "company": "Braze",
@@ -586,7 +586,7 @@
           "company": "Pinterest",
           "slug": "pinterest",
           "status": "filtered",
-          "reason": "144 jobs, none in India"
+          "reason": "145 jobs, none in India"
         },
         {
           "company": "DoorDash",
@@ -608,8 +608,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 22,
-      "jobs": 278,
-      "received": 1137,
+      "jobs": 280,
+      "received": 1139,
       "problems": [
         {
           "company": "BrowserStack",
@@ -752,7 +752,7 @@
       "empty": 3,
       "error": 10,
       "jobs": 14,
-      "received": 668,
+      "received": 667,
       "problems": [
         {
           "company": "Razorpay",
@@ -794,7 +794,7 @@
           "company": "Linear",
           "slug": "linear",
           "status": "filtered",
-          "reason": "31 jobs, none in India"
+          "reason": "30 jobs, none in India"
         },
         {
           "company": "Vercel",
