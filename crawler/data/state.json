@@ -13,11 +13,11 @@
       }
     }
   },
-  "last_full_run": "2026-12-06T00:52:08.860Z",
-  "last_run_count": 600,
+  "last_full_run": "2026-12-07T01:06:40.009Z",
+  "last_run_count": 598,
   "companies": {
     "greenhouse:razorpaysoftwareprivatelimited": {
-      "last_scraped": "2026-12-06T00:51:21.688Z",
+      "last_scraped": "2026-12-07T01:05:36.191Z",
       "last_count": 16,
       "status": "ok",
       "error": null,
@@ -25,15 +25,15 @@
       "consecutive_errors": 0
     },
     "greenhouse:phonepe": {
-      "last_scraped": "2026-12-06T00:51:21.741Z",
+      "last_scraped": "2026-12-07T01:05:36.256Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:groww": {
-      "last_scraped": "2026-12-06T00:51:21.983Z",
+      "last_scraped": "2026-12-07T01:05:36.635Z",
       "last_count": 9,
       "status": "ok",
       "error": null,
@@ -41,7 +41,7 @@
       "consecutive_errors": 0
     },
     "greenhouse:inmobi": {
-      "last_scraped": "2026-12-06T00:51:22.193Z",
+      "last_scraped": "2026-12-07T01:05:36.855Z",
       "last_count": 50,
       "status": "ok",
       "error": null,
@@ -49,87 +49,87 @@
       "consecutive_errors": 0
     },
     "greenhouse:zepto": {
-      "last_scraped": "2026-12-06T00:51:22.244Z",
+      "last_scraped": "2026-12-07T01:05:36.916Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:nykaa": {
-      "last_scraped": "2026-12-06T00:51:22.297Z",
+      "last_scraped": "2026-12-07T01:05:36.975Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:swiggy": {
-      "last_scraped": "2026-12-06T00:51:22.350Z",
+      "last_scraped": "2026-12-07T01:05:37.034Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:zomato": {
-      "last_scraped": "2026-12-06T00:51:22.409Z",
+      "last_scraped": "2026-12-07T01:05:37.095Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:dream11": {
-      "last_scraped": "2026-12-06T00:51:22.467Z",
+      "last_scraped": "2026-12-07T01:05:37.155Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:delhivery": {
-      "last_scraped": "2026-12-06T00:51:22.520Z",
+      "last_scraped": "2026-12-07T01:05:37.212Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:policybazaar": {
-      "last_scraped": "2026-12-06T00:51:22.572Z",
+      "last_scraped": "2026-12-07T01:05:37.270Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:pharmeasy": {
-      "last_scraped": "2026-12-06T00:51:22.625Z",
+      "last_scraped": "2026-12-07T01:05:37.327Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:moglix": {
-      "last_scraped": "2026-12-06T00:51:22.682Z",
+      "last_scraped": "2026-12-07T01:05:37.386Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:acko": {
-      "last_scraped": "2026-12-06T00:51:22.733Z",
+      "last_scraped": "2026-12-07T01:05:37.446Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:digit": {
-      "last_scraped": "2026-12-06T00:51:22.937Z",
+      "last_scraped": "2026-12-07T01:05:37.655Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -137,15 +137,15 @@
       "consecutive_errors": 0
     },
     "greenhouse:zetwerk": {
-      "last_scraped": "2026-12-06T00:51:23.001Z",
+      "last_scraped": "2026-12-07T01:05:37.713Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:porter": {
-      "last_scraped": "2026-12-06T00:51:23.277Z",
+      "last_scraped": "2026-12-07T01:05:37.927Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -154,407 +154,407 @@
       "consecutive_errors": 0
     },
     "greenhouse:juspay": {
-      "last_scraped": "2026-12-06T00:51:23.327Z",
+      "last_scraped": "2026-12-07T01:05:37.989Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:cashfree": {
-      "last_scraped": "2026-12-06T00:51:23.375Z",
+      "last_scraped": "2026-12-07T01:05:38.050Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:smallcase": {
-      "last_scraped": "2026-12-06T00:51:23.433Z",
+      "last_scraped": "2026-12-07T01:05:38.107Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:kreditbee": {
-      "last_scraped": "2026-12-06T00:51:23.488Z",
+      "last_scraped": "2026-12-07T01:05:38.170Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:cars24": {
-      "last_scraped": "2026-12-06T00:51:23.548Z",
+      "last_scraped": "2026-12-07T01:05:38.228Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:spinny": {
-      "last_scraped": "2026-12-06T00:51:23.597Z",
+      "last_scraped": "2026-12-07T01:05:38.289Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:shiprocket": {
-      "last_scraped": "2026-12-06T00:51:23.649Z",
+      "last_scraped": "2026-12-07T01:05:38.350Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:innovaccer": {
-      "last_scraped": "2026-12-06T00:51:23.699Z",
+      "last_scraped": "2026-12-07T01:05:38.409Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:moengage": {
-      "last_scraped": "2026-12-06T00:51:23.752Z",
+      "last_scraped": "2026-12-07T01:05:38.466Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:lambdatest": {
-      "last_scraped": "2026-12-06T00:51:23.811Z",
+      "last_scraped": "2026-12-07T01:05:38.528Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:sprinklr": {
-      "last_scraped": "2026-12-06T00:51:23.868Z",
+      "last_scraped": "2026-12-07T01:05:38.589Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:darwinbox": {
-      "last_scraped": "2026-12-06T00:51:23.919Z",
+      "last_scraped": "2026-12-07T01:05:38.651Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:leadsquared": {
-      "last_scraped": "2026-12-06T00:51:23.978Z",
+      "last_scraped": "2026-12-07T01:05:38.714Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:whatfix": {
-      "last_scraped": "2026-12-06T00:51:24.038Z",
+      "last_scraped": "2026-12-07T01:05:38.773Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:zerodha": {
-      "last_scraped": "2026-12-06T00:51:24.089Z",
+      "last_scraped": "2026-12-07T01:05:38.836Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:bharatpe": {
-      "last_scraped": "2026-12-06T00:51:24.141Z",
+      "last_scraped": "2026-12-07T01:05:38.898Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:perfios": {
-      "last_scraped": "2026-12-06T00:51:24.194Z",
+      "last_scraped": "2026-12-07T01:05:38.957Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:moneyview": {
-      "last_scraped": "2026-12-06T00:51:24.251Z",
+      "last_scraped": "2026-12-07T01:05:39.017Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:lenskart": {
-      "last_scraped": "2026-12-06T00:51:24.317Z",
+      "last_scraped": "2026-12-07T01:05:39.077Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:blackbuck": {
-      "last_scraped": "2026-12-06T00:51:24.377Z",
+      "last_scraped": "2026-12-07T01:05:39.135Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:healthifyme": {
-      "last_scraped": "2026-12-06T00:51:24.432Z",
+      "last_scraped": "2026-12-07T01:05:39.194Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:curefit": {
-      "last_scraped": "2026-12-06T00:51:24.486Z",
+      "last_scraped": "2026-12-07T01:05:39.255Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:urbancompany": {
-      "last_scraped": "2026-12-06T00:51:24.545Z",
+      "last_scraped": "2026-12-07T01:05:39.314Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:innoviti": {
-      "last_scraped": "2026-12-06T00:51:24.596Z",
+      "last_scraped": "2026-12-07T01:05:39.374Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:mintifi": {
-      "last_scraped": "2026-12-06T00:51:24.648Z",
+      "last_scraped": "2026-12-07T01:05:39.438Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:ninjacart": {
-      "last_scraped": "2026-12-06T00:51:24.703Z",
+      "last_scraped": "2026-12-07T01:05:39.538Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:dehaat": {
-      "last_scraped": "2026-12-06T00:51:24.869Z",
+      "last_scraped": "2026-12-07T01:05:39.601Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:vedantu": {
-      "last_scraped": "2026-12-06T00:51:24.929Z",
+      "last_scraped": "2026-12-07T01:05:39.660Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:upgrad": {
-      "last_scraped": "2026-12-06T00:51:25.003Z",
+      "last_scraped": "2026-12-07T01:05:39.722Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:testbook": {
-      "last_scraped": "2026-12-06T00:51:25.059Z",
+      "last_scraped": "2026-12-07T01:05:39.779Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:eruditus": {
-      "last_scraped": "2026-12-06T00:51:25.137Z",
+      "last_scraped": "2026-12-07T01:05:39.840Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:simplilearn": {
-      "last_scraped": "2026-12-06T00:51:25.194Z",
+      "last_scraped": "2026-12-07T01:05:39.899Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:visa": {
-      "last_scraped": "2026-12-06T00:51:25.248Z",
+      "last_scraped": "2026-12-07T01:05:39.957Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:mastercard": {
-      "last_scraped": "2026-12-06T00:51:25.299Z",
+      "last_scraped": "2026-12-07T01:05:40.014Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:paypal": {
-      "last_scraped": "2026-12-06T00:51:25.393Z",
+      "last_scraped": "2026-12-07T01:05:40.076Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:uber": {
-      "last_scraped": "2026-12-06T00:51:25.444Z",
+      "last_scraped": "2026-12-07T01:05:40.136Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:adobe": {
-      "last_scraped": "2026-12-06T00:51:25.496Z",
+      "last_scraped": "2026-12-07T01:05:40.192Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:salesforce": {
-      "last_scraped": "2026-12-06T00:51:25.565Z",
+      "last_scraped": "2026-12-07T01:05:40.254Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:cisco": {
-      "last_scraped": "2026-12-06T00:51:25.619Z",
+      "last_scraped": "2026-12-07T01:05:40.312Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:ibm": {
-      "last_scraped": "2026-12-06T00:51:25.672Z",
+      "last_scraped": "2026-12-07T01:05:40.372Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:expedia": {
-      "last_scraped": "2026-12-06T00:51:25.725Z",
+      "last_scraped": "2026-12-07T01:05:40.430Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:bookingcom": {
-      "last_scraped": "2026-12-06T00:51:25.798Z",
+      "last_scraped": "2026-12-07T01:05:40.488Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:ge": {
-      "last_scraped": "2026-12-06T00:51:25.856Z",
+      "last_scraped": "2026-12-07T01:05:40.548Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:honeywell": {
-      "last_scraped": "2026-12-06T00:51:25.910Z",
+      "last_scraped": "2026-12-07T01:05:40.606Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:siemens": {
-      "last_scraped": "2026-12-06T00:51:25.965Z",
+      "last_scraped": "2026-12-07T01:05:40.667Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:medtronic": {
-      "last_scraped": "2026-12-06T00:51:26.022Z",
+      "last_scraped": "2026-12-07T01:05:40.725Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:deloitte": {
-      "last_scraped": "2026-12-06T00:51:26.076Z",
+      "last_scraped": "2026-12-07T01:05:40.783Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:accenture": {
-      "last_scraped": "2026-12-06T00:51:26.141Z",
+      "last_scraped": "2026-12-07T01:05:40.887Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:capgemini": {
-      "last_scraped": "2026-12-06T00:51:26.192Z",
+      "last_scraped": "2026-12-07T01:05:40.949Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:thoughtworks": {
-      "last_scraped": "2026-12-06T00:51:26.255Z",
+      "last_scraped": "2026-12-07T01:05:41.020Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:tcs": {
-      "last_scraped": "2026-12-06T00:51:26.499Z",
+      "last_scraped": "2026-12-07T01:05:41.350Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -563,72 +563,72 @@
       "consecutive_errors": 0
     },
     "greenhouse:infosys": {
-      "last_scraped": "2026-12-06T00:51:26.554Z",
+      "last_scraped": "2026-12-07T01:05:41.413Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:wipro": {
-      "last_scraped": "2026-12-06T00:51:26.608Z",
+      "last_scraped": "2026-12-07T01:05:41.471Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:hcltech": {
-      "last_scraped": "2026-12-06T00:51:26.663Z",
+      "last_scraped": "2026-12-07T01:05:41.536Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:ltimindtree": {
-      "last_scraped": "2026-12-06T00:51:26.718Z",
+      "last_scraped": "2026-12-07T01:05:41.596Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:persistent": {
-      "last_scraped": "2026-12-06T00:51:26.865Z",
+      "last_scraped": "2026-12-07T01:05:41.657Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:epam": {
-      "last_scraped": "2026-12-06T00:51:26.925Z",
+      "last_scraped": "2026-12-07T01:05:41.718Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:servicenow": {
-      "last_scraped": "2026-12-06T00:51:27.039Z",
+      "last_scraped": "2026-12-07T01:05:41.778Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:cloudflare": {
-      "last_scraped": "2026-12-06T00:51:27.261Z",
+      "last_scraped": "2026-12-07T01:05:42.006Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
-      "note": "539 jobs, none in India",
-      "received": 539,
+      "note": "540 jobs, none in India",
+      "received": 540,
       "consecutive_errors": 0
     },
     "greenhouse:datadog": {
-      "last_scraped": "2026-12-06T00:51:27.484Z",
+      "last_scraped": "2026-12-07T01:05:42.231Z",
       "last_count": 6,
       "status": "ok",
       "error": null,
@@ -636,55 +636,55 @@
       "consecutive_errors": 0
     },
     "greenhouse:qualcomm": {
-      "last_scraped": "2026-12-06T00:51:27.595Z",
+      "last_scraped": "2026-12-07T01:05:42.291Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:intel": {
-      "last_scraped": "2026-12-06T00:51:27.726Z",
+      "last_scraped": "2026-12-07T01:05:42.348Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:samsung": {
-      "last_scraped": "2026-12-06T00:51:27.781Z",
+      "last_scraped": "2026-12-07T01:05:42.406Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:netflix": {
-      "last_scraped": "2026-12-06T00:51:27.903Z",
+      "last_scraped": "2026-12-07T01:05:42.465Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:stripe": {
-      "last_scraped": "2026-12-06T00:51:28.132Z",
-      "last_count": 43,
+      "last_scraped": "2026-12-07T01:05:42.695Z",
+      "last_count": 44,
       "status": "ok",
       "error": null,
-      "received": 750,
+      "received": 751,
       "consecutive_errors": 0
     },
     "greenhouse:anthropic": {
-      "last_scraped": "2026-12-06T00:51:28.370Z",
+      "last_scraped": "2026-12-07T01:05:42.917Z",
       "last_count": 7,
       "status": "ok",
       "error": null,
-      "received": 667,
+      "received": 666,
       "consecutive_errors": 0
     },
     "greenhouse:figma": {
-      "last_scraped": "2026-12-06T00:51:28.582Z",
+      "last_scraped": "2026-12-07T01:05:43.134Z",
       "last_count": 2,
       "status": "ok",
       "error": null,
@@ -692,7 +692,7 @@
       "consecutive_errors": 0
     },
     "greenhouse:coinbase": {
-      "last_scraped": "2026-12-06T00:51:28.800Z",
+      "last_scraped": "2026-12-07T01:05:43.384Z",
       "last_count": 8,
       "status": "ok",
       "error": null,
@@ -700,7 +700,7 @@
       "consecutive_errors": 0
     },
     "greenhouse:airtable": {
-      "last_scraped": "2026-12-06T00:51:29.009Z",
+      "last_scraped": "2026-12-07T01:05:43.603Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -709,7 +709,7 @@
       "consecutive_errors": 0
     },
     "greenhouse:asana": {
-      "last_scraped": "2026-12-06T00:51:29.299Z",
+      "last_scraped": "2026-12-07T01:05:43.823Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -718,23 +718,23 @@
       "consecutive_errors": 0
     },
     "greenhouse:hubspot": {
-      "last_scraped": "2026-12-06T00:51:29.357Z",
+      "last_scraped": "2026-12-07T01:05:43.888Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:amplitude": {
-      "last_scraped": "2026-12-06T00:51:29.479Z",
+      "last_scraped": "2026-12-07T01:05:43.949Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:intercom": {
-      "last_scraped": "2026-12-06T00:51:29.688Z",
+      "last_scraped": "2026-12-07T01:05:44.163Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -743,15 +743,15 @@
       "consecutive_errors": 0
     },
     "greenhouse:fivetran": {
-      "last_scraped": "2026-12-06T00:51:29.897Z",
+      "last_scraped": "2026-12-07T01:05:44.374Z",
       "last_count": 25,
       "status": "ok",
       "error": null,
-      "received": 186,
+      "received": 183,
       "consecutive_errors": 0
     },
     "greenhouse:twilio": {
-      "last_scraped": "2026-12-06T00:51:30.162Z",
+      "last_scraped": "2026-12-07T01:05:44.587Z",
       "last_count": 15,
       "status": "ok",
       "error": null,
@@ -759,7 +759,7 @@
       "consecutive_errors": 0
     },
     "greenhouse:mixpanel": {
-      "last_scraped": "2026-12-06T00:51:30.381Z",
+      "last_scraped": "2026-12-07T01:05:44.916Z",
       "last_count": 4,
       "status": "ok",
       "error": null,
@@ -767,16 +767,16 @@
       "consecutive_errors": 0
     },
     "greenhouse:braze": {
-      "last_scraped": "2026-12-06T00:51:30.691Z",
+      "last_scraped": "2026-12-07T01:05:45.134Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
-      "note": "389 jobs, none in India",
-      "received": 389,
+      "note": "388 jobs, none in India",
+      "received": 388,
       "consecutive_errors": 0
     },
     "greenhouse:klaviyo": {
-      "last_scraped": "2026-12-06T00:51:30.901Z",
+      "last_scraped": "2026-12-07T01:05:45.349Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -785,55 +785,55 @@
       "consecutive_errors": 0
     },
     "greenhouse:gong": {
-      "last_scraped": "2026-12-06T00:51:30.955Z",
+      "last_scraped": "2026-12-07T01:05:45.428Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:zendesk": {
-      "last_scraped": "2026-12-06T00:51:31.015Z",
+      "last_scraped": "2026-12-07T01:05:45.507Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:okta": {
-      "last_scraped": "2026-12-06T00:51:31.317Z",
+      "last_scraped": "2026-12-07T01:05:45.876Z",
       "last_count": 105,
       "status": "ok",
       "error": null,
-      "received": 360,
+      "received": 358,
       "consecutive_errors": 0
     },
     "greenhouse:rippling": {
-      "last_scraped": "2026-12-06T00:51:31.432Z",
+      "last_scraped": "2026-12-07T01:05:45.935Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:snowflake": {
-      "last_scraped": "2026-12-06T00:51:31.484Z",
+      "last_scraped": "2026-12-07T01:05:45.996Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:databricks": {
-      "last_scraped": "2026-12-06T00:51:31.809Z",
-      "last_count": 62,
+      "last_scraped": "2026-12-07T01:05:46.257Z",
+      "last_count": 61,
       "status": "ok",
       "error": null,
-      "received": 847,
+      "received": 845,
       "consecutive_errors": 0
     },
     "greenhouse:mongodb": {
-      "last_scraped": "2026-12-06T00:51:32.073Z",
+      "last_scraped": "2026-12-07T01:05:46.554Z",
       "last_count": 73,
       "status": "ok",
       "error": null,
@@ -841,55 +841,55 @@
       "consecutive_errors": 0
     },
     "greenhouse:confluent": {
-      "last_scraped": "2026-12-06T00:51:32.196Z",
+      "last_scraped": "2026-12-07T01:05:46.610Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:crowdstrike": {
-      "last_scraped": "2026-12-06T00:51:32.256Z",
+      "last_scraped": "2026-12-07T01:05:46.666Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:paloaltonetworks": {
-      "last_scraped": "2026-12-06T00:51:32.306Z",
+      "last_scraped": "2026-12-07T01:05:46.724Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:newrelic": {
-      "last_scraped": "2026-12-06T00:51:32.515Z",
-      "last_count": 7,
+      "last_scraped": "2026-12-07T01:05:46.944Z",
+      "last_count": 6,
       "status": "ok",
       "error": null,
-      "received": 42,
+      "received": 40,
       "consecutive_errors": 0
     },
     "greenhouse:supabase": {
-      "last_scraped": "2026-12-06T00:51:32.569Z",
+      "last_scraped": "2026-12-07T01:05:47.008Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:dbtlabs": {
-      "last_scraped": "2026-12-06T00:51:32.686Z",
+      "last_scraped": "2026-12-07T01:05:47.068Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:reddit": {
-      "last_scraped": "2026-12-06T00:51:32.896Z",
+      "last_scraped": "2026-12-07T01:05:47.285Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -898,7 +898,7 @@
       "consecutive_errors": 0
     },
     "greenhouse:pinterest": {
-      "last_scraped": "2026-12-06T00:51:33.140Z",
+      "last_scraped": "2026-12-07T01:05:47.498Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -907,7 +907,7 @@
       "consecutive_errors": 0
     },
     "greenhouse:airbnb": {
-      "last_scraped": "2026-12-06T00:51:33.355Z",
+      "last_scraped": "2026-12-07T01:05:47.718Z",
       "last_count": 9,
       "status": "ok",
       "error": null,
@@ -915,15 +915,15 @@
       "consecutive_errors": 0
     },
     "greenhouse:doordash": {
-      "last_scraped": "2026-12-06T00:51:33.414Z",
+      "last_scraped": "2026-12-07T01:05:47.786Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "greenhouse:discord": {
-      "last_scraped": "2026-12-06T00:51:33.623Z",
+      "last_scraped": "2026-12-07T01:05:47.998Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -932,7 +932,7 @@
       "consecutive_errors": 0
     },
     "greenhouse:duolingo": {
-      "last_scraped": "2026-12-06T00:51:33.829Z",
+      "last_scraped": "2026-12-07T01:05:48.215Z",
       "last_count": 1,
       "status": "ok",
       "error": null,
@@ -940,15 +940,15 @@
       "consecutive_errors": 0
     },
     "greenhouse:coursera": {
-      "last_scraped": "2026-12-06T00:51:34.039Z",
+      "last_scraped": "2026-12-07T01:05:48.427Z",
       "last_count": 3,
       "status": "ok",
       "error": null,
-      "received": 34,
+      "received": 33,
       "consecutive_errors": 0
     },
     "lever:meesho": {
-      "last_scraped": "2026-12-06T00:51:34.589Z",
+      "last_scraped": "2026-12-07T01:05:48.858Z",
       "last_count": 60,
       "status": "ok",
       "error": null,
@@ -956,7 +956,7 @@
       "consecutive_errors": 0
     },
     "lever:cred": {
-      "last_scraped": "2026-12-06T00:51:34.806Z",
+      "last_scraped": "2026-12-07T01:05:49.096Z",
       "last_count": 11,
       "status": "ok",
       "error": null,
@@ -964,7 +964,7 @@
       "consecutive_errors": 0
     },
     "lever:paytm": {
-      "last_scraped": "2026-12-06T00:51:35.480Z",
+      "last_scraped": "2026-12-07T01:05:49.402Z",
       "last_count": 184,
       "status": "ok",
       "error": null,
@@ -972,159 +972,159 @@
       "consecutive_errors": 0
     },
     "lever:browserstack": {
-      "last_scraped": "2026-12-06T00:51:35.616Z",
+      "last_scraped": "2026-12-07T01:05:49.447Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:chargebee": {
-      "last_scraped": "2026-12-06T00:51:35.675Z",
+      "last_scraped": "2026-12-07T01:05:49.667Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:clevertap": {
-      "last_scraped": "2026-12-06T00:51:35.734Z",
+      "last_scraped": "2026-12-07T01:05:49.707Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:postman": {
-      "last_scraped": "2026-12-06T00:51:35.792Z",
+      "last_scraped": "2026-12-07T01:05:49.748Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:unacademy": {
-      "last_scraped": "2026-12-06T00:51:35.852Z",
+      "last_scraped": "2026-12-07T01:05:49.794Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:scaler": {
-      "last_scraped": "2026-12-06T00:51:35.911Z",
+      "last_scraped": "2026-12-07T01:05:49.841Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:rapido": {
-      "last_scraped": "2026-12-06T00:51:35.969Z",
+      "last_scraped": "2026-12-07T01:05:49.954Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:mamaearth": {
-      "last_scraped": "2026-12-06T00:51:36.031Z",
+      "last_scraped": "2026-12-07T01:05:50.190Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:pristyncare": {
-      "last_scraped": "2026-12-06T00:51:36.247Z",
+      "last_scraped": "2026-12-07T01:05:52.368Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:springworks": {
-      "last_scraped": "2026-12-06T00:51:36.306Z",
+      "last_scraped": "2026-12-07T01:05:52.409Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:khatabook": {
-      "last_scraped": "2026-12-06T00:51:36.366Z",
+      "last_scraped": "2026-12-07T01:05:52.450Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:apna": {
-      "last_scraped": "2026-12-06T00:51:36.754Z",
+      "last_scraped": "2026-12-07T01:05:52.489Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:udaan": {
-      "last_scraped": "2026-12-06T00:51:36.933Z",
+      "last_scraped": "2026-12-07T01:05:52.529Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:rebelfoods": {
-      "last_scraped": "2026-12-06T00:51:36.991Z",
+      "last_scraped": "2026-12-07T01:05:52.630Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:canva": {
-      "last_scraped": "2026-12-06T00:51:37.053Z",
+      "last_scraped": "2026-12-07T01:05:52.671Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:gitlab": {
-      "last_scraped": "2026-12-06T00:51:37.111Z",
+      "last_scraped": "2026-12-07T01:05:52.936Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:shopify": {
-      "last_scraped": "2026-12-06T00:51:37.172Z",
+      "last_scraped": "2026-12-07T01:05:52.978Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:typeform": {
-      "last_scraped": "2026-12-06T00:51:37.289Z",
+      "last_scraped": "2026-12-07T01:05:53.021Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:hotjar": {
-      "last_scraped": "2026-12-06T00:51:37.346Z",
+      "last_scraped": "2026-12-07T01:05:53.072Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:veeva": {
-      "last_scraped": "2026-12-06T00:51:38.030Z",
+      "last_scraped": "2026-12-07T01:05:53.810Z",
       "last_count": 25,
       "status": "ok",
       "error": null,
@@ -1132,63 +1132,63 @@
       "consecutive_errors": 0
     },
     "lever:procore": {
-      "last_scraped": "2026-12-06T00:51:38.088Z",
+      "last_scraped": "2026-12-07T01:05:54.817Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:substack": {
-      "last_scraped": "2026-12-06T00:51:38.148Z",
+      "last_scraped": "2026-12-07T01:05:54.857Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "lever:quizlet": {
-      "last_scraped": "2026-12-06T00:51:38.209Z",
+      "last_scraped": "2026-12-07T01:05:54.896Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:razorpay": {
-      "last_scraped": "2026-12-06T00:51:38.301Z",
+      "last_scraped": "2026-12-07T01:05:55.033Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:setu": {
-      "last_scraped": "2026-12-06T00:51:38.364Z",
+      "last_scraped": "2026-12-07T01:05:55.140Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:jupiter": {
-      "last_scraped": "2026-12-06T00:51:38.413Z",
+      "last_scraped": "2026-12-07T01:05:55.229Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:fi": {
-      "last_scraped": "2026-12-06T00:51:38.462Z",
+      "last_scraped": "2026-12-07T01:05:55.337Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:navi": {
-      "last_scraped": "2026-12-06T00:51:38.676Z",
+      "last_scraped": "2026-12-07T01:05:55.513Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -1197,15 +1197,15 @@
       "consecutive_errors": 0
     },
     "ashby:bharatpe": {
-      "last_scraped": "2026-12-06T00:51:38.728Z",
+      "last_scraped": "2026-12-07T01:05:55.620Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:linear": {
-      "last_scraped": "2026-12-06T00:51:38.896Z",
+      "last_scraped": "2026-12-07T01:05:55.794Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -1214,7 +1214,7 @@
       "consecutive_errors": 0
     },
     "ashby:notion": {
-      "last_scraped": "2026-12-06T00:51:39.120Z",
+      "last_scraped": "2026-12-07T01:05:56.020Z",
       "last_count": 2,
       "status": "ok",
       "error": null,
@@ -1222,7 +1222,7 @@
       "consecutive_errors": 0
     },
     "ashby:vercel": {
-      "last_scraped": "2026-12-06T00:51:39.323Z",
+      "last_scraped": "2026-12-07T01:05:56.192Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -1230,7 +1230,7 @@
       "consecutive_errors": 0
     },
     "ashby:ramp": {
-      "last_scraped": "2026-12-06T00:51:39.555Z",
+      "last_scraped": "2026-12-07T01:05:56.409Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -1239,7 +1239,7 @@
       "consecutive_errors": 0
     },
     "ashby:loom": {
-      "last_scraped": "2026-12-06T00:51:39.760Z",
+      "last_scraped": "2026-12-07T01:05:56.579Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -1247,15 +1247,15 @@
       "consecutive_errors": 0
     },
     "ashby:retool": {
-      "last_scraped": "2026-12-06T00:51:39.808Z",
+      "last_scraped": "2026-12-07T01:05:56.600Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:elevenlabs": {
-      "last_scraped": "2026-12-06T00:51:40.001Z",
+      "last_scraped": "2026-12-07T01:05:56.791Z",
       "last_count": 7,
       "status": "ok",
       "error": null,
@@ -1263,15 +1263,15 @@
       "consecutive_errors": 0
     },
     "ashby:mistral": {
-      "last_scraped": "2026-12-06T00:51:40.066Z",
+      "last_scraped": "2026-12-07T01:05:56.881Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:perplexity": {
-      "last_scraped": "2026-12-06T00:51:40.256Z",
+      "last_scraped": "2026-12-07T01:05:57.074Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -1280,7 +1280,7 @@
       "consecutive_errors": 0
     },
     "ashby:neon": {
-      "last_scraped": "2026-12-06T00:51:40.453Z",
+      "last_scraped": "2026-12-07T01:05:57.248Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -1289,7 +1289,7 @@
       "consecutive_errors": 0
     },
     "ashby:raycast": {
-      "last_scraped": "2026-12-06T00:51:40.665Z",
+      "last_scraped": "2026-12-07T01:05:57.417Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -1297,7 +1297,7 @@
       "consecutive_errors": 0
     },
     "ashby:resend": {
-      "last_scraped": "2026-12-06T00:51:40.873Z",
+      "last_scraped": "2026-12-07T01:05:57.590Z",
       "last_count": 0,
       "status": "filtered",
       "error": null,
@@ -1306,31 +1306,31 @@
       "consecutive_errors": 0
     },
     "ashby:jar": {
-      "last_scraped": "2026-12-06T00:51:40.932Z",
+      "last_scraped": "2026-12-07T01:05:57.691Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:campsite": {
-      "last_scraped": "2026-12-06T00:51:41.013Z",
+      "last_scraped": "2026-12-07T01:05:57.790Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:runwayml": {
-      "last_scraped": "2026-12-06T00:51:41.062Z",
+      "last_scraped": "2026-12-07T01:05:57.883Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "ashby:anyscale": {
-      "last_scraped": "2026-12-06T00:51:41.269Z",
+      "last_scraped": "2026-12-07T01:05:58.061Z",
       "last_count": 5,
       "status": "ok",
       "error": null,
@@ -1338,15 +1338,15 @@
       "consecutive_errors": 0
     },
     "workable:witatl": {
-      "last_scraped": "2026-12-06T00:51:41.420Z",
+      "last_scraped": "2026-12-07T01:05:58.237Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "workable:freshworks": {
-      "last_scraped": "2026-12-06T00:51:41.801Z",
+      "last_scraped": "2026-12-07T01:05:58.649Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -1354,7 +1354,7 @@
       "consecutive_errors": 0
     },
     "workable:zoho": {
-      "last_scraped": "2026-12-06T00:51:42.175Z",
+      "last_scraped": "2026-12-07T01:05:59.064Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -1362,7 +1362,7 @@
       "consecutive_errors": 0
     },
     "workable:exotel": {
-      "last_scraped": "2026-12-06T00:51:42.551Z",
+      "last_scraped": "2026-12-07T01:05:59.554Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -1370,15 +1370,15 @@
       "consecutive_errors": 0
     },
     "workable:haptik": {
-      "last_scraped": "2026-12-06T00:51:42.616Z",
+      "last_scraped": "2026-12-07T01:05:59.658Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "smartrecruiters:Freshworks": {
-      "last_scraped": "2026-12-06T00:51:42.850Z",
+      "last_scraped": "2026-12-07T01:05:59.996Z",
       "last_count": 23,
       "status": "ok",
       "error": null,
@@ -1386,7 +1386,7 @@
       "consecutive_errors": 0
     },
     "smartrecruiters:Visa": {
-      "last_scraped": "2026-12-06T00:51:43.162Z",
+      "last_scraped": "2026-12-07T01:06:00.472Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -1394,7 +1394,7 @@
       "consecutive_errors": 0
     },
     "smartrecruiters:Booking": {
-      "last_scraped": "2026-12-06T00:51:43.500Z",
+      "last_scraped": "2026-12-07T01:06:00.874Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -1402,7 +1402,7 @@
       "consecutive_errors": 0
     },
     "smartrecruiters:Zalando": {
-      "last_scraped": "2026-12-06T00:51:43.846Z",
+      "last_scraped": "2026-12-07T01:06:01.321Z",
       "last_count": 0,
       "status": "empty",
       "error": null,
@@ -1410,55 +1410,55 @@
       "consecutive_errors": 0
     },
     "eightfold:aexp.eightfold.ai": {
-      "last_scraped": "2026-12-06T00:51:44.291Z",
+      "last_scraped": "2026-12-07T01:06:01.566Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "eightfold:mastercard.eightfold.ai": {
-      "last_scraped": "2026-12-06T00:51:47.528Z",
+      "last_scraped": "2026-12-07T01:06:04.792Z",
       "last_count": 0,
       "status": "error",
       "error": "request to https://mastercard.eightfold.ai/api/apply/v2/jobs?domain=mastercard.com&location=India&count=10 failed, reason: getaddrinfo ENOTFOUND mastercard.eightfold.ai",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "eightfold:wellsfargo.eightfold.ai": {
-      "last_scraped": "2026-12-06T00:51:47.962Z",
+      "last_scraped": "2026-12-07T01:06:05.008Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 403",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "workday:Target India": {
-      "last_scraped": "2026-12-06T00:51:48.317Z",
+      "last_scraped": "2026-12-07T01:06:07.573Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "workday:Walmart": {
-      "last_scraped": "2026-12-06T00:51:48.655Z",
+      "last_scraped": "2026-12-07T01:06:09.977Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 422",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "workday:SAP": {
-      "last_scraped": "2026-12-06T00:51:52.052Z",
+      "last_scraped": "2026-12-07T01:06:13.646Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 422",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "workday:Workday": {
-      "last_scraped": "2026-12-06T00:51:55.799Z",
+      "last_scraped": "2026-12-07T01:06:17.452Z",
       "last_count": 13,
       "status": "ok",
       "error": null,
@@ -1466,39 +1466,39 @@
       "consecutive_errors": 0
     },
     "workday:KPMG India": {
-      "last_scraped": "2026-12-06T00:51:56.127Z",
+      "last_scraped": "2026-12-07T01:06:20.012Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 422",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "workday:Texas Instruments": {
-      "last_scraped": "2026-12-06T00:51:56.440Z",
+      "last_scraped": "2026-12-07T01:06:22.461Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 422",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "workday:Micron": {
-      "last_scraped": "2026-12-06T00:51:56.851Z",
+      "last_scraped": "2026-12-07T01:06:25.080Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "workday:Lowe's India": {
-      "last_scraped": "2026-12-06T00:51:59.356Z",
+      "last_scraped": "2026-12-07T01:06:27.691Z",
       "last_count": 0,
       "status": "error",
       "error": "HTTP 404",
       "received": 0,
-      "consecutive_errors": 6
+      "consecutive_errors": 7
     },
     "workday:Applied Materials": {
-      "last_scraped": "2026-12-06T00:52:08.222Z",
+      "last_scraped": "2026-12-07T01:06:39.082Z",
       "last_count": 160,
       "status": "ok",
       "error": null,

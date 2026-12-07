@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-06T00:52:08.855Z",
+  "at": "2026-12-07T01:06:40.003Z",
   "mode": "INCREMENTAL",
-  "count": 600,
-  "previous": 609,
+  "count": 598,
+  "previous": 600,
   "healthy": false,
   "protect": false,
   "problems": [
@@ -15,8 +15,8 @@
       "filtered": 11,
       "empty": 1,
       "error": 85,
-      "jobs": 445,
-      "received": 6331,
+      "jobs": 444,
+      "received": 6321,
       "problems": [
         {
           "company": "PhonePe",
@@ -454,7 +454,7 @@
           "company": "Cloudflare",
           "slug": "cloudflare",
           "status": "filtered",
-          "reason": "539 jobs, none in India"
+          "reason": "540 jobs, none in India"
         },
         {
           "company": "Qualcomm",
@@ -514,7 +514,7 @@
           "company": "Braze",
           "slug": "braze",
           "status": "filtered",
-          "reason": "389 jobs, none in India"
+          "reason": "388 jobs, none in India"
         },
         {
           "company": "Klaviyo",
