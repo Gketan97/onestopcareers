@@ -1,25 +1,25 @@
 {
   "v": 9,
-  "count": 598,
-  "updated_at": "2026-12-07T01:06:40.009Z",
+  "count": 959,
+  "updated_at": "2026-12-08T06:25:17.464Z",
   "sources": {
-    "greenhouse": 394,
-    "lever": 51,
-    "ashby": 2,
-    "smartrecruiters": 10,
-    "workday": 140,
+    "greenhouse": 422,
+    "lever": 54,
+    "ashby": 332,
+    "smartrecruiters": 11,
+    "workday": 139,
     "manual": 1
   },
   "cities": {
-    "Bengaluru": 409,
-    "India": 40,
-    "Mumbai": 30,
-    "Remote": 19,
-    "Delhi NCR": 79,
-    "Hyderabad": 2,
-    "Chennai": 10,
-    "Pune": 9
+    "Bengaluru": 582,
+    "India": 116,
+    "Mumbai": 56,
+    "Remote": 26,
+    "Delhi NCR": 114,
+    "Pune": 36,
+    "Chennai": 24,
+    "Hyderabad": 5
   },
-  "elapsed_s": 64.1,
+  "elapsed_s": 66.7,
   "mode": "INCREMENTAL"
 }

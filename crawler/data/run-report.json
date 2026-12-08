@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-07T01:06:40.003Z",
+  "at": "2026-12-08T06:25:17.454Z",
   "mode": "INCREMENTAL",
-  "count": 598,
-  "previous": 600,
+  "count": 959,
+  "previous": 598,
   "healthy": false,
   "protect": false,
   "problems": [
@@ -10,13 +10,13 @@
   ],
   "bySource": {
     "greenhouse": {
-      "companies": 115,
-      "ok": 18,
+      "companies": 122,
+      "ok": 25,
       "filtered": 11,
       "empty": 1,
       "error": 85,
-      "jobs": 444,
-      "received": 6321,
+      "jobs": 477,
+      "received": 6530,
       "problems": [
         {
           "company": "PhonePe",
@@ -514,13 +514,13 @@
           "company": "Braze",
           "slug": "braze",
           "status": "filtered",
-          "reason": "388 jobs, none in India"
+          "reason": "375 jobs, none in India"
         },
         {
           "company": "Klaviyo",
           "slug": "klaviyo",
           "status": "filtered",
-          "reason": "131 jobs, none in India"
+          "reason": "128 jobs, none in India"
         },
         {
           "company": "Gong",
@@ -580,13 +580,13 @@
           "company": "Reddit",
           "slug": "reddit",
           "status": "filtered",
-          "reason": "171 jobs, none in India"
+          "reason": "175 jobs, none in India"
         },
         {
           "company": "Pinterest",
           "slug": "pinterest",
           "status": "filtered",
-          "reason": "145 jobs, none in India"
+          "reason": "142 jobs, none in India"
         },
         {
           "company": "DoorDash",
@@ -598,7 +598,7 @@
           "company": "Discord",
           "slug": "discord",
           "status": "filtered",
-          "reason": "32 jobs, none in India"
+          "reason": "31 jobs, none in India"
         }
       ]
     },
@@ -608,8 +608,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 22,
-      "jobs": 280,
-      "received": 1139,
+      "jobs": 283,
+      "received": 1142,
       "problems": [
         {
           "company": "BrowserStack",
@@ -746,13 +746,13 @@
       ]
     },
     "ashby": {
-      "companies": 22,
-      "ok": 3,
-      "filtered": 6,
+      "companies": 111,
+      "ok": 91,
+      "filtered": 7,
       "empty": 3,
       "error": 10,
-      "jobs": 14,
-      "received": 667,
+      "jobs": 772,
+      "received": 7510,
       "problems": [
         {
           "company": "Razorpay",
@@ -794,7 +794,7 @@
           "company": "Linear",
           "slug": "linear",
           "status": "filtered",
-          "reason": "30 jobs, none in India"
+          "reason": "31 jobs, none in India"
         },
         {
           "company": "Vercel",
@@ -830,7 +830,7 @@
           "company": "Perplexity",
           "slug": "perplexity",
           "status": "filtered",
-          "reason": "143 jobs, none in India"
+          "reason": "145 jobs, none in India"
         },
         {
           "company": "Neon",
@@ -867,6 +867,12 @@
           "slug": "runwayml",
           "status": "error",
           "reason": "HTTP 404"
+        },
+        {
+          "company": "Oscilar",
+          "slug": "oscilar",
+          "status": "filtered",
+          "reason": "22 jobs, none in India"
         }
       ]
     },
@@ -917,8 +923,8 @@
       "filtered": 0,
       "empty": 3,
       "error": 0,
-      "jobs": 23,
-      "received": 23,
+      "jobs": 24,
+      "received": 24,
       "problems": [
         {
           "company": "Visa India",
