@@ -1,5 +1,9 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
+
+// The crawler logs its progress. Printed from inside a test file, those lines can corrupt the test runner's own
+// messages ("Unable to deserialize cloned data"), failing a run at random; keep them quiet here.
+console.log = () => {};
 import {
   __setFetch, classifyOutcome, fetchGreenhouse, greenhouseDepartments, makeJob, withDiag, fetchJSON, CONCURRENCY,
 } from '../crawler.js';
@@ -360,6 +364,14 @@ describe('Phenom and Avature career sites (v13.3: United, BCG, Bain)', async () 
     assert.ok(urls.some((u) => u.includes('from=2')));
   });
 
+  it('reads the whole list when a site returns nothing for location=India', async () => {
+    const page = (jobs) => `phApp.ddo = {"eagerLoadRefineSearch":{"totalHits":${jobs.length},"data":{"jobs":${JSON.stringify(jobs)}}}};`;
+    __setFetch(async (url) => res(200, url.includes('location=India') ? page([])
+      : page([{ jobId: 'GGN9', title: 'Associate Analyst', city: 'Gurugram', state: 'Haryana', country: 'India' }, { jobId: 'HOU1', title: 'Analyst', city: 'Houston', country: 'United States' }])));
+    const { value: jobs } = await withDiag(() => fetchPhenom({ n: 'United Airlines', t: 3, c: '#000', host: 'careers.united.com', site: 'us/en' }));
+    assert.deepEqual(jobs.map((x) => x.title), ['Associate Analyst']);
+  });
+
   it('extracts a JSON object safely, braces inside strings included', () => {
     assert.deepEqual(jsonAfter('x = {"k":{"a":"}{","b":[1,{"c":2}]}};', 'k'), { a: '}{', b: [1, { c: 2 }] });
     assert.equal(jsonAfter('<html>nothing</html>', 'k'), null);
@@ -370,7 +382,7 @@ describe('Phenom and Avature career sites (v13.3: United, BCG, Bain)', async () 
       <li><a href="/jobs/FolderDetail/Lead-Platform-Engineer/96570">Lead Platform Engineer</a><div>Bengaluru, Mumbai, New Delhi</div></li></ul>`;
     assert.deepEqual(avatureJobsFromHtml(html, 'https://careers.bain.com/jobs/SearchJobs/India').map((j) => [j.id, j.title, j.location]),
       [['92166', 'Associate, Research & Data Services', 'New Delhi'], ['96570', 'Lead Platform Engineer', 'Bengaluru, Mumbai, New Delhi']]);
-    __setFetch(async (url) => res(200, url.includes('jobOffset=0') ? html : '<p>No results</p>'));
+    __setFetch(async (url) => res(200, url.includes('jobOffset=0') && url.includes('jobRecordsPerPage=50') ? html : '<p>No results</p>'));
     const { value: jobs } = await withDiag(() => fetchAvature({ n: 'Bain & Company', t: 3, c: '#c00', s: 'careers.bain.com/jobs/SearchJobs/India' }));
     assert.equal(jobs.length, 2);
     assert.equal(jobs[1].url, 'https://careers.bain.com/jobs/FolderDetail/Lead-Platform-Engineer/96570');

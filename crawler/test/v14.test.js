@@ -1,0 +1,150 @@
+import assert from 'node:assert/strict';
+import { describe, it } from 'node:test';
+import { readFileSync } from 'node:fs';
+
+// Keep the crawler's progress lines out of the test runner's output (see v13.test.js).
+console.log = () => {};
+import {
+  __setFetch, withDiag, fetchGreenhouse, fetchAmazon, fetchJibe, amazonJob, amazonDate, jibeJob,
+  greenhousePagePosts, greenhousePageJob, CONCURRENCY, classifyOutcome,
+} from '../crawler.js';
+
+const res = (status, body) => ({
+  status, ok: status < 400,
+  headers: { get: () => null },
+  json: async () => body,
+  text: async () => (typeof body === 'string' ? body : JSON.stringify(body)),
+});
+
+describe('Greenhouse job-boards page, when the API says "not found" (v14: Myntra)', () => {
+  const post = (id, title, location) => ({ id, title, location, published_at: '2026-12-08T10:00:00Z', department: { name: 'Product' } });
+  const page = (posts, totalPages) =>
+    `<script>window.__remixContext = {"state":{"loaderData":{"routes/$url_token":{"board":{"name":"Myntra"},"jobPosts":{"data":${JSON.stringify(posts)},"page":1,"total_pages":${totalPages}}}}}};</script>`;
+
+  it('reads the job list from the page', () => {
+    const { posts, totalPages } = greenhousePagePosts(page([post(1, 'Product Manager 3', 'Bengaluru')], 2));
+    assert.equal(posts.length, 1);
+    assert.equal(totalPages, 2);
+    const job = greenhousePageJob({ n: 'Myntra', s: 'myntra', t: 1, c: '#f00' }, posts[0]);
+    assert.equal(job.id, 'gh-1');
+    assert.equal(job.posted_at, '2026-12-08');
+    assert.equal(job.url, 'https://job-boards.greenhouse.io/myntra/jobs/1');
+    assert.equal(job.fn, 'product');
+  });
+
+  it('falls back to the page, pages through it, and counts the run as ok', async () => {
+    const urls = [];
+    __setFetch(async (url) => {
+      urls.push(url);
+      if (url.includes('boards-api')) return res(404, { error: 'not found' });
+      const p = Number(new URL(url).searchParams.get('page'));
+      if (p === 1) return res(200, page([post(1, 'Product Manager 3', 'Bengaluru'), post(2, 'Brand Lead', 'London, UK')], 2));
+      return res(200, page([post(3, 'Data Scientist', 'Bengaluru, Karnataka')], 2));
+    });
+    const { value: jobs, diag } = await withDiag(() => fetchGreenhouse({ n: 'Myntra', s: 'myntra', t: 1, c: '#f00', page: true }));
+    assert.deepEqual(jobs.map((j) => j.id), ['gh-1', 'gh-3']);
+    assert.ok(urls.some((u) => u.includes('page=2')));
+    assert.equal(classifyOutcome(diag, jobs.length).status, 'ok');
+  });
+
+  it('does not read the page for boards without the flag', async () => {
+    const urls = [];
+    __setFetch(async (url) => { urls.push(url); return res(404, {}); });
+    await withDiag(() => fetchGreenhouse({ n: 'Guess', s: 'guess', t: 1, c: '#000' }));
+    assert.equal(urls.length, 1);
+  });
+
+  it('still reports the error when the page has no jobs either', async () => {
+    __setFetch(async (url) => (url.includes('boards-api') ? res(404, {}) : res(200, '<html>Page not found</html>')));
+    const { value: jobs, diag } = await withDiag(() => fetchGreenhouse({ n: 'Gone', s: 'gone', t: 1, c: '#000', page: true }));
+    assert.equal(jobs.length, 0);
+    assert.equal(classifyOutcome(diag, 0).status, 'error');
+  });
+});
+
+describe('Amazon (v14)', () => {
+  const j = (id, title, extra = {}) => ({
+    id_icims: id, title, normalized_location: 'Bengaluru, Karnataka, IND', city: 'Bengaluru', country_code: 'IND',
+    posted_date: 'December  8, 2026', job_path: `/en/jobs/${id}/x`, job_category: 'Business Intelligence', ...extra,
+  });
+
+  it('turns a search result into a job', () => {
+    const job = amazonJob({ n: 'Amazon', t: 3, c: '#f90' }, j('3012345', 'Business Intelligence Engineer'));
+    assert.equal(job.id, 'amz-3012345');
+    assert.equal(job.city, 'Bengaluru');
+    assert.equal(job.posted_at, '2026-12-08');
+    assert.equal(job.url, 'https://www.amazon.jobs/en/jobs/3012345/x');
+    assert.equal(job.fn, 'data');
+    assert.equal(amazonJob({ n: 'Amazon', t: 3 }, j('9', 'Analyst', { country_code: 'USA' })), null);
+    assert.equal(amazonDate('not a date'), '');
+  });
+
+  it('pages 100 at a time, asks for India only, and stops at a short page', async () => {
+    const urls = [];
+    __setFetch(async (url) => {
+      urls.push(url);
+      const offset = Number(new URL(url).searchParams.get('offset'));
+      const n = offset === 0 ? 100 : 7;
+      return res(200, { hits: 107, jobs: Array.from({ length: n }, (_, i) => j(String(offset + i), 'Program Manager')) });
+    });
+    const { value: jobs } = await withDiag(() => fetchAmazon({ n: 'Amazon', t: 3, c: '#f90', s: 'IND' }));
+    assert.equal(jobs.length, 107);
+    assert.equal(urls.length, 2);
+    assert.ok(urls[0].includes('normalized_country_code%5B%5D=IND'));
+  });
+});
+
+describe('Jibe careers sites: ZS (v14)', () => {
+  const co = { n: 'ZS Associates', t: 3, c: '#e02', host: 'jobs.zs.com' };
+  const j = (id, title, loc) => ({ data: { req_id: id, slug: id, title, full_location: loc, posted_date: '2026-11-23T06:39:00+0000', categories: [{ name: 'Insights & Analytics' }] } });
+
+  it('keeps India jobs and links to the job page', async () => {
+    __setFetch(async (url) => {
+      const p = Number(new URL(url).searchParams.get('page'));
+      return res(200, p === 1
+        ? { totalCount: 2, jobs: [j('68386', 'Decision Analytics Associate Consultant', 'Pune, Maharashtra, India'), j('70001', 'Consultant', 'Evanston, IL, United States')] }
+        : { totalCount: 2, jobs: [] });
+    });
+    const { value: jobs } = await withDiag(() => fetchJibe(co));
+    assert.deepEqual(jobs.map((x) => x.url), ['https://jobs.zs.com/jobs/68386?lang=en-us']);
+    assert.equal(jobs[0].posted_at, '2026-11-23');
+    assert.equal(jobs[0].city, 'Pune');
+  });
+
+  it('ignores a job with no title', () => {
+    assert.equal(jibeJob(co, { req_id: '1' }), null);
+  });
+});
+
+describe('company list (v14)', () => {
+  const config = JSON.parse(readFileSync(new URL('../config/companies.json', import.meta.url)));
+  const active = (method) => (config[method] || []).filter((c) => (c.status || 'active') === 'active');
+  const has = (method, name) => active(method).some((c) => c.n === name);
+
+  it('has the boards checked on 10 Dec', () => {
+    for (const n of ['Citi', 'Barclays', 'Bank of America', 'Genpact', 'Gartner', 'JioStar', 'Kantar']) assert.ok(has('workday', n), n);
+    assert.ok(has('smartrecruiters', 'PhonePe'));
+    assert.ok(has('eightfold', 'HSBC'));
+    assert.ok(has('oracle', 'Kotak Mahindra Bank'));
+    assert.ok(has('zohorecruit', 'NPCI'));
+    assert.ok(has('amazon', 'Amazon'));
+    assert.ok(has('jibe', 'ZS Associates'));
+    assert.ok(active('greenhouse').some((c) => c.n === 'Myntra' && c.page === true));
+  });
+
+  it('switches off guessed boards and the old PhonePe board', () => {
+    assert.ok(!has('greenhouse', 'Zomato'));
+    assert.ok(!has('greenhouse', 'PhonePe'));
+    assert.ok(!has('ashby', 'Razorpay'));
+    assert.ok(has('greenhouse', 'Razorpay'));
+  });
+
+  it('gives every Workday entry a well-formed address', () => {
+    for (const c of active('workday')) assert.match(c.api_base, /^https:\/\/[^/]+\.myworkdayjobs\.com\/wday\/cxs\/[^/]+\/[^/]+\/jobs$/, c.n);
+  });
+
+  it('crawls the new platforms one company at a time', () => {
+    assert.equal(CONCURRENCY.amazon, 1);
+    assert.equal(CONCURRENCY.jibe, 1);
+  });
+});

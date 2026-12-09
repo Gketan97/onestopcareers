@@ -29,7 +29,7 @@ const TITLE_RULES = [
   ['security',    / security | infosec| appsec| cyber| soc | gsoc | devsecops| penetration| vulnerability| iam | identity (and|&) access/],
   // The job's own noun beats the domain it works in: "Software Engineer, Finance" is engineering,
   // "Product Manager - Finance" is product, "Data Analyst - Finance" is data.
-  ['data',        / analytics engineer| data scien| data analy| applied scien| applied research| decision scien| ml scientist| machine learning scientist| research scientist/],
+  ['data',        / analytics engineer| business intelligence engineer| bi engineer| data scien| data analy| applied scien| applied research| decision scien| ml scientist| machine learning scientist| research scientist/],
   ['engineering', / engineer | engineers | engineering manager| developer| sde | sdet | swe | programmer| architect| (application|applications|systems|system|technology|technical|it) (development )?analyst/],
   ['bizops',      / business operations| strategy (and|&) operations| strategy (manager|lead|associate|analyst|director|head)| bizops| biz ops| chief of staff| founders? office| corporate development| m&a | strategist/],
   ['product',     / product (manager|owner|lead|head|director|management|ops|operations|specialist|strategist)| head of product| vp product| chief product| apm | associate pm | (senior |group |principal )?pm | technical product/],

@@ -164,6 +164,26 @@ tracked `package-lock.json` on GitHub's machine, so the pull before pushing refu
 with rebase: You have unstaged changes") and runs failed to save. An archive that rejects Common Crawl's
 server-side filter (HTTP 400) is now asked without it, quietly.
 
+## v14: companies from the master list (10 Dec 2026)
+
+Built from the company master list (a sheet of 130 employers by domain and category, with each one's real careers
+platform). Also carries v13.6, which had not been installed.
+
+- **New boards, each checked on its live job site:** Citi, Barclays, Bank of America (BA Continuum India), Genpact,
+  Gartner, JioStar, Kantar, Morningstar, Apollo and Visa's early-careers site (Workday); HSBC (Eightfold); Kotak
+  Mahindra Bank (Oracle); PhonePe (SmartRecruiters `PHONEPELIMITED`, 131 Bengaluru jobs); NPCI (Zoho Recruit);
+  Krafton India (Greenhouse); PriceLabs (Workable).
+- **Amazon** (new `amazon` method): amazon.jobs answers its own search as JSON; India only, 100 a page, newest first.
+- **ZS Associates** (new `jibe` method): iCIMS Jibe careers sites answer `/api/jobs?page=N`.
+- **Myntra:** Greenhouse's API says "not found" while job-boards.greenhouse.io/myntra is live. Boards marked
+  `"page": true` now read that page when the API fails. Only flagged boards do, so discovery stays one request a board.
+- **97 guessed boards switched off** (`inactive`, with a note): each answered "not found" on 9 Dec because its board
+  name was a guess (Zomato, Zepto, Nykaa, Dream11, Delhivery, Netflix and others). Their real careers sites are in the
+  master list; most are own sites that need their own connector. PhonePe's and Razorpay's old entries are `moved`.
+- Classifier: "Business Intelligence Engineer" and "BI Engineer" are analytics, not engineering.
+
+Tests: `test/v14.test.js` (13 new). 146 pass.
+
 ## v13: lessons from open-source crawlers (9 Dec 2026)
 
 Studied five open-source job crawlers and adopted what fits an India-only, official-API crawler:
@@ -208,3 +228,7 @@ New connectors: **Phenom** (`phenom` in companies.json: `{n, host, site}`), whic
 page embeds (United Airlines, BCG); **Avature** (`avature`: `{n, s: "host/jobs/SearchJobs/India"}`), which reads the
 search result pages (Bain). Expedia moved to Workday (wd108 and wd5). Research-and-data and knowledge-analyst roles
 count as analytics. Consulting: Accenture and Alvarez & Marsal (Workday), Roland Berger (SmartRecruiters).
+
+v13.6 (first run results): Phenom falls back to the full job list when a site returns nothing for location=India
+(United Airlines); Avature asks for 50 jobs a page (Bain returned only 10); 15 entries that returned no India jobs or
+an error on 9 Dec are switched off with the reason in `notes`; test logging silenced (it made test runs fail at random).
