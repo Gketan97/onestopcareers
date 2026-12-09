@@ -173,7 +173,7 @@ const SCRAPE_TTL_MS = 23 * 60 * 60 * 1000;
  */
 export const CONCURRENCY = {
   greenhouse: 8, lever: 8, ashby: 4, workable: 3, smartrecruiters: 4, eightfold: 2,
-  workday: 3, keka: 4, zohorecruit: 3, oracle: 2, phenom: 1, avature: 1, workable_feed: 1,
+  workday: 3, keka: 4, zohorecruit: 3, oracle: 2, phenom: 1, avature: 1, amazon: 1, jibe: 1, workable_feed: 1,
 };
 // jsearch runs weekly, not daily — its free tier is 200 requests/month,
 // which a daily 23h TTL would blow through in under two weeks at even a
@@ -498,7 +498,9 @@ function hashStr(s) {
 
 async function fetchGreenhouse(co) {
   const d = await fetchJSON(`https://boards-api.greenhouse.io/v1/boards/${co.s}/jobs?content=false`);
-  if (!d) return [];
+  // v14: some boards (Myntra on 9 Dec) answer "not found" on the API while their job-boards page is live.
+  // Only boards marked "page": true in companies.json read the page, so discovery's probes stay one request each.
+  if (!d) return co.page ? fetchGreenhousePage(co) : [];
   noteReceived((d.jobs || []).length);
   const jobs = [];
   for (const j of (d.jobs || [])) {
@@ -528,6 +530,43 @@ async function fetchGreenhouse(co) {
   }
   await sleep(150);
   return jobs;
+}
+
+/** v14: read Greenhouse's newer job-boards page, which carries its jobs as JSON ("jobPosts"), page by page. */
+async function fetchGreenhousePage(co) {
+  const jobs = [];
+  for (let page = 1; page <= 20; page++) {
+    const html = await fetchText(`https://job-boards.greenhouse.io/${co.s}?page=${page}`, 1);
+    const { posts, totalPages } = greenhousePagePosts(html);
+    if (!posts.length) { if (page === 1 && html) noteError('no jobs found on the job-boards page'); break; }
+    noteReceived(posts.length);
+    for (const j of posts) {
+      const job = greenhousePageJob(co, j);
+      if (job && !jobs.some(x => x.id === job.id)) jobs.push(job);
+    }
+    if (!totalPages || page >= totalPages) break;
+    await sleep(300);
+  }
+  return jobs;
+}
+
+export function greenhousePagePosts(html) {
+  const block = jsonAfter(html, 'jobPosts');
+  const posts = Array.isArray(block?.data) ? block.data : Array.isArray(block?.jobs) ? block.jobs : [];
+  return { posts, totalPages: Number(block?.total_pages || block?.totalPages || 0) };
+}
+
+export function greenhousePageJob(co, j) {
+  if (!j?.id || !j?.title) return null;
+  const loc = typeof j.location === 'string' ? j.location : j.location?.name || '';
+  if (classifyIndia(loc, co.t, 'greenhouse') === 'skip') return null;
+  const when = j.published_at || j.updated_at || j.first_published || '';
+  return makeJob({
+    id: `gh-${j.id}`, title: j.title, company: co.n, location: loc,
+    dept: (typeof j.department === 'string' ? j.department : j.department?.name) || '',
+    url: j.absolute_url || `https://job-boards.greenhouse.io/${co.s}/jobs/${j.id}`,
+    color: co.c, tier: co.t, posted_at: String(when).slice(0, 10), src: 'greenhouse',
+  });
 }
 
 /** Greenhouse /departments → Map(job id → department name), the most specific department winning. */
@@ -1228,10 +1267,14 @@ export function jsonAfter(html, key) {
 async function fetchPhenom(co) {
   const jobs = [];
   const seen = new Set();
-  for (let from = 0; from < 2000;) {
-    const html = await fetchText(`https://${co.host}/${co.site}/search-results?keywords=&location=India&from=${from}&s=1`);
+  // Some Phenom sites ignore or reject location=India; then read the whole list (capped) and keep India jobs.
+  let filter = '&location=India';
+  let cap = 2000;
+  for (let from = 0; from < cap;) {
+    const html = await fetchText(`https://${co.host}/${co.site}/search-results?keywords=${filter}&from=${from}&s=1`);
     const box = jsonAfter(html, 'eagerLoadRefineSearch');
     const list = box?.data?.jobs || [];
+    if (!list.length && from === 0 && filter && box) { filter = ''; cap = 800; continue; }
     if (!list.length) { if (from === 0 && html !== null && !box) noteError('no job list on the search page'); break; }
     noteReceived(list.length);
     for (const j of list) {
@@ -1276,8 +1319,9 @@ export function avatureJobsFromHtml(html, base) {
 async function fetchAvature(co) {
   const jobs = [];
   const base = `https://${co.s}`;
-  for (let offset = 0; offset < 1000; offset += 10) {
-    const html = await fetchText(`${base}${base.includes('?') ? '&' : '?'}jobOffset=${offset}`);
+  const PER = 50;
+  for (let offset = 0; offset < 1000; offset += PER) {
+    const html = await fetchText(`${base}${base.includes('?') ? '&' : '?'}jobRecordsPerPage=${PER}&jobOffset=${offset}`);
     const list = avatureJobsFromHtml(html, base);
     if (!list.length) { if (offset === 0 && html !== null) noteError('no jobs found on the search page'); break; }
     noteReceived(list.length);
@@ -1293,6 +1337,76 @@ async function fetchAvature(co) {
     await sleep(400);
   }
   return jobs;
+}
+
+/** v14 Amazon: amazon.jobs answers its own search as JSON, 100 jobs a page, newest first. */
+async function fetchAmazon(co) {
+  const jobs = [];
+  const seen = new Set();
+  const country = co.s || 'IND';
+  for (let offset = 0; offset < 3000; offset += 100) {
+    const d = await fetchJSON(`https://www.amazon.jobs/en/search.json?normalized_country_code%5B%5D=${country}&result_limit=100&offset=${offset}&sort=recent`);
+    const list = Array.isArray(d?.jobs) ? d.jobs : [];
+    if (!list.length) { if (offset === 0 && d) noteError('no jobs in the search answer'); break; }
+    noteReceived(list.length);
+    for (const j of list) {
+      const job = amazonJob(co, j);
+      if (job && !seen.has(job.id)) { seen.add(job.id); jobs.push(job); }
+    }
+    if (list.length < 100) break;
+    await sleep(300);
+  }
+  return jobs;
+}
+
+export function amazonDate(text) {
+  const t = Date.parse(`${String(text || '').replace(/\s+/g, ' ').trim()} UTC`);
+  return Number.isNaN(t) ? '' : new Date(t).toISOString().slice(0, 10);
+}
+
+export function amazonJob(co, j) {
+  const id = j?.id_icims || j?.id;
+  if (!id || !j.title) return null;
+  if (j.country_code && !/^(IND|IN)$/i.test(j.country_code)) return null;
+  const loc = j.normalized_location || j.location || [j.city, 'India'].filter(Boolean).join(', ');
+  return makeJob({
+    id: `amz-${id}`, title: j.title, company: co.n, location: loc,
+    dept: j.job_category || j.business_category || '',
+    url: j.job_path ? `https://www.amazon.jobs${j.job_path}` : `https://www.amazon.jobs/en/jobs/${id}`,
+    color: co.c, tier: co.t, posted_at: amazonDate(j.posted_date), src: 'amazon',
+  });
+}
+
+/** v14 Jibe (iCIMS) careers sites, such as jobs.zs.com: GET {host}/api/jobs?page=N, 100 jobs a page. */
+async function fetchJibe(co) {
+  const jobs = [];
+  const seen = new Set();
+  for (let page = 1; page <= 30; page++) {
+    const d = await fetchJSON(`https://${co.host}/api/jobs?page=${page}&limit=100&sortBy=posted_date&descending=true&internal=false`);
+    const list = Array.isArray(d?.jobs) ? d.jobs : [];
+    if (!list.length) { if (page === 1 && d) noteError('no jobs in the search answer'); break; }
+    noteReceived(list.length);
+    for (const raw of list) {
+      const job = jibeJob(co, raw?.data || raw);
+      if (job && !seen.has(job.id)) { seen.add(job.id); jobs.push(job); }
+    }
+    if (list.length < 100 || (d.totalCount && page * 100 >= d.totalCount)) break;
+    await sleep(300);
+  }
+  return jobs;
+}
+
+export function jibeJob(co, j) {
+  const id = j?.req_id || j?.slug || j?.id;
+  if (!id || !j.title) return null;
+  const loc = j.full_location || j.location_name || [j.city, j.state, j.country].filter(Boolean).join(', ');
+  if (classifyIndia(loc, co.t, 'jibe') === 'skip') return null;
+  const cat = Array.isArray(j.categories) ? j.categories[0]?.name : j.category;
+  return makeJob({
+    id: `jb-${hashStr(co.host)}-${id}`, title: j.title, company: co.n, location: loc, dept: cat || '',
+    url: j.apply_url && !/\/apply\b/.test(j.apply_url) ? j.apply_url : `https://${co.host}/jobs/${j.slug || id}?lang=en-us`,
+    color: co.c, tier: co.t, posted_at: String(j.posted_date || j.create_date || '').slice(0, 10), src: 'jibe',
+  });
 }
 
 // ── DISPATCH ──────────────────────────────────────────────────────────────────
@@ -1311,7 +1425,7 @@ async function scrapeCompany(method, co, state) {
   const FETCHERS = {
     greenhouse: fetchGreenhouse, lever: fetchLever, ashby: fetchAshby, workable: fetchWorkable,
     smartrecruiters: fetchSmartRecruiters, eightfold: fetchEightfold, workday: fetchWorkday, keka: fetchKeka,
-    zohorecruit: fetchZoho, oracle: fetchOracle, adzuna_mnc: fetchAdzunaMNC, phenom: fetchPhenom, avature: fetchAvature,
+    zohorecruit: fetchZoho, oracle: fetchOracle, adzuna_mnc: fetchAdzunaMNC, phenom: fetchPhenom, avature: fetchAvature, amazon: fetchAmazon, jibe: fetchJibe,
     workable_feed: () => fetchWorkableFeed({ fetchFn: httpFetch, makeJob, noteHttp, noteReceived, noteError }),
   };
   if (!FETCHERS[method]) {
@@ -1530,7 +1644,7 @@ async function main() {
   const skippedCompanies = new Set(); // companies we skipped (will use existing)
 
   // Scrape each method/source group
-  const methods = ['greenhouse','lever','ashby','workable','smartrecruiters','eightfold','workday','keka','zohorecruit','oracle','phenom','avature','workable_feed'];
+  const methods = ['greenhouse','lever','ashby','workable','smartrecruiters','eightfold','workday','keka','zohorecruit','oracle','phenom','avature','amazon','jibe','workable_feed'];
   let feedSkipped = false;
   for (const method of methods) {
     const companies = (CONFIG[method] || []).filter(co => (co.status || 'active') === 'active');
@@ -1771,6 +1885,6 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
 
 export {
   classifyIndia, detectFn, detectSeniority, isAgency, makeJob, dedup, fetchJSON,
-  fetchPhenom, fetchAvature, fetchGreenhouse, fetchLever, fetchAshby, fetchWorkable, fetchSmartRecruiters, fetchEightfold, fetchWorkday,
+  fetchPhenom, fetchAvature, fetchAmazon, fetchJibe, fetchGreenhouse, fetchLever, fetchAshby, fetchWorkable, fetchSmartRecruiters, fetchEightfold, fetchWorkday,
   scrapeCompany, recordState, main, ALL_F, fetchKeka, fetchZoho, fetchOracle, fetchText,
 };
