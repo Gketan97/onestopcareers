@@ -1,0 +1,2018 @@
+{
+ "_comment": "Candidate job boards of companies known to hire in India. discover.js checks these first; each is kept only if it has recent India jobs. Add your own entries the same way: {platform, board, name}.",
+ "source": "openjobs",
+ "credit": "Built from OpenJobs data/companies_v2.json (github.com/outscal/OpenJobs), MIT License, Copyright (c) 2026 Santiago Fernández de Valderrama (original career-ops work), Copyright (c) 2026 Outscal (modifications and additions). Companies whose postings include India; their ATS links read with lib/recognize.js.",
+ "generated_at": "2026-12-09",
+ "boards": [
+  {
+   "platform": "ashby",
+   "board": "bold",
+   "name": "BOLD"
+  },
+  {
+   "platform": "ashby",
+   "board": "cointracker",
+   "name": "CoinTracker"
+  },
+  {
+   "platform": "ashby",
+   "board": "deel",
+   "name": "deel."
+  },
+  {
+   "platform": "ashby",
+   "board": "elevenlabs",
+   "name": "ElevenLabs"
+  },
+  {
+   "platform": "ashby",
+   "board": "ema",
+   "name": "EMA"
+  },
+  {
+   "platform": "ashby",
+   "board": "firecrawl",
+   "name": "Firecrawl"
+  },
+  {
+   "platform": "ashby",
+   "board": "furtherai",
+   "name": "Further AI"
+  },
+  {
+   "platform": "ashby",
+   "board": "Gardens",
+   "name": "Gardens Interactive"
+  },
+  {
+   "platform": "ashby",
+   "board": "hawkeyeinnovations",
+   "name": "Hawkeye Innovations"
+  },
+  {
+   "platform": "ashby",
+   "board": "hightouch",
+   "name": "Hightouch"
+  },
+  {
+   "platform": "ashby",
+   "board": "lilt",
+   "name": "Lilt"
+  },
+  {
+   "platform": "ashby",
+   "board": "sift",
+   "name": "SIFT"
+  },
+  {
+   "platform": "ashby",
+   "board": "zapier",
+   "name": "Zapier"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "addepar1",
+   "name": "Addepar"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "adyen",
+   "name": "Adyen"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "aerospike",
+   "name": "AeroSpike"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "agoda",
+   "name": "Agoda"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "aiserajobs",
+   "name": "Aisera"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "alphasense",
+   "name": "Alpha Sense"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "anthropic",
+   "name": "Anthropic"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "anydesk",
+   "name": "Any Desk"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "arcadiacareers",
+   "name": "Arcadia"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "arkoselabs",
+   "name": "Arkose Labs"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "armada",
+   "name": "Armada"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "atariinc",
+   "name": "Atari"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "aurosglobal",
+   "name": "Auros Global"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "axicorpfinancialservicesptyltd",
+   "name": "Axi"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "banyansoftware",
+   "name": "Banyan Software"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "blenheimchalcotindia",
+   "name": "Blenheim Chalcot India"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "blinkhealth",
+   "name": "Blinkhealth"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "bluevineindia",
+   "name": "Bluevine India"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "bold",
+   "name": "BOLD"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "britive",
+   "name": "Britive"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "canonical",
+   "name": "Canonical"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "capco",
+   "name": "Capco"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "cerebrassystems",
+   "name": "Cerebras Systems"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "chainguard",
+   "name": "ChainGuard"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "commerceiq",
+   "name": "CommerceIQ"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "conga",
+   "name": "conga"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "crunchyroll",
+   "name": "Crunchyroll"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "databricks",
+   "name": "Databricks"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "deepmind",
+   "name": "Deepmind"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "definitivehcindia",
+   "name": "Definitive Healthcare"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "demandbase",
+   "name": "Demandbase"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "devrev",
+   "name": "DevRev"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "dialpad",
+   "name": "Dialpad AI"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "diligentcorporation",
+   "name": "Diligent Corporation"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "domo",
+   "name": "Domo"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "easyship",
+   "name": "Easyship"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "ethernovia",
+   "name": "Ethernovia"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "ethoslife",
+   "name": "Ethos Life"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "eventbriteinc",
+   "name": "Eventbrite"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "falconx",
+   "name": "FalconX"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "fictiv",
+   "name": "Fictiv"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "figma",
+   "name": "Figma"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "fluxon",
+   "name": "Fluxon"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "gatherai",
+   "name": "Gather AI"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "gitlab",
+   "name": "gitlab"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "glance",
+   "name": "Glance"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "gleanwork",
+   "name": "Glean"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "globalhealthcareexchangeinc",
+   "name": "GHX"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "globalizationpartners",
+   "name": "Globalization Partners"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "godaddy",
+   "name": "GoDaddy"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "goguardian",
+   "name": "Go guardian"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "gomotive",
+   "name": "GoMotive"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "groupon",
+   "name": "Groupon"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "hackerrank",
+   "name": "HackerRank"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "hasbro",
+   "name": "Hasbro"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "headoutlinkedin",
+   "name": "Headout"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "headoutreferrals",
+   "name": "Headout"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "hightouch",
+   "name": "Hightouch"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "hudl",
+   "name": "Hudl"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "ibkr",
+   "name": "Interactive Brokers"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "ibkrexternal",
+   "name": "IBKR External"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "inmobi",
+   "name": "InMobi"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "innophaseiot",
+   "name": "InnoPhase IoT"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "instabase",
+   "name": "Instabase"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "instawork",
+   "name": "Instawork"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "interfaceai",
+   "name": "Interface AI"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "janestreet",
+   "name": "Jane Street"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "jumio",
+   "name": "Jumio"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "kraftonindia",
+   "name": "Krafton India "
+  },
+  {
+   "platform": "greenhouse",
+   "board": "kulficollective",
+   "name": "Kulfi Collective"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "landor",
+   "name": "Landor"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "legion",
+   "name": "legion"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "litmus46",
+   "name": "Litmus"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "merqube",
+   "name": "Merqube"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "miqdigital",
+   "name": "MiQ"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "mixpanel",
+   "name": "Mixpanel"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "moloco",
+   "name": "Moloco"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "moniepoint",
+   "name": "Moniepoint"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "newglobesandbox",
+   "name": "New Globe"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "newrelic",
+   "name": "New Relic"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "nice",
+   "name": "Nice"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "nightfall",
+   "name": "Nightfall AI"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "oliverplus",
+   "name": "Oliver Plus"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "oliverseapac",
+   "name": "Oliver Agency"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "onarchipelago",
+   "name": "Archipelago"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "openai",
+   "name": "OpenAI"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "opendoor",
+   "name": "Opendoor"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "oportun",
+   "name": "oportun"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "pay2dc",
+   "name": "Pay2"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "phonepe",
+   "name": "PhonePe"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "poppulo",
+   "name": "Populla"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "postman",
+   "name": "Postman"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "prophecysimpledatalabs",
+   "name": "Prophecy"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "putnamassociatesllc",
+   "name": "Putnam"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "quince",
+   "name": "quience"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "reddit",
+   "name": "Reddit"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "reltio",
+   "name": "Reltio"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "remotecom",
+   "name": "Remote"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "roblox",
+   "name": "Roblox"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "rockstargames",
+   "name": "Rockstar Games"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "simplisafe",
+   "name": "SimpliSafe"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "singlestore",
+   "name": "Single Store"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "smartbear",
+   "name": "smartbear"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "sonymusicasiacareers",
+   "name": "Sony Music Career"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "spauldingridge",
+   "name": "Spaulding Ridge"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "stage",
+   "name": "Stage"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "sumologic",
+   "name": "Sumo logic"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "surveymonkey",
+   "name": "Survay Monkey"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "taboola",
+   "name": "Taboola"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "taketwo",
+   "name": "Take-Two Interactive"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "techholding",
+   "name": "techholding"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "tekion",
+   "name": "Tekion Corp"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "tellius",
+   "name": "Tellius"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "telnyx54",
+   "name": "Telnyx"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "temporaltechnologies",
+   "name": "Temporal Technologies"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "thenewyorktimes",
+   "name": "The New York Times"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "theorchard",
+   "name": "The Orchard"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "thousandeyes",
+   "name": "Thousand Eyes"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "tide",
+   "name": "Tide"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "toast",
+   "name": "Toast"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "trailerpark",
+   "name": "Trailer park group"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "truecaller",
+   "name": "truecaller"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "udemy",
+   "name": "Udemy"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "vimeo",
+   "name": "Vimeo"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "wongdoody",
+   "name": "WongDoody"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "workato",
+   "name": "Workato"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "wrike",
+   "name": "Wrike"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "zenoti",
+   "name": "Zenoti"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "zinnia",
+   "name": "Zinnia"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "zscaler",
+   "name": "Zscaler"
+  },
+  {
+   "platform": "greenhouse",
+   "board": "zuora",
+   "name": "Zuora"
+  },
+  {
+   "platform": "keka",
+   "board": "eccentric",
+   "name": "Eccentric"
+  },
+  {
+   "platform": "keka",
+   "board": "iion",
+   "name": "IION"
+  },
+  {
+   "platform": "keka",
+   "board": "impronics",
+   "name": "Impronics Technologies"
+  },
+  {
+   "platform": "keka",
+   "board": "ldipl",
+   "name": "Liquid Asia"
+  },
+  {
+   "platform": "keka",
+   "board": "mayhem",
+   "name": "Mayhem studios"
+  },
+  {
+   "platform": "keka",
+   "board": "winzo",
+   "name": "Winzo"
+  },
+  {
+   "platform": "lever",
+   "board": "acceldata",
+   "name": "AccelData"
+  },
+  {
+   "platform": "lever",
+   "board": "accurate",
+   "name": "Accurate"
+  },
+  {
+   "platform": "lever",
+   "board": "actian",
+   "name": "Actian"
+  },
+  {
+   "platform": "lever",
+   "board": "aeratechnology",
+   "name": "Aera Technology"
+  },
+  {
+   "platform": "lever",
+   "board": "aidash",
+   "name": "AiDash"
+  },
+  {
+   "platform": "lever",
+   "board": "alictus",
+   "name": "Alictus"
+  },
+  {
+   "platform": "lever",
+   "board": "appzen",
+   "name": "appzen"
+  },
+  {
+   "platform": "lever",
+   "board": "balbix",
+   "name": "Balbix"
+  },
+  {
+   "platform": "lever",
+   "board": "bazaarvoice",
+   "name": "Bazaar Voice"
+  },
+  {
+   "platform": "lever",
+   "board": "beghouconsulting",
+   "name": "beghou consulting"
+  },
+  {
+   "platform": "lever",
+   "board": "bounteous",
+   "name": "bounteous"
+  },
+  {
+   "platform": "lever",
+   "board": "brightedge",
+   "name": "Bright Edge"
+  },
+  {
+   "platform": "lever",
+   "board": "brillio-2",
+   "name": "Brillio"
+  },
+  {
+   "platform": "lever",
+   "board": "coda",
+   "name": "Coda"
+  },
+  {
+   "platform": "lever",
+   "board": "cognite",
+   "name": "Cognite"
+  },
+  {
+   "platform": "lever",
+   "board": "conversenow",
+   "name": "Converse.AI"
+  },
+  {
+   "platform": "lever",
+   "board": "coupa",
+   "name": "Coupa"
+  },
+  {
+   "platform": "lever",
+   "board": "cred",
+   "name": "Cred"
+  },
+  {
+   "platform": "lever",
+   "board": "cyara",
+   "name": "cyara"
+  },
+  {
+   "platform": "lever",
+   "board": "dnb",
+   "name": "dun bradstreet"
+  },
+  {
+   "platform": "lever",
+   "board": "doola",
+   "name": "Doola"
+  },
+  {
+   "platform": "lever",
+   "board": "dreamsports",
+   "name": "Dream Sports"
+  },
+  {
+   "platform": "lever",
+   "board": "drivetrain",
+   "name": "Drivetrain"
+  },
+  {
+   "platform": "lever",
+   "board": "economicmodeling",
+   "name": "Lightcast"
+  },
+  {
+   "platform": "lever",
+   "board": "entrata",
+   "name": "entrata"
+  },
+  {
+   "platform": "lever",
+   "board": "epifi",
+   "name": "Fi"
+  },
+  {
+   "platform": "lever",
+   "board": "extremenetworks",
+   "name": "extreme network"
+  },
+  {
+   "platform": "lever",
+   "board": "fanatee",
+   "name": "Fanatee"
+  },
+  {
+   "platform": "lever",
+   "board": "findem",
+   "name": "Findem"
+  },
+  {
+   "platform": "lever",
+   "board": "fluence",
+   "name": "fluence"
+  },
+  {
+   "platform": "lever",
+   "board": "gotogroup",
+   "name": "GoTo Group"
+  },
+  {
+   "platform": "lever",
+   "board": "granicus",
+   "name": "Granicus"
+  },
+  {
+   "platform": "lever",
+   "board": "highspot",
+   "name": "Highspot"
+  },
+  {
+   "platform": "lever",
+   "board": "ion",
+   "name": "Ion"
+  },
+  {
+   "platform": "lever",
+   "board": "jmawireless",
+   "name": "JMA"
+  },
+  {
+   "platform": "lever",
+   "board": "levelai",
+   "name": "level ai"
+  },
+  {
+   "platform": "lever",
+   "board": "limitbreak",
+   "name": "limit break"
+  },
+  {
+   "platform": "lever",
+   "board": "madisonlogic",
+   "name": "Madison Logic"
+  },
+  {
+   "platform": "lever",
+   "board": "matchgroup",
+   "name": "Match Group"
+  },
+  {
+   "platform": "lever",
+   "board": "mendix",
+   "name": "Mendix"
+  },
+  {
+   "platform": "lever",
+   "board": "mindtickle",
+   "name": "Mindtickle"
+  },
+  {
+   "platform": "lever",
+   "board": "netomi",
+   "name": "Netomi"
+  },
+  {
+   "platform": "lever",
+   "board": "ninjavan",
+   "name": "NinjaVan"
+  },
+  {
+   "platform": "lever",
+   "board": "nium",
+   "name": "Nium"
+  },
+  {
+   "platform": "lever",
+   "board": "normalyze",
+   "name": "Normalyze"
+  },
+  {
+   "platform": "lever",
+   "board": "onehouse",
+   "name": "Onehouse"
+  },
+  {
+   "platform": "lever",
+   "board": "paytm",
+   "name": "Paytm"
+  },
+  {
+   "platform": "lever",
+   "board": "penumbrainc",
+   "name": "Penumbrainc"
+  },
+  {
+   "platform": "lever",
+   "board": "rackspace",
+   "name": "Rackspace Technology"
+  },
+  {
+   "platform": "lever",
+   "board": "regrello",
+   "name": "Regrello"
+  },
+  {
+   "platform": "lever",
+   "board": "rivosinc",
+   "name": "rivos"
+  },
+  {
+   "platform": "lever",
+   "board": "rw1",
+   "name": "realworld one"
+  },
+  {
+   "platform": "lever",
+   "board": "safe",
+   "name": "Safe security"
+  },
+  {
+   "platform": "lever",
+   "board": "saviynt",
+   "name": "Saviynt"
+  },
+  {
+   "platform": "lever",
+   "board": "scanlinevfx",
+   "name": "Eyeline"
+  },
+  {
+   "platform": "lever",
+   "board": "seedify-fund",
+   "name": "seedify"
+  },
+  {
+   "platform": "lever",
+   "board": "shieldai",
+   "name": "Shield AI"
+  },
+  {
+   "platform": "lever",
+   "board": "shyftlabs",
+   "name": "ShyftLabs"
+  },
+  {
+   "platform": "lever",
+   "board": "sitetracker",
+   "name": "sitetracker"
+  },
+  {
+   "platform": "lever",
+   "board": "smarsh",
+   "name": "smarsh"
+  },
+  {
+   "platform": "lever",
+   "board": "sonarsource",
+   "name": "Sonar Source"
+  },
+  {
+   "platform": "lever",
+   "board": "sporty",
+   "name": "Sporty"
+  },
+  {
+   "platform": "lever",
+   "board": "sumo-digital",
+   "name": "Sumo Digital"
+  },
+  {
+   "platform": "lever",
+   "board": "tala",
+   "name": "TALA"
+  },
+  {
+   "platform": "lever",
+   "board": "tokenmetrics",
+   "name": "Token Metrics"
+  },
+  {
+   "platform": "lever",
+   "board": "toku",
+   "name": "Toku"
+  },
+  {
+   "platform": "lever",
+   "board": "uniphore",
+   "name": "Uniphore"
+  },
+  {
+   "platform": "lever",
+   "board": "upstox",
+   "name": "upstox"
+  },
+  {
+   "platform": "lever",
+   "board": "useinsider",
+   "name": "USE Insider"
+  },
+  {
+   "platform": "lever",
+   "board": "vendavo",
+   "name": "Vendavo"
+  },
+  {
+   "platform": "lever",
+   "board": "zeeco",
+   "name": "Zeeco, Inc."
+  },
+  {
+   "platform": "lever",
+   "board": "zeta",
+   "name": "zeta"
+  },
+  {
+   "platform": "lever",
+   "board": "zuru",
+   "name": "Zuru"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "10times",
+   "name": "10times"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "aristanetworks",
+   "name": "Arista Networks"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "ASSYSTEM",
+   "name": "Assystems"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "BetaCraftTechnologies",
+   "name": "Beta Craft"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "boschgroup",
+   "name": "Bosch Group"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "bytedance",
+   "name": "ByteDance"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Canva",
+   "name": "Canva"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Daxko1",
+   "name": "Daxko"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "dentsu",
+   "name": "Dentsu"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "endava",
+   "name": "Endava"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "ewargames",
+   "name": "Ewar games"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "gamecloudtechnologiespvtltd",
+   "name": "GameCloud Technologies Pvt Ltd"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Grab",
+   "name": "Grab"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "hackerrank",
+   "name": "HackerRank"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "HitachiSolutions",
+   "name": "Hitachi"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "InformaGroupPlc",
+   "name": "Informa Group"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Insightsoftware",
+   "name": "Insight Software"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Jellyfish1",
+   "name": "Jellyfish"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "jsheldllc",
+   "name": "J.S. Held LLC"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "KeywordsAustralia",
+   "name": "Wicked Workshop"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "KnackStudios",
+   "name": "Knack studios"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "MattelInc",
+   "name": "Mattel Inc"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "miratech1",
+   "name": "Miratech"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "movingpicturecompany",
+   "name": "Moving Picture Company"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "MovingWallsIndiaPvtLtd",
+   "name": "Moving Walls India"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Nagarro1",
+   "name": "Nagarro"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "newrelic",
+   "name": "New Relic"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "NielsenIQ",
+   "name": "NielsenIQ"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "OpenSystemsTechnologies",
+   "name": "Open Systems Technologies"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "PaloAltoNetworks2",
+   "name": "Palo Alto Networks"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "PublicisGroupe",
+   "name": "Publicis Groupe"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Ramboll3",
+   "name": "Ramboll3"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Recruitrix",
+   "name": "Recruitrix"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "SikaAG",
+   "name": "Sika Group"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "SyngentaGroup",
+   "name": "Syngenta Group"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "T-SystemsICTIndiaPvtLtd1",
+   "name": "T systems"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "TechnorizenSoftwareSolution",
+   "name": "Technorizen Software Solution"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "techstargroup",
+   "name": "Techstar group"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "TechVedika",
+   "name": "TechVedika"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "themill2",
+   "name": "TheMill2"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "TonicDNA1",
+   "name": "Tonic DNA"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Ubisoft2",
+   "name": "Ubisoft"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "Version1",
+   "name": "version 1"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "WesternDigital",
+   "name": "Western Digital"
+  },
+  {
+   "platform": "smartrecruiters",
+   "board": "YggdrasilSandbox",
+   "name": "Yggdrasil Gaming Ltd"
+  },
+  {
+   "platform": "workable",
+   "board": "antarcticaglobal",
+   "name": "Antarctica Global"
+  },
+  {
+   "platform": "workable",
+   "board": "applications",
+   "name": "blend"
+  },
+  {
+   "platform": "workable",
+   "board": "bestex-research",
+   "name": "Bestex Research"
+  },
+  {
+   "platform": "workable",
+   "board": "euromonitor",
+   "name": "Euromonitor"
+  },
+  {
+   "platform": "workable",
+   "board": "fortanix",
+   "name": "fortanix"
+  },
+  {
+   "platform": "workable",
+   "board": "imagine-io",
+   "name": "Imagine.io"
+  },
+  {
+   "platform": "workable",
+   "board": "jellyfish-pictures-ltd",
+   "name": "Jellyfish"
+  },
+  {
+   "platform": "workable",
+   "board": "keywords-intl1",
+   "name": "Keywords Studios"
+  },
+  {
+   "platform": "workable",
+   "board": "lakshyadigitalglobal",
+   "name": "Lakshya Digital"
+  },
+  {
+   "platform": "workable",
+   "board": "nextgen-clearing",
+   "name": "nextgen-clearing"
+  },
+  {
+   "platform": "workable",
+   "board": "sideinc",
+   "name": "Side"
+  },
+  {
+   "platform": "workable",
+   "board": "sinch",
+   "name": "sinch "
+  },
+  {
+   "platform": "workable",
+   "board": "stellar-entertainment",
+   "name": "Stellar Entertainment Software"
+  },
+  {
+   "platform": "workable",
+   "board": "tentworks-interactive",
+   "name": "Tentworks Interactive"
+  },
+  {
+   "platform": "workable",
+   "board": "twocircles",
+   "name": "Two Circles"
+  },
+  {
+   "platform": "workable",
+   "board": "vizrt",
+   "name": "vizrt"
+  },
+  {
+   "platform": "workday",
+   "board": "adobe.wd5.myworkdayjobs.com/external_experienced",
+   "api_base": "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
+   "name": "Adobe"
+  },
+  {
+   "platform": "workday",
+   "board": "adtran.wd3.myworkdayjobs.com/ADTRAN",
+   "api_base": "https://adtran.wd3.myworkdayjobs.com/wday/cxs/adtran/ADTRAN/jobs",
+   "name": "Adtran"
+  },
+  {
+   "platform": "workday",
+   "board": "alation.wd5.myworkdayjobs.com/ExternalSite",
+   "api_base": "https://alation.wd5.myworkdayjobs.com/wday/cxs/alation/ExternalSite/jobs",
+   "name": "Alation"
+  },
+  {
+   "platform": "workday",
+   "board": "alliance.wd3.myworkdayjobs.com/nissanjobs",
+   "api_base": "https://alliance.wd3.myworkdayjobs.com/wday/cxs/alliance/nissanjobs/jobs",
+   "name": "nissan"
+  },
+  {
+   "platform": "workday",
+   "board": "alphawave.wd10.myworkdayjobs.com/Alphawave_External",
+   "api_base": "https://alphawave.wd10.myworkdayjobs.com/wday/cxs/alphawave/Alphawave_External/jobs",
+   "name": "Alphawave Semi"
+  },
+  {
+   "platform": "workday",
+   "board": "ansira.wd1.myworkdayjobs.com/Ansira_Careers",
+   "api_base": "https://ansira.wd1.myworkdayjobs.com/wday/cxs/ansira/Ansira_Careers/jobs",
+   "name": "ansira"
+  },
+  {
+   "platform": "workday",
+   "board": "aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS",
+   "api_base": "https://aptiv.wd5.myworkdayjobs.com/wday/cxs/aptiv/APTIV_CAREERS/jobs",
+   "name": "Aptive"
+  },
+  {
+   "platform": "workday",
+   "board": "aristocrat.wd3.myworkdayjobs.com/AristocratExternalCareersSite",
+   "api_base": "https://aristocrat.wd3.myworkdayjobs.com/wday/cxs/aristocrat/AristocratExternalCareersSite/jobs",
+   "name": "Aristocrat"
+  },
+  {
+   "platform": "workday",
+   "board": "autodesk.wd1.myworkdayjobs.com/Ext",
+   "api_base": "https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs",
+   "name": "Autodesk"
+  },
+  {
+   "platform": "workday",
+   "board": "bb.wd3.myworkdayjobs.com/QNX",
+   "api_base": "https://bb.wd3.myworkdayjobs.com/wday/cxs/bb/QNX/jobs",
+   "name": "Black Bery"
+  },
+  {
+   "platform": "workday",
+   "board": "broadcom.wd1.myworkdayjobs.com/External_Career",
+   "api_base": "https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+   "name": "broadcom"
+  },
+  {
+   "platform": "workday",
+   "board": "cadence.wd1.myworkdayjobs.com/External_Careers",
+   "api_base": "https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs",
+   "name": "Cadence"
+  },
+  {
+   "platform": "workday",
+   "board": "cae.wd3.myworkdayjobs.com/career",
+   "api_base": "https://cae.wd3.myworkdayjobs.com/wday/cxs/cae/career/jobs",
+   "name": "CAE"
+  },
+  {
+   "platform": "workday",
+   "board": "cerence.wd5.myworkdayjobs.com/Cerence",
+   "api_base": "https://cerence.wd5.myworkdayjobs.com/wday/cxs/cerence/Cerence/jobs",
+   "name": "Cerence"
+  },
+  {
+   "platform": "workday",
+   "board": "clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers",
+   "api_base": "https://clearwateranalytics.wd1.myworkdayjobs.com/wday/cxs/clearwateranalytics/Clearwater_Analytics_Careers/jobs",
+   "name": "Clearwater Analytics"
+  },
+  {
+   "platform": "workday",
+   "board": "cmegroup.wd1.myworkdayjobs.com/cme_careers",
+   "api_base": "https://cmegroup.wd1.myworkdayjobs.com/wday/cxs/cmegroup/cme_careers/jobs",
+   "name": "CME Group"
+  },
+  {
+   "platform": "workday",
+   "board": "comscore.wd5.myworkdayjobs.com/External",
+   "api_base": "https://comscore.wd5.myworkdayjobs.com/wday/cxs/comscore/External/jobs",
+   "name": "Comscore"
+  },
+  {
+   "platform": "workday",
+   "board": "condenast.wd5.myworkdayjobs.com/CondeCareers",
+   "api_base": "https://condenast.wd5.myworkdayjobs.com/wday/cxs/condenast/CondeCareers/jobs",
+   "name": "Condé Nast"
+  },
+  {
+   "platform": "workday",
+   "board": "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
+   "api_base": "https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs",
+   "name": "Crowd Strick"
+  },
+  {
+   "platform": "workday",
+   "board": "csgi.wd5.myworkdayjobs.com/CSGCareers",
+   "api_base": "https://csgi.wd5.myworkdayjobs.com/wday/cxs/csgi/CSGCareers/jobs",
+   "name": "CGS Carrers"
+  },
+  {
+   "platform": "workday",
+   "board": "cubic.wd1.myworkdayjobs.com/cubic_global_careers",
+   "api_base": "https://cubic.wd1.myworkdayjobs.com/wday/cxs/cubic/cubic_global_careers/jobs",
+   "name": "Cubic corporation"
+  },
+  {
+   "platform": "workday",
+   "board": "dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL",
+   "api_base": "https://dentsuaegis.wd3.myworkdayjobs.com/wday/cxs/dentsuaegis/DAN_GLOBAL/jobs",
+   "name": "Dentsu"
+  },
+  {
+   "platform": "workday",
+   "board": "dh.wd3.myworkdayjobs.com/DHC",
+   "api_base": "https://dh.wd3.myworkdayjobs.com/wday/cxs/dh/DHC/jobs",
+   "name": "Definitive Healthcare"
+  },
+  {
+   "platform": "workday",
+   "board": "disney.wd5.myworkdayjobs.com/disneycareer",
+   "api_base": "https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
+   "name": "The Walt Disney Company"
+  },
+  {
+   "platform": "workday",
+   "board": "fico.wd1.myworkdayjobs.com/External",
+   "api_base": "https://fico.wd1.myworkdayjobs.com/wday/cxs/fico/External/jobs",
+   "name": "FICO"
+  },
+  {
+   "platform": "workday",
+   "board": "flexerasoftware.wd1.myworkdayjobs.com/FlexeraSoftware",
+   "api_base": "https://flexerasoftware.wd1.myworkdayjobs.com/wday/cxs/flexerasoftware/FlexeraSoftware/jobs",
+   "name": "Flexera Software"
+  },
+  {
+   "platform": "workday",
+   "board": "flexerasoftware.wd1.myworkdayjobs.com/revenera",
+   "api_base": "https://flexerasoftware.wd1.myworkdayjobs.com/wday/cxs/flexerasoftware/revenera/jobs",
+   "name": "Revenera"
+  },
+  {
+   "platform": "workday",
+   "board": "forcepoint.wd1.myworkdayjobs.com/engineering-external-careers1",
+   "api_base": "https://forcepoint.wd1.myworkdayjobs.com/wday/cxs/forcepoint/engineering-external-careers1/jobs",
+   "name": "Forcepoint"
+  },
+  {
+   "platform": "workday",
+   "board": "gsknch.wd3.myworkdayjobs.com/GSKCareers",
+   "api_base": "https://gsknch.wd3.myworkdayjobs.com/wday/cxs/gsknch/GSKCareers/jobs",
+   "name": "Haleon"
+  },
+  {
+   "platform": "workday",
+   "board": "guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers",
+   "api_base": "https://guardianlife.wd5.myworkdayjobs.com/wday/cxs/guardianlife/Guardian-Life-Careers/jobs",
+   "name": "Guardian"
+  },
+  {
+   "platform": "workday",
+   "board": "hp.wd5.myworkdayjobs.com/ExternalCareerSite",
+   "api_base": "https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "name": "HP"
+  },
+  {
+   "platform": "workday",
+   "board": "illumina.wd1.myworkdayjobs.com/illumina-careers",
+   "api_base": "https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs",
+   "name": "Illumina\n"
+  },
+  {
+   "platform": "workday",
+   "board": "intel.wd1.myworkdayjobs.com/External",
+   "api_base": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+   "name": "Intel "
+  },
+  {
+   "platform": "workday",
+   "board": "ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs",
+   "api_base": "https://ironmountain.wd5.myworkdayjobs.com/wday/cxs/ironmountain/iron-mountain-jobs/jobs",
+   "name": "Iron Mountain"
+  },
+  {
+   "platform": "workday",
+   "board": "issgovernance.wd1.myworkdayjobs.com/ISScareers",
+   "api_base": "https://issgovernance.wd1.myworkdayjobs.com/wday/cxs/issgovernance/ISScareers/jobs",
+   "name": "ISS Stoxx"
+  },
+  {
+   "platform": "workday",
+   "board": "jda.wd5.myworkdayjobs.com/JDA_Careers",
+   "api_base": "https://jda.wd5.myworkdayjobs.com/wday/cxs/jda/JDA_Careers/jobs",
+   "name": "Blue Yonder"
+  },
+  {
+   "platform": "workday",
+   "board": "lnw.wd5.myworkdayjobs.com/SciPlayExternalCareersSite",
+   "api_base": "https://lnw.wd5.myworkdayjobs.com/wday/cxs/lnw/SciPlayExternalCareersSite/jobs",
+   "name": "SciPlay"
+  },
+  {
+   "platform": "workday",
+   "board": "lytx.wd1.myworkdayjobs.com/Lytx",
+   "api_base": "https://lytx.wd1.myworkdayjobs.com/wday/cxs/lytx/Lytx/jobs",
+   "name": "Lytx, Inc."
+  },
+  {
+   "platform": "workday",
+   "board": "maersk.wd3.myworkdayjobs.com/Maersk_Careers",
+   "api_base": "https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
+   "name": "Maersk"
+  },
+  {
+   "platform": "workday",
+   "board": "marvell.wd1.myworkdayjobs.com/MarvellCareers",
+   "api_base": "https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+   "name": "Marvell"
+  },
+  {
+   "platform": "workday",
+   "board": "mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+   "api_base": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
+   "name": "Mastercard"
+  },
+  {
+   "platform": "workday",
+   "board": "mastercard.wd1.myworkdayjobs.com/CUOReqSite",
+   "api_base": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CUOReqSite/jobs",
+   "name": "Mastercard"
+  },
+  {
+   "platform": "workday",
+   "board": "mimecast.wd5.myworkdayjobs.com/Mimecast-Careers",
+   "api_base": "https://mimecast.wd5.myworkdayjobs.com/wday/cxs/mimecast/Mimecast-Careers/jobs",
+   "name": "Minecast"
+  },
+  {
+   "platform": "workday",
+   "board": "mmc.wd1.myworkdayjobs.com/MMC",
+   "api_base": "https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
+   "name": "Marsh McLennan"
+  },
+  {
+   "platform": "workday",
+   "board": "morningstar.wd5.myworkdayjobs.com/Americas",
+   "api_base": "https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/Americas/jobs",
+   "name": "Morning Star"
+  },
+  {
+   "platform": "workday",
+   "board": "nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
+   "api_base": "https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs",
+   "name": "Nasdaq"
+  },
+  {
+   "platform": "workday",
+   "board": "ncr.wd1.myworkdayjobs.com/ext_apac",
+   "api_base": "https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs",
+   "name": "NCR Voyix"
+  },
+  {
+   "platform": "workday",
+   "board": "ncratleos.wd1.myworkdayjobs.com/ext_apacatleos",
+   "api_base": "https://ncratleos.wd1.myworkdayjobs.com/wday/cxs/ncratleos/ext_apacatleos/jobs",
+   "name": "NCR Atleos"
+  },
+  {
+   "platform": "workday",
+   "board": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+   "api_base": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+   "name": "NVIDIA"
+  },
+  {
+   "platform": "workday",
+   "board": "optiv.wd5.myworkdayjobs.com/Optiv_Careers",
+   "api_base": "https://optiv.wd5.myworkdayjobs.com/wday/cxs/optiv/Optiv_Careers/jobs",
+   "name": "Optiv"
+  },
+  {
+   "platform": "workday",
+   "board": "pentair.wd5.myworkdayjobs.com/Pentair_Careers",
+   "api_base": "https://pentair.wd5.myworkdayjobs.com/wday/cxs/pentair/Pentair_Careers/jobs",
+   "name": "pentair"
+  },
+  {
+   "platform": "workday",
+   "board": "philips.wd3.myworkdayjobs.com/jobs-and-careers",
+   "api_base": "https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
+   "name": "Philips"
+  },
+  {
+   "platform": "workday",
+   "board": "phinia.wd5.myworkdayjobs.com/PHINIA_Careers",
+   "api_base": "https://phinia.wd5.myworkdayjobs.com/wday/cxs/phinia/PHINIA_Careers/jobs",
+   "name": "PHINIA"
+  },
+  {
+   "platform": "workday",
+   "board": "plugpower.wd5.myworkdayjobs.com/Plug_Power_Inc",
+   "api_base": "https://plugpower.wd5.myworkdayjobs.com/wday/cxs/plugpower/Plug_Power_Inc/jobs",
+   "name": "Plug power"
+  },
+  {
+   "platform": "workday",
+   "board": "pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers",
+   "api_base": "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs",
+   "name": "PwC"
+  },
+  {
+   "platform": "workday",
+   "board": "rocket.wd5.myworkdayjobs.com/rocket_careers",
+   "api_base": "https://rocket.wd5.myworkdayjobs.com/wday/cxs/rocket/rocket_careers/jobs",
+   "name": "Rocket"
+  },
+  {
+   "platform": "workday",
+   "board": "rollsroyce.wd3.myworkdayjobs.com/professional",
+   "api_base": "https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rollsroyce/professional/jobs",
+   "name": "Rolls-Royce"
+  },
+  {
+   "platform": "workday",
+   "board": "russell.wd5.myworkdayjobs.com/russellinvestments",
+   "api_base": "https://russell.wd5.myworkdayjobs.com/wday/cxs/russell/russellinvestments/jobs",
+   "name": "Ruselle Investments"
+  },
+  {
+   "platform": "workday",
+   "board": "sabre.wd1.myworkdayjobs.com/SabreJobs",
+   "api_base": "https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs",
+   "name": "Sabre India"
+  },
+  {
+   "platform": "workday",
+   "board": "sailpoint.wd1.myworkdayjobs.com/SailPoint",
+   "api_base": "https://sailpoint.wd1.myworkdayjobs.com/wday/cxs/sailpoint/SailPoint/jobs",
+   "name": "Sailpoint"
+  },
+  {
+   "platform": "workday",
+   "board": "salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+   "api_base": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
+   "name": "Salesforce"
+  },
+  {
+   "platform": "workday",
+   "board": "sandvik.wd3.myworkdayjobs.com/gibbscam-jobs",
+   "api_base": "https://sandvik.wd3.myworkdayjobs.com/wday/cxs/sandvik/gibbscam-jobs/jobs",
+   "name": "Gibbs Cam"
+  },
+  {
+   "platform": "workday",
+   "board": "sandvik.wd3.myworkdayjobs.com/sigmanest-jobs",
+   "api_base": "https://sandvik.wd3.myworkdayjobs.com/wday/cxs/sandvik/sigmanest-jobs/jobs",
+   "name": "Sigma Nest"
+  },
+  {
+   "platform": "workday",
+   "board": "saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank",
+   "api_base": "https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/jobs",
+   "name": "Saxo Bank"
+  },
+  {
+   "platform": "workday",
+   "board": "semtech.wd1.myworkdayjobs.com/SemtechCareers",
+   "api_base": "https://semtech.wd1.myworkdayjobs.com/wday/cxs/semtech/SemtechCareers/jobs",
+   "name": "Semtech"
+  },
+  {
+   "platform": "workday",
+   "board": "sglottery.wd5.myworkdayjobs.com/ScientificGamesExternalCareers",
+   "api_base": "https://sglottery.wd5.myworkdayjobs.com/wday/cxs/sglottery/ScientificGamesExternalCareers/jobs",
+   "name": "Scientific Games"
+  },
+  {
+   "platform": "workday",
+   "board": "silabs.wd1.myworkdayjobs.com/SiliconlabsCareers",
+   "api_base": "https://silabs.wd1.myworkdayjobs.com/wday/cxs/silabs/SiliconlabsCareers/jobs",
+   "name": "Silicon Labs"
+  },
+  {
+   "platform": "workday",
+   "board": "simcorp.wd3.myworkdayjobs.com/SimCorp_Jobs",
+   "api_base": "https://simcorp.wd3.myworkdayjobs.com/wday/cxs/simcorp/SimCorp_Jobs/jobs",
+   "name": "Simcorp"
+  },
+  {
+   "platform": "workday",
+   "board": "springernature.wd3.myworkdayjobs.com/SpringerNatureCareers",
+   "api_base": "https://springernature.wd3.myworkdayjobs.com/wday/cxs/springernature/SpringerNatureCareers/jobs",
+   "name": "Springer Group"
+  },
+  {
+   "platform": "workday",
+   "board": "stem.wd12.myworkdayjobs.com/steminc",
+   "api_base": "https://stem.wd12.myworkdayjobs.com/wday/cxs/stem/steminc/jobs",
+   "name": "Stem, Inc."
+  },
+  {
+   "platform": "workday",
+   "board": "stibosystems.wd3.myworkdayjobs.com/careers-at-stibo-systems",
+   "api_base": "https://stibosystems.wd3.myworkdayjobs.com/wday/cxs/stibosystems/careers-at-stibo-systems/jobs",
+   "name": "Stibo Systems"
+  },
+  {
+   "platform": "workday",
+   "board": "synechron.wd1.myworkdayjobs.com/SynechronCareers",
+   "api_base": "https://synechron.wd1.myworkdayjobs.com/wday/cxs/synechron/SynechronCareers/jobs",
+   "name": "Synechron"
+  },
+  {
+   "platform": "workday",
+   "board": "syniverse.wd1.myworkdayjobs.com/SyniverseCareers",
+   "api_base": "https://syniverse.wd1.myworkdayjobs.com/wday/cxs/syniverse/SyniverseCareers/jobs",
+   "name": "Syniverse"
+  },
+  {
+   "platform": "workday",
+   "board": "tag.wd3.myworkdayjobs.com/Tag_Careers",
+   "api_base": "https://tag.wd3.myworkdayjobs.com/wday/cxs/tag/Tag_Careers/jobs",
+   "name": "TAG"
+  },
+  {
+   "platform": "workday",
+   "board": "telstra.wd3.myworkdayjobs.com/Telstra_Careers",
+   "api_base": "https://telstra.wd3.myworkdayjobs.com/wday/cxs/telstra/Telstra_Careers/jobs",
+   "name": "Telastra"
+  },
+  {
+   "platform": "workday",
+   "board": "tencent.wd1.myworkdayjobs.com/Tencent_Careers",
+   "api_base": "https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/jobs",
+   "name": "Tencent"
+  },
+  {
+   "platform": "workday",
+   "board": "toppanmerrill.wd5.myworkdayjobs.com/Toppan_Merrill",
+   "api_base": "https://toppanmerrill.wd5.myworkdayjobs.com/wday/cxs/toppanmerrill/Toppan_Merrill/jobs",
+   "name": "Toppan MErril"
+  },
+  {
+   "platform": "workday",
+   "board": "transunion.wd5.myworkdayjobs.com/TransUnion",
+   "api_base": "https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/TransUnion/jobs",
+   "name": "TransUnion"
+  },
+  {
+   "platform": "workday",
+   "board": "trekbikes.wd1.myworkdayjobs.com/TREK",
+   "api_base": "https://trekbikes.wd1.myworkdayjobs.com/wday/cxs/trekbikes/TREK/jobs",
+   "name": "Trek"
+  },
+  {
+   "platform": "workday",
+   "board": "trellix.wd1.myworkdayjobs.com/EnterpriseCareers",
+   "api_base": "https://trellix.wd1.myworkdayjobs.com/wday/cxs/trellix/EnterpriseCareers/jobs",
+   "name": "Trellix"
+  },
+  {
+   "platform": "workday",
+   "board": "trendmicro.wd3.myworkdayjobs.com/External",
+   "api_base": "https://trendmicro.wd3.myworkdayjobs.com/wday/cxs/trendmicro/External/jobs",
+   "name": "Trend Micro"
+  },
+  {
+   "platform": "workday",
+   "board": "tvh.wd3.myworkdayjobs.com/JobsatTVH",
+   "api_base": "https://tvh.wd3.myworkdayjobs.com/wday/cxs/tvh/JobsatTVH/jobs",
+   "name": "TVH"
+  },
+  {
+   "platform": "workday",
+   "board": "unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals",
+   "api_base": "https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
+   "name": "Unilever"
+  },
+  {
+   "platform": "workday",
+   "board": "unisys.wd5.myworkdayjobs.com/External",
+   "api_base": "https://unisys.wd5.myworkdayjobs.com/wday/cxs/unisys/External/jobs",
+   "name": "Unisys"
+  },
+  {
+   "platform": "workday",
+   "board": "valeo.wd3.myworkdayjobs.com/valeo_jobs",
+   "api_base": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs",
+   "name": "Valeo"
+  },
+  {
+   "platform": "workday",
+   "board": "wabtec.wd1.myworkdayjobs.com/wabtec_careers",
+   "api_base": "https://wabtec.wd1.myworkdayjobs.com/wday/cxs/wabtec/wabtec_careers/jobs",
+   "name": "WebTech Corporation"
+  },
+  {
+   "platform": "workday",
+   "board": "walmart.wd5.myworkdayjobs.com/WalmartExternal",
+   "api_base": "https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs",
+   "name": "Walmart"
+  },
+  {
+   "platform": "workday",
+   "board": "warnerbros.wd5.myworkdayjobs.com/global",
+   "api_base": "https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs",
+   "name": "warner bros games"
+  },
+  {
+   "platform": "workday",
+   "board": "wk.wd3.myworkdayjobs.com/External",
+   "api_base": "https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/External/jobs",
+   "name": "Wolters Kluwer"
+  },
+  {
+   "platform": "workday",
+   "board": "zelis.wd1.myworkdayjobs.com/ZelisCareers",
+   "api_base": "https://zelis.wd1.myworkdayjobs.com/wday/cxs/zelis/ZelisCareers/jobs",
+   "name": "Zelis "
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "ajmerainfotechus.zohorecruit.in",
+   "name": "Ajmera Infotech"
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "dangalgames.zohorecruit.in",
+   "name": "Dangal Games"
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "phantom-fx.zohorecruit.in",
+   "name": "Phantom FX"
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "playsimple.zohorecruit.in",
+   "name": "PlaySimple"
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "singarajanstudios.zohorecruit.in",
+   "name": "Singarajan Studios"
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "sportskeeda.zohorecruit.in",
+   "name": "Sportskeeda"
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "stage.zohorecruit.in",
+   "name": "Stage"
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "studioimageworks.zohorecruit.com",
+   "name": "Studio Image Works"
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "vigaet.zohorecruit.in",
+   "name": "Vigaet"
+  },
+  {
+   "platform": "zohorecruit",
+   "board": "zazz.zohorecruit.in",
+   "name": "Zazz"
+  }
+ ]
+}

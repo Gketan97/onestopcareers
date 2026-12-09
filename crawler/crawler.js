@@ -63,6 +63,10 @@ import nodeFetch from 'node-fetch';
 import fs from 'fs';
 import path from 'path';
 import { pathToFileURL } from 'url';
+import { AsyncLocalStorage } from 'node:async_hooks';
+import { detectFn, detectSeniority, isAgency } from './lib/classify.js';
+import { mapPool } from './lib/pool.js';
+import { fetchWorkableFeed } from './lib/workablefeed.js';
 
 // Network access goes through httpFetch so tests can substitute recorded responses.
 let httpFetch = nodeFetch;
@@ -79,29 +83,53 @@ const NEW_ONLY = process.argv.includes('--new-only');
 // Every company scrape records what actually happened, so "no jobs" can be told
 // apart from "broken": HTTP status of each request, network errors, and how many
 // postings the platform returned before the India filter.
-let current = null;
+// v13: each scrape keeps its own record (AsyncLocalStorage), so companies can be scraped in parallel.
+let globalDiag = null;
+const diagStore = new AsyncLocalStorage();
+const newDiag = () => ({ requests: 0, http: [], errors: [], received: 0, challenged: false });
+const cur = () => diagStore.getStore() ?? globalDiag;
 export function beginDiag() {
-  current = { requests: 0, http: [], errors: [], received: 0 };
-  return current;
+  globalDiag = newDiag();
+  return globalDiag;
 }
 export function endDiag() {
-  const d = current;
-  current = null;
+  const d = globalDiag;
+  globalDiag = null;
   return d;
 }
+/** Runs fn with its own diagnostic record. Resolves to { value, diag } or { error, diag }; never throws. */
+export async function withDiag(fn) {
+  const diag = newDiag();
+  try {
+    const value = await diagStore.run(diag, fn);
+    return { value, diag };
+  } catch (error) {
+    return { error, diag };
+  }
+}
 function noteHttp(status) {
-  if (current) { current.requests += 1; current.http.push(status); }
+  const d = cur();
+  if (d) { d.requests += 1; d.http.push(status); }
 }
 function noteError(message) {
-  if (current) current.errors.push(message);
+  const d = cur();
+  if (d) d.errors.push(message);
+}
+/** Workday (and others behind Cloudflare) answer bots with a challenge page, not the API. */
+function noteChallenge(r) {
+  const d = cur();
+  const h = r?.headers?.get?.('cf-mitigated');
+  if (d && h && String(h).toLowerCase() === 'challenge') d.challenged = true;
 }
 /** A fallback that recovered from a failed request clears that failure from the record. */
 function forgetFailures() {
-  if (current) current.http = current.http.filter(s => s < 400);
+  const d = cur();
+  if (d) d.http = d.http.filter(s => s < 400);
 }
 /** Call with the number of postings a platform returned, before any filtering. */
 function noteReceived(n) {
-  if (current) current.received += n;
+  const d = cur();
+  if (d) d.received += n;
 }
 
 /**
@@ -112,6 +140,7 @@ function noteReceived(n) {
  */
 export function classifyOutcome(diag, kept) {
   if (kept > 0) return { status: 'ok', reason: null };
+  if (diag.challenged) return { status: 'error', reason: 'blocked by a Cloudflare bot check (the platform refuses this runner)' };
   // A 429 ("too many requests") followed by a successful retry is not a failure.
   const httpFail = diag.http.find(s => s >= 400 && s !== 429);
   if (httpFail) return { status: 'error', reason: `HTTP ${httpFail}` };
@@ -137,6 +166,15 @@ const ALL_F        = path.join(ROOT, 'data',   'jobs-all.json');
 
 // How long before we re-scrape a company (23h — gives buffer for daily 6am IST run)
 const SCRAPE_TTL_MS = 23 * 60 * 60 * 1000;
+
+/**
+ * How many companies of each platform are scraped at the same time (v13). Polite numbers, well below
+ * what job-board-aggregator runs daily (30 for Greenhouse/Lever, 5 for Ashby); a 429 still backs off.
+ */
+export const CONCURRENCY = {
+  greenhouse: 8, lever: 8, ashby: 4, workable: 3, smartrecruiters: 4, eightfold: 2,
+  workday: 3, keka: 4, zohorecruit: 3, oracle: 2, workable_feed: 1,
+};
 // jsearch runs weekly, not daily — its free tier is 200 requests/month,
 // which a daily 23h TTL would blow through in under two weeks at even a
 // handful of queries. See fetchJSearch below.
@@ -192,6 +230,17 @@ function stateKey(method, slug) {
   return `${method}:${slug}`;
 }
 
+/**
+ * A board that has answered "not found" run after run is parked: tried once a week instead of daily
+ * (v13). Job-board-aggregator keeps a dead-slug cache for the same reason. A parked board that comes
+ * back is scraped normally again; --force and --diagnose still try every board.
+ */
+export const PARK_AFTER = 5;
+export const PARKED_RETRY_DAYS = 7;
+export function isParked(entry) {
+  return (entry?.consecutive_errors || 0) >= PARK_AFTER && /HTTP (404|410|422)|ENOTFOUND/.test(entry.error || '');
+}
+
 function shouldScrape(state, method, slug, ttlMs = SCRAPE_TTL_MS) {
   if (FORCE) return true;
   const key = stateKey(method, slug);
@@ -199,6 +248,7 @@ function shouldScrape(state, method, slug, ttlMs = SCRAPE_TTL_MS) {
   if (!entry) return true;                                   // Never scraped
   if (NEW_ONLY) return false;                               // --new-only: skip already-known companies
   const age = Date.now() - new Date(entry.last_scraped).getTime();
+  if (isParked(entry)) return age > PARKED_RETRY_DAYS * 86400000;
   return age > ttlMs;                                       // Re-scrape if stale
 }
 
@@ -257,13 +307,19 @@ export const PRESERVE_DAYS = 7;
  * newest first, capped — so pages stay fast however much discovery finds (v12).
  */
 export const SITE_FEED = { otherRoles: 1500, total: 5000 };
+/**
+ * Roles the website has a filter for (src/features/jobs/types.ts; data shows as Analytics, bizops as
+ * Strategy). v13 sorts many more jobs into engineering, sales and so on: those count as "other roles"
+ * for the cap, as they did when they were filed under "other".
+ */
+export const SITE_ROLES = new Set(['product', 'design', 'data', 'analytics', 'bizops', 'strategy', 'consulting', 'marketing']);
 export function siteFeed(jobs, limits = SITE_FEED) {
   const newest = [...jobs].sort((a, b) => String(b.posted_at || '').localeCompare(String(a.posted_at || '')));
   let others = 0;
   const out = [];
   for (const j of newest) {
     if (out.length >= limits.total) break;
-    if (j.fn === 'other' || !j.fn) {
+    if (!SITE_ROLES.has(j.fn)) {
       if (others >= limits.otherRoles) continue;
       others += 1;
     }
@@ -317,30 +373,7 @@ function detectMode(loc) {
   return 'onsite';
 }
 
-function detectSeniority(title) {
-  const t = (title || '').toLowerCase();
-  if (/\b(vp|vice president|director|head of|chief)\b/.test(t))              return 'director';
-  if (/\b(staff|principal|distinguished)\b/.test(t))                         return 'staff';
-  if (/\b(senior|sr\.|lead)\b/.test(t))                                      return 'senior';
-  if (/\b(junior|jr\.|intern|graduate|fresher|trainee|entry|associate)\b/.test(t)) return 'junior';
-  return 'mid';
-}
-
-function detectFn(title) {
-  const t = (title || '').toLowerCase();
-  if (/\b(software engineer|developer|sre|devops|backend|frontend|ios|android|machine learning|data engineer|infrastructure|platform|site reliability|full[- ]?stack|firmware|embedded)\b/.test(t)) return 'engineering';
-  if (/\b(product manager|product lead|product owner|associate product)\b/.test(t)) return 'product';
-  if (/\b(designer|ux|ui |visual design|product design|interaction design)\b/.test(t)) return 'design';
-  if (/\b(data scientist|data analyst|analytics|business intelligence|quantitative|ml engineer|research scientist)\b/.test(t)) return 'data';
-  if (/\b(business analyst|business manager|strategy|chief of staff|program manager|consultant|operations)\b/.test(t)) return 'bizops';
-  if (/\b(marketing|growth|seo|content|performance marketing|demand gen|brand)\b/.test(t)) return 'marketing';
-  if (/\b(sales|account executive|sdr|bdr|business development|revenue|account manager)\b/.test(t)) return 'sales';
-  if (/\b(recruiter|hr |people ops|talent acquisition|human resource|hrbp)\b/.test(t)) return 'people';
-  if (/\b(security|infosec|appsec|devsecops|cybersecurity)\b/.test(t)) return 'security';
-  if (/\b(finance|accounting|financial analyst|controller|fp&a|treasury)\b/.test(t)) return 'finance';
-  if (/\b(customer success|support|csm |cx |implementation)\b/.test(t)) return 'cx';
-  return 'other';
-}
+// detectSeniority and detectFn live in lib/classify.js (v13).
 
 // ── HTTP HELPERS ──────────────────────────────────────────────────────────────
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -364,6 +397,7 @@ async function fetchJSON(url, options = {}, retries = 3) {
         continue;
       }
       if (!r.ok) {
+        noteChallenge(r);
         console.log(`  ⚠️  HTTP ${r.status} on ${url.split('?')[0]}`);
         return null;
       }
@@ -387,7 +421,7 @@ async function fetchText(url, retries = 3) {
       });
       noteHttp(r.status);
       if (r.status === 429) { await sleep(2 ** i * 2000); continue; }
-      if (!r.ok) return null;
+      if (!r.ok) { noteChallenge(r); return null; }
       return await r.text();
     } catch (e) {
       noteError(e.message);
@@ -417,6 +451,7 @@ async function postJSON(url, body, retries = 3) {
         continue;
       }
       if (!r.ok) {
+        noteChallenge(r);
         console.log(`  ⚠️  HTTP ${r.status} POST ${url.split('?')[0]}`);
         return null;
       }
@@ -440,7 +475,7 @@ function makeJob(fields) {
     city:      fields.city || detectCity(fields.location || ''),
     mode:      fields.mode || detectMode(fields.location || ''),
     country:   'India',
-    fn:        fields.fn || detectFn(fields.title || ''),
+    fn:        fields.fn || detectFn(fields.title || '', fields.dept || ''),
     tier:      fields.tier || 2,
     seniority: fields.seniority || detectSeniority(fields.title || ''),
     dept:      (fields.dept || '').trim(),
@@ -448,6 +483,8 @@ function makeJob(fields) {
     color:     fields.color || '#6366f1',
     posted_at: fields.posted_at || '',
     src:       fields.src || 'other',
+    ...(isAgency(fields.company) ? { agency: true } : {}),
+    ...(fields.via ? { via: fields.via } : {}),
   };
 }
 
@@ -480,8 +517,28 @@ async function fetchGreenhouse(co) {
       src:       'greenhouse',
     }));
   }
+  // The job list has no departments (they need content=true, which also sends every description).
+  // One small request fills them in, and the department sharpens the role (v13).
+  if (jobs.length) {
+    const depts = greenhouseDepartments(await fetchJSON(`https://boards-api.greenhouse.io/v1/boards/${co.s}/departments`, {}, 1));
+    for (const job of jobs) {
+      const dept = depts.get(job.id.slice(3));
+      if (dept && !job.dept) Object.assign(job, { dept, fn: detectFn(job.title, dept) });
+    }
+  }
   await sleep(150);
   return jobs;
+}
+
+/** Greenhouse /departments → Map(job id → department name), the most specific department winning. */
+export function greenhouseDepartments(d) {
+  const out = new Map();
+  const list = Array.isArray(d?.departments) ? d.departments : [];
+  const leafFirst = [...list].sort((a, b) => (a.child_ids?.length ? 1 : 0) - (b.child_ids?.length ? 1 : 0));
+  for (const dep of leafFirst) {
+    for (const j of dep.jobs || []) if (dep.name && dep.name !== 'No Department' && !out.has(String(j.id))) out.set(String(j.id), dep.name);
+  }
+  return out;
 }
 
 async function fetchLever(co) {
@@ -497,7 +554,7 @@ async function fetchLever(co) {
       title:     j.text,
       company:   co.n,
       location:  loc,
-      dept:      j.categories?.department || '',
+      dept:      j.categories?.department || j.categories?.team || '',
       url:       j.hostedUrl || `https://jobs.lever.co/${co.s}/${j.id}`,
       color:     co.c,
       tier:      co.t,
@@ -1110,53 +1167,49 @@ async function scrapeCompany(method, co, state) {
   const slug = co.s || co.host || co.q || co.n;
   if (!shouldScrape(state, method, slug)) {
     const entry = state.companies[stateKey(method, slug)];
+    if (isParked(entry)) {
+      PARKED.push({ method, company: co.n, slug, error: entry.error, failures: entry.consecutive_errors });
+      return null;
+    }
     console.log(`  ⏭  ${co.n} — skipped (scraped ${Math.round((Date.now() - new Date(entry.last_scraped).getTime()) / 3600000)}h ago, ${entry.last_count} jobs)`);
     return null; // null = use cached jobs
   }
 
-  beginDiag();
-  try {
-    let jobs;
-    if      (method === 'greenhouse')     jobs = await fetchGreenhouse(co);
-    else if (method === 'lever')          jobs = await fetchLever(co);
-    else if (method === 'ashby')          jobs = await fetchAshby(co);
-    else if (method === 'workable')       jobs = await fetchWorkable(co);
-    else if (method === 'smartrecruiters')jobs = await fetchSmartRecruiters(co);
-    else if (method === 'eightfold')      jobs = await fetchEightfold(co);
-    else if (method === 'workday')        jobs = await fetchWorkday(co);
-    else if (method === 'keka')           jobs = await fetchKeka(co);
-    else if (method === 'zohorecruit')    jobs = await fetchZoho(co);
-    else if (method === 'oracle')         jobs = await fetchOracle(co);
-    else if (method === 'adzuna_mnc')     jobs = await fetchAdzunaMNC(co);
-    else {
-      console.log(`  ⚠️  Unknown method: ${method}`);
-      return [];
-    }
+  const FETCHERS = {
+    greenhouse: fetchGreenhouse, lever: fetchLever, ashby: fetchAshby, workable: fetchWorkable,
+    smartrecruiters: fetchSmartRecruiters, eightfold: fetchEightfold, workday: fetchWorkday, keka: fetchKeka,
+    zohorecruit: fetchZoho, oracle: fetchOracle, adzuna_mnc: fetchAdzunaMNC,
+    workable_feed: () => fetchWorkableFeed({ fetchFn: httpFetch, makeJob, noteHttp, noteReceived, noteError }),
+  };
+  if (!FETCHERS[method]) {
+    console.log(`  ⚠️  Unknown method: ${method}`);
+    return [];
+  }
 
-    const count = jobs.length;
-    const diag = endDiag();
-    const outcome = { ...classifyOutcome(diag, count), received: diag.received };
-    const icon = { ok: '✓', filtered: '·', empty: '○', error: '✗' }[outcome.status];
-    console.log(`  ${icon}  ${co.n} — ${outcome.status}: ${count} India jobs${outcome.reason ? ` (${outcome.reason})` : ''}`);
-    recordState(state, method, slug, count, null, outcome);
-    RUN.push({ method, company: co.n, slug, ...outcome, jobs: count });
-    // A failed request must not wipe this company's jobs off the site: keep its cached jobs
-    // (they still age out after 30 days if the problem persists).
-    if (outcome.status === 'error') return null;
-    return jobs;
-
-  } catch (e) {
-    endDiag();
-    console.log(`  ✗  ${co.n} — error: ${e.message}`);
-    recordState(state, method, slug, 0, e.message);
-    RUN.push({ method, company: co.n, slug, status: 'error', reason: e.message, received: 0, jobs: 0 });
+  const { value: jobs, error, diag } = await withDiag(() => FETCHERS[method](co));
+  if (error) {
+    console.log(`  ✗  ${co.n} — error: ${error.message}`);
+    recordState(state, method, slug, 0, error.message);
+    RUN.push({ method, company: co.n, slug, status: 'error', reason: error.message, received: diag.received, jobs: 0 });
     return null;
   }
+  const count = jobs.length;
+  const outcome = { ...classifyOutcome(diag, count), received: diag.received };
+  const icon = { ok: '✓', filtered: '·', empty: '○', error: '✗' }[outcome.status];
+  console.log(`  ${icon}  ${co.n} — ${outcome.status}: ${count} India jobs${outcome.reason ? ` (${outcome.reason})` : ''}`);
+  recordState(state, method, slug, count, null, outcome);
+  RUN.push({ method, company: co.n, slug, ...outcome, jobs: count });
+  // A failed request must not wipe this company's jobs off the site: keep its cached jobs
+  // (they still age out after 30 days if the problem persists).
+  if (outcome.status === 'error') return null;
+  return jobs;
 }
 
 // ── RUN REPORT ────────────────────────────────────────────────────────────────
 // One entry per company scraped this run (cached companies are not re-checked).
 export const RUN = [];
+/** Boards parked this run (see isParked): listed in the run report so someone can fix their slugs. */
+export const PARKED = [];
 
 /** Per-source counts of each outcome, plus the companies behind every non-ok outcome. */
 export function summarise(run) {
@@ -1210,8 +1263,24 @@ export function reportMarkdown(title, bySource, health) {
   return lines.join('\n') + '\n';
 }
 
+export function parkedMarkdown(parked) {
+  if (!parked.length) return '';
+  const lines = ['', `### Parked boards (${parked.length})`, '',
+    `These answered "not found" ${PARK_AFTER}+ runs in a row, so they are tried weekly instead of daily. Their slug in companies.json is probably wrong; board discovery may already have found the right one (config/discovered.json).`, ''];
+  for (const p of parked.slice(0, 60)) lines.push(`- ${p.company} (${p.method}: \`${p.slug}\`) — ${p.error}, ${p.failures} runs`);
+  if (parked.length > 60) lines.push(`- …and ${parked.length - 60} more`);
+  return lines.join('\n') + '\n';
+}
+
 function writeStepSummary(markdown) {
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, markdown);
+}
+
+/** Cached jobs are sorted again with today's rules, so a rule change shows on the site at once (v13). */
+export function reclassify(j) {
+  const out = { ...j, fn: detectFn(j.title, j.dept), seniority: detectSeniority(j.title) };
+  if (isAgency(j.company)) out.agency = true; else delete out.agency;
+  return out;
 }
 
 // ── DEDUP ─────────────────────────────────────────────────────────────────────
@@ -1305,7 +1374,7 @@ async function fetchGoogleSheet() {
 // ── MAIN ──────────────────────────────────────────────────────────────────────
 async function main() {
   const mode = DIAGNOSE ? 'DIAGNOSE' : FORCE ? 'FORCE' : NEW_ONLY ? 'NEW-ONLY' : 'INCREMENTAL';
-  console.log(`\n🚀 JobScout Crawler v9 — mode: ${mode}`);
+  console.log(`\n🚀 JobScout Crawler v13 — mode: ${mode}`);
   console.log(`   ${new Date().toISOString()}\n`);
 
   const startTime = Date.now();
@@ -1328,21 +1397,24 @@ async function main() {
   const skippedCompanies = new Set(); // companies we skipped (will use existing)
 
   // Scrape each method/source group
-  const methods = ['greenhouse','lever','ashby','workable','smartrecruiters','eightfold','workday','keka','zohorecruit','oracle'];
+  const methods = ['greenhouse','lever','ashby','workable','smartrecruiters','eightfold','workday','keka','zohorecruit','oracle','workable_feed'];
+  let feedSkipped = false;
   for (const method of methods) {
     const companies = (CONFIG[method] || []).filter(co => (co.status || 'active') === 'active');
     if (!companies.length) continue;
-    console.log(`\n── ${method.toUpperCase()} (${companies.length} companies) ──`);
-    for (const co of companies) {
-      const result = await scrapeCompany(method, co, state);
+    const parallel = CONCURRENCY[method] || 1;
+    console.log(`\n── ${method.toUpperCase()} (${companies.length} companies, ${parallel} at a time) ──`);
+    // Results come back in list order, so the output does not depend on which request finished first.
+    const results = await mapPool(companies, parallel, co => scrapeCompany(method, co, state));
+    results.forEach((result, i) => {
       if (result === null) {
-        // skipped — will pull from existing jobs
-        const slug = co.s || co.host || co.q || co.n;
-        skippedCompanies.add(co.n);
+        // skipped or failed — will pull from existing jobs
+        if (method === 'workable_feed') feedSkipped = true;
+        else skippedCompanies.add(companies[i].n);
       } else {
         freshJobs.push(...result);
       }
-    }
+    });
   }
 
   // Adzuna and JSearch are intentionally disabled — decision 2026-08-20.
@@ -1468,14 +1540,15 @@ async function main() {
 
   // Merge: fresh jobs + preserved jobs from skipped companies
   let allJobs;
-  if (skippedCompanies.size > 0 && existingJobs.length > 0) {
+  const keepCached = j => (j.via === 'workable-feed' ? feedSkipped : skippedCompanies.has(j.company));
+  if ((skippedCompanies.size > 0 || feedSkipped) && existingJobs.length > 0) {
     console.log(`\n── Merging ${skippedCompanies.size} skipped companies from cache ──`);
     // A job kept from cache must have been seen within the last 7 days: if a company keeps failing,
     // its jobs leave the site within a week instead of pointing at closed postings for a month (v12).
     const nowIso = new Date().toISOString();
     const preserved = existingJobs
-      .filter(j => skippedCompanies.has(j.company))
-      .map(j => ({ ...j, seen_at: j.seen_at || nowIso }))
+      .filter(keepCached)
+      .map(j => reclassify({ ...j, seen_at: j.seen_at || nowIso }))
       .filter(j => Date.now() - Date.parse(j.seen_at) <= PRESERVE_DAYS * 86400000);
     console.log(`   Preserved ${preserved.length} cached jobs`);
     allJobs = [...freshJobs, ...preserved];
@@ -1516,9 +1589,10 @@ async function main() {
   const health = assessHealth(bySource, fresh.length, previousTotal);
   if (!fs.existsSync(path.join(ROOT, 'data'))) fs.mkdirSync(path.join(ROOT, 'data'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'data', 'run-report.json'), JSON.stringify({
-    at: new Date().toISOString(), mode, count: fresh.length, previous: previousTotal, ...health, bySource,
+    at: new Date().toISOString(), mode, count: fresh.length, previous: previousTotal, ...health, bySource, parked: PARKED,
   }, null, 2));
-  writeStepSummary(reportMarkdown(`Crawler run — ${fresh.length} jobs`, bySource, health));
+  writeStepSummary(reportMarkdown(`Crawler run — ${fresh.length} jobs`, bySource, health) + parkedMarkdown(PARKED));
+  if (PARKED.length) console.log(`\n🅿️  ${PARKED.length} boards parked (not found ${PARK_AFTER}+ runs in a row; retried weekly). See run-report.json.`);
   if (!health.healthy) console.log(`\n🚨 Unhealthy run: ${health.problems.join('; ')}`);
 
   if (health.protect) {
@@ -1563,7 +1637,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
 }
 
 export {
-  classifyIndia, detectFn, detectSeniority, makeJob, dedup, fetchJSON,
+  classifyIndia, detectFn, detectSeniority, isAgency, makeJob, dedup, fetchJSON,
   fetchGreenhouse, fetchLever, fetchAshby, fetchWorkable, fetchSmartRecruiters, fetchEightfold, fetchWorkday,
   scrapeCompany, recordState, main, ALL_F, fetchKeka, fetchZoho, fetchOracle, fetchText,
 };
