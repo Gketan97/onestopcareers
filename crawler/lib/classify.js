@@ -34,7 +34,7 @@ const TITLE_RULES = [
   ['bizops',      / business operations| strategy (and|&) operations| strategy (manager|lead|associate|analyst|director|head)| bizops| biz ops| chief of staff| founders? office| corporate development| m&a | strategist/],
   ['product',     / product (manager|owner|lead|head|director|management|ops|operations|specialist|strategist)| head of product| vp product| chief product| apm | associate pm | (senior |group |principal )?pm | technical product/],
   ['finance',     / financial analyst| finance analyst| fp&a | fpa | accountant| accounting| accounts (payable|receivable)| ap | ar | audit| tax | treasury| controller| actuar| underwrit| investment (analyst|associate|banking)| equity research| billing /],
-  ['data',        / analytics| business intelligence| bi (developer|analyst|engineer|lead|manager)| insights? (analyst|manager|lead|specialist|associate|scientist)| quantitative| quant | statistic| econometric| economist| mis (executive|analyst)| reporting analyst| analyst /],
+  ['data',        / analytics| business intelligence| bi (developer|analyst|engineer|lead|manager)| insights? (analyst|manager|lead|specialist|associate|scientist)| quantitative| quant | statistic| econometric| economist| research (and|&) data| research associate| knowledge analyst| mis (executive|analyst)| reporting analyst| analyst /],
   ['people',      / recruit| talent (acquisition|partner|sourcer|management)| human resource| hr | hrbp | people (ops|operations|partner|team)| payroll| learning (and|&) development| l&d | compensation| employer brand| sourcer| employee (relations|experience)| workplace experience| benefits administrator/],
   ['legal',       / legal | counsel | lawyer| advocate | attorney| paralegal| compliance| company secretary| regulatory affairs| contracts? manager| policy | public affairs| government affairs/],
   ['finance',     / financ| credit (analyst|manager|underwriter)| risk management| collections? /],
@@ -95,7 +95,7 @@ export function detectSeniority(title) {
  * Staffing and recruitment agencies post jobs for unnamed clients. They are flagged (agency: true)
  * so the website can hide or label them. Matched on the company name only.
  */
-const AGENCY = / (teamlease|randstad|quess|adecco|manpower|manpowergroup|ciel hr|abc consultants|michael page|hays|kelly services|careernet|xpheno|antal|taggd|people prime|peopleprime|staffing|recruitment|recruiters|recruiting|placement|placements|manpower services|hr solutions|talent solutions|bullpen talent) /;
+const AGENCY = / (teamlease|randstad|quess|adecco|manpower|manpowergroup|ciel hr|abc consultants|michael page|hays|kelly services|careernet|xpheno|antal|taggd|people prime|peopleprime|staffing|recruitment|recruiters|recruiting|placement|placements|manpower services|hr solutions|talent solutions|bullpen talent|weekday ai|weekday works|pavago|cynet corp) /;
 export function isAgency(company) {
   return AGENCY.test(norm(company));
 }

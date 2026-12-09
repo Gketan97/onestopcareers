@@ -91,6 +91,8 @@ describe('staffing agencies', () => {
   it('flags agencies by company name, and only them', () => {
     assert.equal(isAgency('TeamLease Services'), true);
     assert.equal(isAgency('Bullpen Talent'), true);
+    assert.equal(isAgency('Weekday AI'), true, 'posts roles for unnamed clients (330 jobs on 9 Dec)');
+    assert.equal(isAgency('Pavago'), true);
     assert.equal(isAgency('Razorpay'), false);
     assert.equal(makeJob({ id: 'a', title: 'Analyst', company: 'Randstad India' }).agency, true);
     assert.equal('agency' in makeJob({ id: 'b', title: 'Analyst', company: 'Swiggy' }), false);
@@ -306,5 +308,72 @@ describe('dead boards are parked, not retried daily', async () => {
     const lean = siteFeed(jobs, { otherRoles: 1, total: 100 });
     assert.equal(lean.filter((j) => j.fn === 'product').length, 3);
     assert.equal(lean.filter((j) => j.fn === 'engineering').length, 1);
+  });
+});
+
+describe('Eightfold (v13.1: American Express)', async () => {
+  const { fetchEightfold, eightfoldPositions } = await import('../crawler.js');
+  const co = { n: 'American Express', t: 3, c: '#000', host: 'aexp.eightfold.ai', tenant: 'aexp.com' };
+  const pos = (id, location) => ({ id, name: `Analyst ${id}`, location, t_update: 1764547200, canonicalPositionUrl: `https://aexp.eightfold.ai/careers/job/${id}` });
+
+  it('falls back to the newer pcsx API when v2 answers 404, pages by start, and keeps India jobs only', async () => {
+    const calls = [];
+    __setFetch(async (url) => {
+      calls.push(url);
+      if (url.includes('/api/apply/v2/')) return res(404, {});
+      const start = Number(new URL(url).searchParams.get('start'));
+      // This site sends 2 jobs a page.
+      const all = [pos(1, 'Bengaluru Urban, Karnataka, India'), pos(2, 'Phoenix, Arizona, United States'), pos(3, 'Gurugram, Haryana, India')];
+      return res(200, { status: 200, data: { positions: all.slice(start, start + 2), count: 3 } });
+    });
+    const { value: jobs, diag } = await withDiag(() => fetchEightfold(co));
+    assert.deepEqual(jobs.map((j) => j.id), ['ef-1', 'ef-3']);
+    assert.equal(jobs[0].url, 'https://aexp.eightfold.ai/careers/job/1');
+    assert.equal(jobs[0].posted_at, '2025-12-01');
+    assert.equal(classifyOutcome(diag, jobs.length).status, 'ok', 'the v2 404 is not counted as a failure');
+    assert.ok(calls.some((u) => u.includes('/api/pcsx/search') && u.includes('start=2')));
+  });
+
+  it('reads both response shapes', () => {
+    assert.equal(eightfoldPositions({ positions: [{ id: 1 }], count: 1 }).list.length, 1);
+    assert.equal(eightfoldPositions({ data: { positions: [{ id: 1 }, { id: 2 }], count: 9 } }).total, 9);
+    assert.equal(eightfoldPositions(null).list.length, 0);
+  });
+});
+
+describe('Phenom and Avature career sites (v13.3: United, BCG, Bain)', async () => {
+  const { fetchPhenom, fetchAvature, jsonAfter, avatureJobsFromHtml } = await import('../crawler.js');
+
+  it('reads the job list a Phenom page embeds, pages through it, and keeps India jobs', async () => {
+    const page = (jobs, total) => `<html><script>phApp.ddo = {"siteConfig":{"a":"x"},"eagerLoadRefineSearch":{"status":200,"hits":${jobs.length},"totalHits":${total},"data":{"jobs":${JSON.stringify(jobs)}}}};</script></html>`;
+    const j = (id, city, country) => ({ jobId: id, title: `Analyst ${id} {x}`, city, state: '', country, category: 'Corporate', postedDate: '2026-12-01T00:00:00.000+0000' });
+    const urls = [];
+    __setFetch(async (url) => {
+      urls.push(url);
+      const from = Number(new URL(url).searchParams.get('from'));
+      const all = [j('GGN1', 'Gurugram', 'India'), j('CHI2', 'Chicago', 'United States'), j('GGN3', 'Gurugram', 'India')];
+      return res(200, page(all.slice(from, from + 2), all.length));
+    });
+    const { value: jobs } = await withDiag(() => fetchPhenom({ n: 'United Airlines', t: 3, c: '#000', host: 'careers.united.com', site: 'us/en' }));
+    assert.deepEqual(jobs.map((x) => x.url), ['https://careers.united.com/us/en/job/GGN1', 'https://careers.united.com/us/en/job/GGN3']);
+    assert.equal(jobs[0].posted_at, '2026-12-01');
+    assert.ok(urls.some((u) => u.includes('from=2')));
+  });
+
+  it('extracts a JSON object safely, braces inside strings included', () => {
+    assert.deepEqual(jsonAfter('x = {"k":{"a":"}{","b":[1,{"c":2}]}};', 'k'), { a: '}{', b: [1, { c: 2 }] });
+    assert.equal(jsonAfter('<html>nothing</html>', 'k'), null);
+  });
+
+  it('reads Avature search results and stops after the last page', async () => {
+    const html = `<ul><li><a class="link" href="https://careers.bain.com/jobs/FolderDetail/Associate-Research-and-Data-Services/92166">Associate, Research &amp; Data Services</a><span>New Delhi</span><a href="https://careers.bain.com/jobs/FolderDetail/Associate-Research-and-Data-Services/92166">Learn more</a></li>
+      <li><a href="/jobs/FolderDetail/Lead-Platform-Engineer/96570">Lead Platform Engineer</a><div>Bengaluru, Mumbai, New Delhi</div></li></ul>`;
+    assert.deepEqual(avatureJobsFromHtml(html, 'https://careers.bain.com/jobs/SearchJobs/India').map((j) => [j.id, j.title, j.location]),
+      [['92166', 'Associate, Research & Data Services', 'New Delhi'], ['96570', 'Lead Platform Engineer', 'Bengaluru, Mumbai, New Delhi']]);
+    __setFetch(async (url) => res(200, url.includes('jobOffset=0') ? html : '<p>No results</p>'));
+    const { value: jobs } = await withDiag(() => fetchAvature({ n: 'Bain & Company', t: 3, c: '#c00', s: 'careers.bain.com/jobs/SearchJobs/India' }));
+    assert.equal(jobs.length, 2);
+    assert.equal(jobs[1].url, 'https://careers.bain.com/jobs/FolderDetail/Lead-Platform-Engineer/96570');
+    assert.equal(jobs[0].fn, 'data');
   });
 });
