@@ -30,6 +30,7 @@ import { pathToFileURL } from 'url';
 import { recognize } from './lib/recognize.js';
 import { latestCrawls, listUrls } from './lib/commoncrawl.js';
 import * as crawler from './crawler.js';
+import { adaptivePool } from './lib/pool.js';
 
 /** Where each platform's boards live, and which captured URLs are worth recognising. */
 export const PLATFORMS = {
@@ -55,6 +56,42 @@ const CONNECTOR = {
   zohorecruit: crawler.fetchZoho,
   oracle: crawler.fetchOracle,
 };
+
+/**
+ * Platforms checked by default. Workable is left out: its public feed (lib/workablefeed.js) already
+ * brings every India job on Workable into the daily crawl, so probing its boards one by one adds nothing.
+ * Run it explicitly with --platforms workable if the feed is ever switched off.
+ */
+export const DEFAULT_PLATFORMS = Object.keys(PLATFORMS).filter((p) => p !== 'workable');
+
+/** Boards checked at the same time on each platform, at most (v13; each starts at 1 and ramps up). */
+export const PROBE_CONCURRENCY = {
+  greenhouse: 6, lever: 6, ashby: 3, workable: 2, smartrecruiters: 3, workday: 3, keka: 3, zohorecruit: 2, oracle: 1,
+};
+
+/**
+ * Seed boards: job boards of companies known to hire in India, checked before anything else.
+ * config/seeds.json is built from OpenJobs (github.com/outscal/OpenJobs, MIT; © 2026 Santiago
+ * Fernández de Valderrama and Outscal): every ATS link of a company whose postings include India,
+ * read with the same recogniser as Common Crawl URLs. Seeds are only candidates: each is probed like
+ * any other board and kept only if it has recent India jobs.
+ */
+export function addSeeds(state, seeds = [], source = 'seed') {
+  let added = 0;
+  for (const s of seeds) {
+    if (!s?.platform || !s.board || !PLATFORMS[s.platform]) continue;
+    const key = `${s.platform}:${String(s.board).toLowerCase()}`;
+    const b = state.boards[key];
+    if (!b) {
+      state.boards[key] = { platform: s.platform, board: s.board, api_base: s.api_base, name: s.name, seed: source, checked: null, india: 0, total: 0 };
+      added += 1;
+    } else {
+      b.seed ??= source;
+      if (s.name && !b.name) b.name = s.name;
+    }
+  }
+  return added;
+}
 
 const DAY = 86400000;
 export const RECHECK_DAYS = { india: 30, other: 90, error: 7 };
@@ -99,7 +136,8 @@ export function dueBoards(state, platforms, now, maxProbes) {
   const due = [];
   for (const [key, b] of Object.entries(state.boards)) {
     if (!platforms.includes(b.platform)) continue;
-    if (!b.checked) { due.push({ key, rank: 0 }); continue; }
+    // Unchecked seed boards (companies known to hire in India) come first, then other unchecked boards.
+    if (!b.checked) { due.push({ key, rank: b.seed ? -1 : 0 }); continue; }
     const age = (now - Date.parse(b.checked)) / DAY;
     // Errors are often temporary (an outage, a rate limit): check them again within a week.
     const limit = b.status === 'error' ? RECHECK_DAYS.error : b.india > 0 ? RECHECK_DAYS.india : RECHECK_DAYS.other;
@@ -118,15 +156,8 @@ async function greenhouseName(board) {
 /** Probe one board with the daily crawl's own connector: how many jobs, how many in India. */
 export async function probe(platform, entry) {
   const co = companyFor(platform, entry);
-  crawler.beginDiag();
-  let jobs = [];
-  try {
-    jobs = await CONNECTOR[platform](co);
-  } catch (e) {
-    crawler.endDiag();
-    return { status: 'error', reason: e.message, india: 0, total: 0 };
-  }
-  const diag = crawler.endDiag();
+  const { value: jobs, error, diag } = await crawler.withDiag(() => CONNECTOR[platform](co));
+  if (error) return { status: 'error', reason: error.message, india: 0, total: 0 };
   // Only recent India jobs count (undated ones are given the benefit of the doubt): a board whose
   // India postings are all months old is not worth crawling every day (v12).
   const cutoff = new Date(Date.now() - RECENT_DAYS * DAY).toISOString().slice(0, 10);
@@ -188,28 +219,44 @@ export async function runDiscovery({ fetchFn = nodeFetch, platforms = Object.key
     }
   }
 
-  // 3. Probe due boards, one at a time.
-  const queue = dueBoards(state, platforms, now, maxProbes);
-  log(`🔎 Probing ${queue.length} boards`);
+  // 3. Probe due boards. v13: platforms run side by side, each with a few boards at a time (starting
+  // at one and ramping up while the platform answers), and the run's budget is shared out in turns
+  // between platforms — before, one platform's backlog could take a whole run while the others waited.
+  const due = dueBoards(state, platforms, now, Infinity);
+  const queues = new Map(platforms.map((p) => [p, []]));
+  for (const key of due) queues.get(state.boards[key].platform)?.push(key);
+  const picked = new Map(platforms.map((p) => [p, []]));
+  for (let taken = 0, round = 0; taken < maxProbes; round += 1) {
+    let any = false;
+    for (const p of platforms) {
+      const key = queues.get(p)[round];
+      if (key === undefined || taken >= maxProbes) continue;
+      picked.get(p).push(key);
+      taken += 1;
+      any = true;
+    }
+    if (!any) break;
+  }
+  log(`🔎 Probing ${[...picked.values()].reduce((n, q) => n + q.length, 0)} boards (${[...picked].filter(([, q]) => q.length).map(([p, q]) => `${p} ${q.length}`).join(', ')})`);
   const refusals = {};
   const paused = new Set();
   let probedCount = 0;
   let stoppedEarly = false;
-  for (const key of queue) {
+  const probeOne = async (key) => {
     const b = state.boards[key];
-    if (clock() > deadline) { stoppedEarly = true; break; }
-    if (paused.has(b.platform)) continue;
+    // The clock is read once per board, so the time limit behaves as in the one-at-a-time version.
+    if (stoppedEarly || clock() > deadline) { stoppedEarly = true; return 'ok'; }
     const result = await probe(b.platform, b);
     // Circuit breaker: a platform refusing us (403/429) is rate limiting, not broken boards. Stop asking
     // it for this run and leave the rest of its boards unchecked, instead of marking them as errors.
-    if (result.status === 'error' && /HTTP (403|429)|rate limited/.test(result.reason || '')) {
+    if (result.status === 'error' && /HTTP (403|429)|rate limited|Cloudflare/.test(result.reason || '')) {
       refusals[b.platform] = (refusals[b.platform] || 0) + 1;
-      if (refusals[b.platform] >= REFUSALS_TO_PAUSE) {
+      if (refusals[b.platform] >= REFUSALS_TO_PAUSE && !paused.has(b.platform)) {
         paused.add(b.platform);
         problems.push(`${b.platform}: paused for this run after ${REFUSALS_TO_PAUSE} refusals in a row (${result.reason})`);
         log(`  ⏸  ${b.platform} paused after ${REFUSALS_TO_PAUSE} refusals`);
       }
-      continue;
+      return 'refused';
     }
     refusals[b.platform] = 0;
     if (b.platform === 'greenhouse' && result.india > 0 && !b.name) b.name = (await greenhouseName(b.board)) || undefined;
@@ -222,7 +269,10 @@ export async function runDiscovery({ fetchFn = nodeFetch, platforms = Object.key
     else s.empty += 1;
     probedCount += 1;
     if (probedCount % checkpointEvery === 0) onCheckpoint(state);
-  }
+    return 'ok';
+  };
+  await Promise.all(platforms.map((p) => adaptivePool(picked.get(p), PROBE_CONCURRENCY[p] || 1, probeOne,
+    () => paused.has(p) || stoppedEarly)));
   if (stoppedEarly) problems.push('Stopped at the time limit; the next run continues where this one stopped.');
 
   // 4. Boards with India jobs become the discovered company list.
@@ -267,7 +317,7 @@ export function discoveryMarkdown(summary, discovered, pending, problems = []) {
 
 export async function cli(fetchFn = nodeFetch, ccOpts) {
   const arg = (name) => { const i = process.argv.indexOf(name); return i > -1 ? process.argv[i + 1] : undefined; };
-  const platforms = (arg('--platforms') || Object.keys(PLATFORMS).join(',')).split(',').map((s) => s.trim()).filter((p) => PLATFORMS[p]);
+  const platforms = (arg('--platforms') || DEFAULT_PLATFORMS.join(',')).split(',').map((s) => s.trim()).filter((p) => PLATFORMS[p]);
   const maxProbes = Number(arg('--max-probes') || 1500);
   // Stop cleanly before GitHub's 5-hour limit; progress is saved along the way (checkpoints).
   const budgetMin = Number(arg('--time-budget-min') || 240);
@@ -275,6 +325,12 @@ export async function cli(fetchFn = nodeFetch, ccOpts) {
   const stateFile = path.join(root, 'data', 'discover-state.json');
   const outFile = path.join(root, 'config', 'discovered.json');
   const state = fs.existsSync(stateFile) ? JSON.parse(fs.readFileSync(stateFile, 'utf8')) : { boards: {} };
+  const seedFile = path.join(root, 'config', 'seeds.json');
+  if (fs.existsSync(seedFile)) {
+    const seeds = JSON.parse(fs.readFileSync(seedFile, 'utf8'));
+    const added = addSeeds(state, seeds.boards || seeds, seeds.source || 'seed');
+    console.log(`🌱 ${added} new seed boards from config/seeds.json`);
+  }
   const saveState = (st) => {
     fs.mkdirSync(path.dirname(stateFile), { recursive: true });
     fs.writeFileSync(stateFile, JSON.stringify(st, null, 1));

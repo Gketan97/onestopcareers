@@ -210,6 +210,14 @@
     { "n": "Lowe's India", "t": 3, "ind": "retail", "c": "#004990", "tenant": "lowes", "board": "Lowes", "api_base": "https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/Lowes/jobs", "status": "active", "notes": "Large GCC in Bengaluru" },
     { "n": "Applied Materials", "t": 3, "ind": "tech", "c": "#00558A", "tenant": "amat", "board": "External", "api_base": "https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs", "status": "active" }
   ],
+  "workable_feed": [
+    {
+      "n": "Workable feed (every company on Workable)",
+      "s": "all",
+      "status": "active",
+      "notes": "v13: one daily download of www.workable.com/boards/workable.xml, India postings only. Set status to inactive to switch it off."
+    }
+  ],
   "adzuna_mnc": [
     { "n": "JPMorgan", "c": "#003087", "q": "JPMorgan Chase", "status": "active" },
     { "n": "Goldman Sachs", "c": "#6699FF", "q": "Goldman Sachs", "status": "active" },

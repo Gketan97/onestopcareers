@@ -35,7 +35,8 @@ jobs:
     # the first real run: "Write access to repository not granted", 403).
     permissions:
       contents: write
-    timeout-minutes: 30
+    # v13: 45 minutes — the Workable feed download (about 870 MB of XML, gzipped) takes a few minutes.
+    timeout-minutes: 45
     defaults:
       run:
         working-directory: crawler

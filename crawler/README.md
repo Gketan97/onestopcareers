@@ -163,3 +163,25 @@ rewriting it) and pull with `git pull --rebase --autostash`. Before this, `npm i
 tracked `package-lock.json` on GitHub's machine, so the pull before pushing refused to run ("cannot pull
 with rebase: You have unstaged changes") and runs failed to save. An archive that rejects Common Crawl's
 server-side filter (HTTP 400) is now asked without it, quietly.
+
+## v13: lessons from open-source crawlers (9 Dec 2026)
+
+Studied five open-source job crawlers and adopted what fits an India-only, official-API crawler:
+job-board-aggregator (Feashliaa, MIT — 1M+ jobs from 20k companies), OpenJobs (Outscal, MIT — a
+company dataset with hiring countries), OpenPostings (89 ATS connectors; no licence, so ideas only),
+JobSpy (LinkedIn/Indeed/Naukri) and jobber.
+
+| Change | Why | Where |
+| --- | --- | --- |
+| **Role sorting rewritten** — ordered rules on the title (the job's own noun wins: "Software Engineer, Finance" is engineering), then the department when the title says nothing. New roles: `consulting`, `legal`. Seniority reads level numbers ("Engineer III", "SDE 2") and "Sr."; staffing agencies get `agency: true`. Cached jobs are re-sorted every run. | 43% of jobs were "other"; on the 9 Dec feed that falls to 6%. Jobs in analytics, product, strategy and consulting: 104 → 131. | `lib/classify.js` |
+| **Greenhouse departments** — one extra request per board with India jobs. | The job list has no departments without `content=true` (which sends every description). | `fetchGreenhouse` |
+| **Workable feed** — Workable's hourly XML feed of every customer's postings, read as a stream, India rows only. A feed cut short is rejected whole; the last good feed's jobs are kept. | Every India job on Workable without knowing the companies. From job-board-aggregator. | `lib/workablefeed.js`, `workable_feed` in companies.json |
+| **Parallel scraping** — several companies per platform at a time (`CONCURRENCY`); each scrape keeps its own diagnostics (AsyncLocalStorage). | Thousands of discovered boards must fit the daily run. | `crawler.js` |
+| **Discovery throughput** — platforms probed side by side; each starts at one board at a time and ramps up while it answers (drops back on a refusal); the probe budget is shared in turns between platforms; default budget 8,000. Workable left to its feed. | ~16,000 boards found, ~3,000 checked — nearly all Ashby, because boards were checked one at a time in platform order. | `discover.js`, `lib/pool.js` |
+| **Seed boards** — 384 job boards of companies OpenJobs lists as hiring in India, checked first. Kept only if they have recent India jobs. | Spend probes where India jobs are likely. | `config/seeds.json` (MIT notice: `config/seeds.LICENSE-openjobs.txt`) |
+| **Dead boards parked** — after 5 "not found" runs in a row a board is tried weekly, and listed under "Parked boards" in the run summary. | 129 entries in companies.json (Swiggy, Zomato, PhonePe, Zerodha…) have never answered: their slugs were guesses. | `isParked` |
+| **Cloudflare bot checks named** — a challenge page is reported as such, not as a bare 403. | Workday began challenging GitHub-hosted runners in Nov 2026 (job-board-aggregator's notes). | `noteChallenge` |
+
+Not adopted: LinkedIn, Indeed and Naukri scraping (JobSpy). They are not public APIs, sit behind bot
+protection that blocks datacenter IPs (GitHub runners), and their listings would break the site's
+"straight from company career pages" promise.

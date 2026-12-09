@@ -16,7 +16,7 @@ on:
       max_probes:
         description: 'Most boards to check in this run'
         required: true
-        default: '3000'
+        default: '8000'
       read_common_crawl:
         description: 'Read Common Crawl for new boards (slower); off = only check known boards'
         type: boolean
@@ -46,7 +46,7 @@ jobs:
         run: npm test
       - name: Discover and check boards
         run: |
-          ARGS="--max-probes ${{ inputs.max_probes || '3000' }} --time-budget-min 240"
+          ARGS="--max-probes ${{ inputs.max_probes || '8000' }} --time-budget-min 240"
           PLATFORMS="${{ inputs.platforms || 'all' }}"
           if [ "$PLATFORMS" != "all" ]; then ARGS="$ARGS --platforms $PLATFORMS"; fi
           if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 21 * * 0" ]; then ARGS="$ARGS --skip-crawl"; fi
