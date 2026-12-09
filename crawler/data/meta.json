@@ -1,8 +1,9 @@
 {
   "v": 9,
-  "count": 877,
-  "updated_at": "2026-12-09T04:03:45.235Z",
+  "count": 1988,
+  "updated_at": "2026-12-09T11:24:46.350Z",
   "sources": {
+    "workable": 1111,
     "manual": 1,
     "greenhouse": 420,
     "lever": 54,
@@ -11,15 +12,17 @@
     "workday": 59
   },
   "cities": {
-    "India": 108,
-    "Bengaluru": 519,
-    "Mumbai": 52,
-    "Remote": 26,
-    "Delhi NCR": 114,
-    "Pune": 32,
-    "Chennai": 21,
-    "Hyderabad": 5
+    "Pune": 96,
+    "Delhi NCR": 259,
+    "Hyderabad": 80,
+    "Remote": 317,
+    "Bengaluru": 782,
+    "Ahmedabad": 14,
+    "Mumbai": 154,
+    "Chennai": 69,
+    "India": 214,
+    "Kolkata": 3
   },
-  "elapsed_s": 2.2,
-  "mode": "INCREMENTAL"
+  "elapsed_s": 46.9,
+  "mode": "NEW-ONLY"
 }

@@ -14,7 +14,7 @@
     }
   },
   "last_full_run": "2026-12-09T04:03:45.235Z",
-  "last_run_count": 877,
+  "last_run_count": 1988,
   "companies": {
     "greenhouse:razorpaysoftwareprivatelimited": {
       "last_scraped": "2026-12-08T06:24:11.058Z",
@@ -2594,6 +2594,14 @@
       "status": "ok",
       "error": null,
       "received": 6,
+      "consecutive_errors": 0
+    },
+    "workable_feed:all": {
+      "last_scraped": "2026-12-09T11:24:45.466Z",
+      "last_count": 3598,
+      "status": "ok",
+      "error": null,
+      "received": 173072,
       "consecutive_errors": 0
     }
   }

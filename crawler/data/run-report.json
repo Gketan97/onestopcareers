@@ -1,10 +1,919 @@
 {
-  "at": "2026-12-09T04:03:45.229Z",
-  "mode": "INCREMENTAL",
-  "count": 877,
-  "previous": 959,
+  "at": "2026-12-09T11:24:46.336Z",
+  "mode": "NEW-ONLY",
+  "count": 1988,
+  "previous": 877,
   "healthy": true,
   "protect": false,
   "problems": [],
-  "bySource": {}
+  "bySource": {
+    "workable_feed": {
+      "companies": 1,
+      "ok": 1,
+      "filtered": 0,
+      "empty": 0,
+      "error": 0,
+      "jobs": 3598,
+      "received": 173072,
+      "problems": []
+    }
+  },
+  "parked": [
+    {
+      "method": "greenhouse",
+      "company": "PhonePe",
+      "slug": "phonepe",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Zepto",
+      "slug": "zepto",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Nykaa",
+      "slug": "nykaa",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Swiggy",
+      "slug": "swiggy",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Zomato",
+      "slug": "zomato",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Dream11",
+      "slug": "dream11",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Delhivery",
+      "slug": "delhivery",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "PolicyBazaar",
+      "slug": "policybazaar",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "PharmEasy",
+      "slug": "pharmeasy",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Moglix",
+      "slug": "moglix",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Acko",
+      "slug": "acko",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Zetwerk",
+      "slug": "zetwerk",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Juspay",
+      "slug": "juspay",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Cashfree",
+      "slug": "cashfree",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Smallcase",
+      "slug": "smallcase",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "KreditBee",
+      "slug": "kreditbee",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Cars24",
+      "slug": "cars24",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Spinny",
+      "slug": "spinny",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Shiprocket",
+      "slug": "shiprocket",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Innovaccer",
+      "slug": "innovaccer",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "MoEngage",
+      "slug": "moengage",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "LambdaTest",
+      "slug": "lambdatest",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Sprinklr",
+      "slug": "sprinklr",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Darwinbox",
+      "slug": "darwinbox",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "LeadSquared",
+      "slug": "leadsquared",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Whatfix",
+      "slug": "whatfix",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Zerodha",
+      "slug": "zerodha",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "BharatPe",
+      "slug": "bharatpe",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Perfios",
+      "slug": "perfios",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Moneyview",
+      "slug": "moneyview",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Lenskart",
+      "slug": "lenskart",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "BlackBuck",
+      "slug": "blackbuck",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "HealthifyMe",
+      "slug": "healthifyme",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Cure.fit",
+      "slug": "curefit",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Urban Company",
+      "slug": "urbancompany",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Innoviti",
+      "slug": "innoviti",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Mintifi",
+      "slug": "mintifi",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Ninjacart",
+      "slug": "ninjacart",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "DeHaat",
+      "slug": "dehaat",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Vedantu",
+      "slug": "vedantu",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "upGrad",
+      "slug": "upgrad",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Testbook",
+      "slug": "testbook",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Eruditus",
+      "slug": "eruditus",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Simplilearn",
+      "slug": "simplilearn",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Visa",
+      "slug": "visa",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Mastercard",
+      "slug": "mastercard",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "PayPal",
+      "slug": "paypal",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Uber",
+      "slug": "uber",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Adobe",
+      "slug": "adobe",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Cisco",
+      "slug": "cisco",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "IBM",
+      "slug": "ibm",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Expedia",
+      "slug": "expedia",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Booking.com",
+      "slug": "bookingcom",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "GE",
+      "slug": "ge",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Honeywell",
+      "slug": "honeywell",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Siemens",
+      "slug": "siemens",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Medtronic",
+      "slug": "medtronic",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Deloitte",
+      "slug": "deloitte",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Accenture",
+      "slug": "accenture",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Capgemini",
+      "slug": "capgemini",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "ThoughtWorks",
+      "slug": "thoughtworks",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Infosys",
+      "slug": "infosys",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Wipro",
+      "slug": "wipro",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "HCL Tech",
+      "slug": "hcltech",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "LTIMindtree",
+      "slug": "ltimindtree",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Persistent",
+      "slug": "persistent",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "EPAM",
+      "slug": "epam",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "ServiceNow",
+      "slug": "servicenow",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Qualcomm",
+      "slug": "qualcomm",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Intel",
+      "slug": "intel",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Samsung",
+      "slug": "samsung",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Netflix",
+      "slug": "netflix",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "HubSpot",
+      "slug": "hubspot",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Amplitude",
+      "slug": "amplitude",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Gong",
+      "slug": "gong",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Zendesk",
+      "slug": "zendesk",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Rippling",
+      "slug": "rippling",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Snowflake",
+      "slug": "snowflake",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Confluent",
+      "slug": "confluent",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "CrowdStrike",
+      "slug": "crowdstrike",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Palo Alto",
+      "slug": "paloaltonetworks",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "Supabase",
+      "slug": "supabase",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "dbt Labs",
+      "slug": "dbtlabs",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "greenhouse",
+      "company": "DoorDash",
+      "slug": "doordash",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "BrowserStack",
+      "slug": "browserstack",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Chargebee",
+      "slug": "chargebee",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "CleverTap",
+      "slug": "clevertap",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Postman",
+      "slug": "postman",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Unacademy",
+      "slug": "unacademy",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Scaler",
+      "slug": "scaler",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Rapido",
+      "slug": "rapido",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Mamaearth",
+      "slug": "mamaearth",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Pristyn Care",
+      "slug": "pristyncare",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Springworks",
+      "slug": "springworks",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Khatabook",
+      "slug": "khatabook",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Apna",
+      "slug": "apna",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Udaan",
+      "slug": "udaan",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Rebel Foods",
+      "slug": "rebelfoods",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Canva",
+      "slug": "canva",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "GitLab",
+      "slug": "gitlab",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Shopify",
+      "slug": "shopify",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Typeform",
+      "slug": "typeform",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Hotjar",
+      "slug": "hotjar",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Procore",
+      "slug": "procore",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Substack",
+      "slug": "substack",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "lever",
+      "company": "Quizlet",
+      "slug": "quizlet",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "Razorpay",
+      "slug": "razorpay",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "Setu",
+      "slug": "setu",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "Jupiter",
+      "slug": "jupiter",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "Fi Money",
+      "slug": "fi",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "BharatPe",
+      "slug": "bharatpe",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "Retool",
+      "slug": "retool",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "Mistral AI",
+      "slug": "mistral",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "Jar",
+      "slug": "jar",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "Campsite",
+      "slug": "campsite",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "ashby",
+      "company": "Runway",
+      "slug": "runwayml",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "workable",
+      "company": "Atlassian",
+      "slug": "witatl",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "workable",
+      "company": "Haptik",
+      "slug": "haptik",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "eightfold",
+      "company": "American Express",
+      "slug": "aexp.eightfold.ai",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "eightfold",
+      "company": "Mastercard",
+      "slug": "mastercard.eightfold.ai",
+      "error": "request to https://mastercard.eightfold.ai/api/apply/v2/jobs?domain=mastercard.com&location=India&count=10 failed, reason: getaddrinfo ENOTFOUND mastercard.eightfold.ai",
+      "failures": 8
+    },
+    {
+      "method": "workday",
+      "company": "Target India",
+      "slug": "Target India",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "workday",
+      "company": "Walmart",
+      "slug": "Walmart",
+      "error": "HTTP 422",
+      "failures": 8
+    },
+    {
+      "method": "workday",
+      "company": "SAP",
+      "slug": "SAP",
+      "error": "HTTP 422",
+      "failures": 8
+    },
+    {
+      "method": "workday",
+      "company": "KPMG India",
+      "slug": "KPMG India",
+      "error": "HTTP 422",
+      "failures": 8
+    },
+    {
+      "method": "workday",
+      "company": "Texas Instruments",
+      "slug": "Texas Instruments",
+      "error": "HTTP 422",
+      "failures": 8
+    },
+    {
+      "method": "workday",
+      "company": "Micron",
+      "slug": "Micron",
+      "error": "HTTP 404",
+      "failures": 8
+    },
+    {
+      "method": "workday",
+      "company": "Lowe's India",
+      "slug": "Lowe's India",
+      "error": "HTTP 404",
+      "failures": 8
+    }
+  ]
 }
