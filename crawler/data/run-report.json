@@ -1,20 +1,230 @@
 {
-  "at": "2026-12-09T11:24:46.336Z",
+  "at": "2026-12-09T13:36:00.686Z",
   "mode": "NEW-ONLY",
-  "count": 1988,
-  "previous": 877,
+  "count": 4093,
+  "previous": 1988,
   "healthy": true,
   "protect": false,
   "problems": [],
   "bySource": {
-    "workable_feed": {
+    "greenhouse": {
+      "companies": 6,
+      "ok": 4,
+      "filtered": 0,
+      "empty": 0,
+      "error": 2,
+      "jobs": 96,
+      "received": 931,
+      "problems": [
+        {
+          "company": "Postman",
+          "slug": "postman",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
+        {
+          "company": "Myntra",
+          "slug": "myntra",
+          "status": "error",
+          "reason": "HTTP 404"
+        }
+      ]
+    },
+    "lever": {
+      "companies": 5,
+      "ok": 5,
+      "filtered": 0,
+      "empty": 0,
+      "error": 0,
+      "jobs": 1281,
+      "received": 1298,
+      "problems": []
+    },
+    "ashby": {
+      "companies": 2,
+      "ok": 0,
+      "filtered": 2,
+      "empty": 0,
+      "error": 0,
+      "jobs": 0,
+      "received": 100,
+      "problems": [
+        {
+          "company": "Substack",
+          "slug": "substack",
+          "status": "filtered",
+          "reason": "21 jobs, none in India"
+        },
+        {
+          "company": "Supabase",
+          "slug": "supabase",
+          "status": "filtered",
+          "reason": "79 jobs, none in India"
+        }
+      ]
+    },
+    "workable": {
+      "companies": 2,
+      "ok": 1,
+      "filtered": 0,
+      "empty": 1,
+      "error": 0,
+      "jobs": 3,
+      "received": 226,
+      "problems": [
+        {
+          "company": "Cars24",
+          "slug": "cars24",
+          "status": "empty",
+          "reason": null
+        }
+      ]
+    },
+    "smartrecruiters": {
+      "companies": 8,
+      "ok": 2,
+      "filtered": 4,
+      "empty": 2,
+      "error": 0,
+      "jobs": 135,
+      "received": 389,
+      "problems": [
+        {
+          "company": "Uber",
+          "slug": "uber",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "ServiceNow",
+          "slug": "servicenow",
+          "status": "filtered",
+          "reason": "1 jobs, none in India"
+        },
+        {
+          "company": "Shopify",
+          "slug": "Shopify",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Canva",
+          "slug": "Canva",
+          "status": "filtered",
+          "reason": "38 jobs, none in India"
+        },
+        {
+          "company": "Rebel Foods",
+          "slug": "rebelfoods",
+          "status": "filtered",
+          "reason": "1 jobs, none in India"
+        },
+        {
+          "company": "Roland Berger",
+          "slug": "RolandBerger",
+          "status": "filtered",
+          "reason": "214 jobs, none in India"
+        }
+      ]
+    },
+    "eightfold": {
+      "companies": 3,
+      "ok": 2,
+      "filtered": 0,
+      "empty": 0,
+      "error": 1,
+      "jobs": 615,
+      "received": 615,
+      "problems": [
+        {
+          "company": "Microsoft",
+          "slug": "apply.careers.microsoft.com",
+          "status": "error",
+          "reason": "HTTP 403"
+        }
+      ]
+    },
+    "workday": {
+      "companies": 20,
+      "ok": 17,
+      "filtered": 0,
+      "empty": 1,
+      "error": 2,
+      "jobs": 3303,
+      "received": 3381,
+      "problems": [
+        {
+          "company": "GE",
+          "slug": "GE",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "Walmart Global Tech",
+          "slug": "Walmart Global Tech",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "Alvarez & Marsal",
+          "slug": "Alvarez & Marsal",
+          "status": "empty",
+          "reason": null
+        }
+      ]
+    },
+    "zohorecruit": {
+      "companies": 1,
+      "ok": 0,
+      "filtered": 0,
+      "empty": 1,
+      "error": 0,
+      "jobs": 0,
+      "received": 0,
+      "problems": [
+        {
+          "company": "Setu",
+          "slug": "setu.zohorecruit.in",
+          "status": "empty",
+          "reason": null
+        }
+      ]
+    },
+    "oracle": {
+      "companies": 3,
+      "ok": 3,
+      "filtered": 0,
+      "empty": 0,
+      "error": 0,
+      "jobs": 329,
+      "received": 3900,
+      "problems": []
+    },
+    "phenom": {
+      "companies": 2,
+      "ok": 1,
+      "filtered": 0,
+      "empty": 1,
+      "error": 0,
+      "jobs": 77,
+      "received": 962,
+      "problems": [
+        {
+          "company": "United Airlines",
+          "slug": "careers.united.com",
+          "status": "empty",
+          "reason": null
+        }
+      ]
+    },
+    "avature": {
       "companies": 1,
       "ok": 1,
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 3598,
-      "received": 173072,
+      "jobs": 10,
+      "received": 20,
       "problems": []
     }
   },
@@ -37,13 +247,6 @@
       "method": "greenhouse",
       "company": "Nykaa",
       "slug": "nykaa",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "Swiggy",
-      "slug": "swiggy",
       "error": "HTTP 404",
       "failures": 8
     },
@@ -196,13 +399,6 @@
     },
     {
       "method": "greenhouse",
-      "company": "Whatfix",
-      "slug": "whatfix",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
       "company": "Zerodha",
       "slug": "zerodha",
       "error": "HTTP 404",
@@ -329,48 +525,6 @@
     },
     {
       "method": "greenhouse",
-      "company": "Visa",
-      "slug": "visa",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "Mastercard",
-      "slug": "mastercard",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "PayPal",
-      "slug": "paypal",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "Uber",
-      "slug": "uber",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "Adobe",
-      "slug": "adobe",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
       "company": "Cisco",
       "slug": "cisco",
       "error": "HTTP 404",
@@ -385,22 +539,8 @@
     },
     {
       "method": "greenhouse",
-      "company": "Expedia",
-      "slug": "expedia",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
       "company": "Booking.com",
       "slug": "bookingcom",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "GE",
-      "slug": "ge",
       "error": "HTTP 404",
       "failures": 8
     },
@@ -422,20 +562,6 @@
       "method": "greenhouse",
       "company": "Medtronic",
       "slug": "medtronic",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "Deloitte",
-      "slug": "deloitte",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "Accenture",
-      "slug": "accenture",
       "error": "HTTP 404",
       "failures": 8
     },
@@ -497,22 +623,8 @@
     },
     {
       "method": "greenhouse",
-      "company": "ServiceNow",
-      "slug": "servicenow",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
       "company": "Qualcomm",
       "slug": "qualcomm",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "Intel",
-      "slug": "intel",
       "error": "HTTP 404",
       "failures": 8
     },
@@ -567,13 +679,6 @@
     },
     {
       "method": "greenhouse",
-      "company": "Snowflake",
-      "slug": "snowflake",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
       "company": "Confluent",
       "slug": "confluent",
       "error": "HTTP 404",
@@ -581,22 +686,8 @@
     },
     {
       "method": "greenhouse",
-      "company": "CrowdStrike",
-      "slug": "crowdstrike",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
       "company": "Palo Alto",
       "slug": "paloaltonetworks",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "greenhouse",
-      "company": "Supabase",
-      "slug": "supabase",
       "error": "HTTP 404",
       "failures": 8
     },
@@ -632,13 +723,6 @@
       "method": "lever",
       "company": "CleverTap",
       "slug": "clevertap",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "lever",
-      "company": "Postman",
-      "slug": "postman",
       "error": "HTTP 404",
       "failures": 8
     },
@@ -707,29 +791,8 @@
     },
     {
       "method": "lever",
-      "company": "Rebel Foods",
-      "slug": "rebelfoods",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "lever",
-      "company": "Canva",
-      "slug": "canva",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "lever",
       "company": "GitLab",
       "slug": "gitlab",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "lever",
-      "company": "Shopify",
-      "slug": "shopify",
       "error": "HTTP 404",
       "failures": 8
     },
@@ -751,13 +814,6 @@
       "method": "lever",
       "company": "Procore",
       "slug": "procore",
-      "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "lever",
-      "company": "Substack",
-      "slug": "substack",
       "error": "HTTP 404",
       "failures": 8
     },
@@ -860,24 +916,10 @@
       "failures": 8
     },
     {
-      "method": "eightfold",
-      "company": "Mastercard",
-      "slug": "mastercard.eightfold.ai",
-      "error": "request to https://mastercard.eightfold.ai/api/apply/v2/jobs?domain=mastercard.com&location=India&count=10 failed, reason: getaddrinfo ENOTFOUND mastercard.eightfold.ai",
-      "failures": 8
-    },
-    {
       "method": "workday",
       "company": "Target India",
       "slug": "Target India",
       "error": "HTTP 404",
-      "failures": 8
-    },
-    {
-      "method": "workday",
-      "company": "Walmart",
-      "slug": "Walmart",
-      "error": "HTTP 422",
       "failures": 8
     },
     {
