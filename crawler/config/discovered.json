@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T02:15:46.258Z",
+ "generated_at": "2026-12-09T13:36:19.241Z",
  "platforms": {
   "greenhouse": [
    {
@@ -533,10 +533,10 @@
     "checked": "2026-12-07T02:15:46.258Z"
    },
    {
-    "n": "Elevenlabs",
+    "n": "ElevenLabs",
     "s": "elevenlabs",
     "t": 3,
-    "c": "#0F766E",
+    "c": "#9333EA",
     "status": "active",
     "src": "discovered",
     "india": 2,
