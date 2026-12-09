@@ -14,7 +14,7 @@
     }
   },
   "last_full_run": "2026-12-09T04:03:45.235Z",
-  "last_run_count": 4093,
+  "last_run_count": 9617,
   "companies": {
     "greenhouse:razorpaysoftwareprivatelimited": {
       "last_scraped": "2026-12-08T06:24:11.058Z",
@@ -3032,6 +3032,142 @@
       "status": "ok",
       "error": null,
       "received": 20,
+      "consecutive_errors": 0
+    },
+    "greenhouse:kraftonindia": {
+      "last_scraped": "2026-12-09T19:52:42.921Z",
+      "last_count": 5,
+      "status": "ok",
+      "error": null,
+      "received": 5,
+      "consecutive_errors": 0
+    },
+    "workable:pricelabs": {
+      "last_scraped": "2026-12-09T19:52:43.323Z",
+      "last_count": 10,
+      "status": "ok",
+      "error": null,
+      "received": 31,
+      "consecutive_errors": 0
+    },
+    "smartrecruiters:PHONEPELIMITED": {
+      "last_scraped": "2026-12-09T19:52:44.571Z",
+      "last_count": 181,
+      "status": "ok",
+      "error": null,
+      "received": 181,
+      "consecutive_errors": 0
+    },
+    "eightfold:hsbc.eightfold.ai": {
+      "last_scraped": "2026-12-09T19:52:57.893Z",
+      "last_count": 180,
+      "status": "ok",
+      "error": null,
+      "received": 180,
+      "consecutive_errors": 0
+    },
+    "workday:Bank of America": {
+      "last_scraped": "2026-12-09T19:53:02.980Z",
+      "last_count": 64,
+      "status": "ok",
+      "error": null,
+      "received": 133,
+      "consecutive_errors": 0
+    },
+    "workday:Genpact": {
+      "last_scraped": "2026-12-09T19:53:05.806Z",
+      "last_count": 54,
+      "status": "ok",
+      "error": null,
+      "received": 54,
+      "consecutive_errors": 0
+    },
+    "workday:Gartner": {
+      "last_scraped": "2026-12-09T19:53:08.048Z",
+      "last_count": 37,
+      "status": "ok",
+      "error": null,
+      "received": 37,
+      "consecutive_errors": 0
+    },
+    "workday:JioStar": {
+      "last_scraped": "2026-12-09T19:53:20.323Z",
+      "last_count": 206,
+      "status": "ok",
+      "error": null,
+      "received": 206,
+      "consecutive_errors": 0
+    },
+    "workday:Barclays": {
+      "last_scraped": "2026-12-09T19:53:23.135Z",
+      "last_count": 166,
+      "status": "ok",
+      "error": null,
+      "received": 500,
+      "consecutive_errors": 0
+    },
+    "workday:Kantar": {
+      "last_scraped": "2026-12-09T19:53:24.246Z",
+      "last_count": 5,
+      "status": "ok",
+      "error": null,
+      "received": 5,
+      "consecutive_errors": 0
+    },
+    "workday:Morningstar": {
+      "last_scraped": "2026-12-09T19:53:27.602Z",
+      "last_count": 22,
+      "status": "ok",
+      "error": null,
+      "received": 22,
+      "consecutive_errors": 0
+    },
+    "workday:Apollo Global": {
+      "last_scraped": "2026-12-09T19:53:27.617Z",
+      "last_count": 13,
+      "status": "ok",
+      "error": null,
+      "received": 13,
+      "consecutive_errors": 0
+    },
+    "workday:Citi": {
+      "last_scraped": "2026-12-09T19:53:59.800Z",
+      "last_count": 895,
+      "status": "ok",
+      "error": null,
+      "received": 895,
+      "consecutive_errors": 0
+    },
+    "zohorecruit:npci.zohorecruit.in": {
+      "last_scraped": "2026-12-09T19:54:02.724Z",
+      "last_count": 0,
+      "status": "empty",
+      "error": null,
+      "received": 0,
+      "consecutive_errors": 0
+    },
+    "oracle:hcbt.fa.em2.oraclecloud.com/CX_1001": {
+      "last_scraped": "2026-12-09T19:56:39.975Z",
+      "last_count": 4200,
+      "status": "ok",
+      "error": null,
+      "received": 4200,
+      "consecutive_errors": 0
+    },
+    "amazon:IND": {
+      "last_scraped": "2026-12-09T19:56:57.860Z",
+      "last_count": 2000,
+      "status": "ok",
+      "error": null,
+      "received": 2000,
+      "consecutive_errors": 0
+    },
+    "jibe:jobs.zs.com": {
+      "last_scraped": "2026-12-09T19:57:00.500Z",
+      "last_count": 48,
+      "status": "ok",
+      "error": null,
+      "received": 285,
       "consecutive_errors": 0
     }
   }
