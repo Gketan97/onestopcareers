@@ -185,3 +185,26 @@ JobSpy (LinkedIn/Indeed/Naukri) and jobber.
 Not adopted: LinkedIn, Indeed and Naukri scraping (JobSpy). They are not public APIs, sit behind bot
 protection that blocks datacenter IPs (GitHub runners), and their listings would break the site's
 "straight from company career pages" promise.
+
+### v13.1 (9 Dec 2026): major employers
+
+Found the real job boards of major employers and added them to companies.json (marked `"added": "2026-12-09"`):
+Swiggy, Whatfix, ServiceNow, Uber, Canva, Shopify, Rebel Foods (SmartRecruiters); PayPal, NVIDIA, BlackRock, Deutsche
+Bank, Fractal, Adobe, Salesforce, Intel, Mastercard, GE, CrowdStrike, Walmart Global Tech, HPE, Philips, MiQ (Workday);
+Goldman Sachs, JPMorgan Chase (Oracle); Myntra, Postman, IMC, Zeta Global, Truecaller (Greenhouse); Zeta, Paytm
+Payments Services, Nium, Fam, Mindtickle (Lever); Tiger Analytics, Cars24 (Workable); Snowflake, Supabase, Substack
+(Ashby); Setu (Zoho Recruit). The 22 old entries for these companies, on the wrong platform, are now `"moved"`.
+Employers still out of reach are listed under `_needs_new_connector`. Weekday AI, Pavago and Cynet Corp are flagged as
+recruiting agencies (`agency: true`).
+
+Also: Visa (Workday; its SmartRecruiters page is empty), BNY (Oracle). The Eightfold connector now pages correctly and
+falls back to Eightfold's newer `pcsx` API, which American Express moved to (its old API answered 404 for 8 runs); every
+Eightfold job's location is checked for India.
+
+Product and finance majors: Coupang (Greenhouse), Morgan Stanley (Workday and Eightfold), Microsoft and Qualcomm
+(Eightfold). McKinsey runs its own careers site: listed under `_needs_new_connector`.
+
+New connectors: **Phenom** (`phenom` in companies.json: `{n, host, site}`), which reads the job list each Phenom search
+page embeds (United Airlines, BCG); **Avature** (`avature`: `{n, s: "host/jobs/SearchJobs/India"}`), which reads the
+search result pages (Bain). Expedia moved to Workday (wd108 and wd5). Research-and-data and knowledge-analyst roles
+count as analytics. Consulting: Accenture and Alvarez & Marsal (Workday), Roland Berger (SmartRecruiters).

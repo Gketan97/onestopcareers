@@ -173,7 +173,7 @@ const SCRAPE_TTL_MS = 23 * 60 * 60 * 1000;
  */
 export const CONCURRENCY = {
   greenhouse: 8, lever: 8, ashby: 4, workable: 3, smartrecruiters: 4, eightfold: 2,
-  workday: 3, keka: 4, zohorecruit: 3, oracle: 2, workable_feed: 1,
+  workday: 3, keka: 4, zohorecruit: 3, oracle: 2, phenom: 1, avature: 1, workable_feed: 1,
 };
 // jsearch runs weekly, not daily — its free tier is 200 requests/month,
 // which a daily 23h TTL would blow through in under two weeks at even a
@@ -701,38 +701,75 @@ async function fetchSmartRecruiters(co) {
   });
 }
 
+/**
+ * Eightfold career sites (v13.1). Two public job APIs exist:
+ *   - v2:   GET {host}/api/apply/v2/jobs?domain=…&location=India&start=0&num=10 → { positions, count }
+ *   - pcsx: GET {host}/api/pcsx/search?domain=…&location=India&start=0          → { data: { positions, count } }
+ * Sites moved to the newer "pcsx" API answer 404 on v2 — which is what American Express did for 8 runs. We try
+ * v2 first and fall back to pcsx. Paging is by start offset (the old code sent count/cursor, which v2 ignores).
+ */
+export function eightfoldPositions(d) {
+  const box = d?.data && Array.isArray(d.data.positions) ? d.data : d;
+  return { list: Array.isArray(box?.positions) ? box.positions : [], total: Number(box?.count ?? box?.total ?? 0) };
+}
+
+export function eightfoldJob(co, j) {
+  const loc = j.location || (Array.isArray(j.locations) ? j.locations.find(l => /india/i.test(l)) || j.locations[0] : '') || 'India';
+  const ts = j.t_update || j.t_create || j.postedTs || j.creationTs;
+  const posted = ts ? new Date(Number(ts) * (Number(ts) < 1e12 ? 1000 : 1)).toISOString().slice(0, 10)
+    : (j.updated_at || '').slice(0, 10);
+  const url = j.canonicalPositionUrl || j.positionUrl
+    ? new URL(j.canonicalPositionUrl || j.positionUrl, `https://${co.host}`).href
+    : `https://${co.host}/careers/job/${j.id}`;
+  return makeJob({
+    id:        `ef-${j.id}`,
+    title:     j.posting_name || j.name,
+    company:   co.n,
+    location:  loc,
+    dept:      j.department || '',
+    url,
+    color:     co.c,
+    tier:      co.t,
+    posted_at: posted,
+    src:       'eightfold',
+  });
+}
+
 async function fetchEightfold(co) {
   const jobs = [];
-  let cursor = null;
-  let page = 0;
-  const MAX_PAGES = 200; // increased from 50 — AmEx India can have 500+ jobs at 10/page = 50 pages minimum
-  while (true) {
-    const url = `https://${co.host}/api/apply/v2/jobs?domain=${co.tenant}&location=India&count=10${cursor ? `&cursor=${cursor}` : ''}`;
-    const d = await fetchJSON(url);
-    if (!d?.positions?.length) break;
-    noteReceived(d.positions.length);
-    for (const j of d.positions) {
-      jobs.push(makeJob({
-        id:        `ef-${j.id}`,
-        title:     j.name,
-        company:   co.n,
-        location:  j.location || 'India',
-        dept:      j.department || '',
-        url:       `https://${co.host}/careers?query=${encodeURIComponent(j.name)}&location=India`,
-        color:     co.c,
-        tier:      co.t,
-        posted_at: j.updated_at ? j.updated_at.slice(0, 10) : '',
-        src:       'eightfold',
-      }));
+  const seen = new Set();
+  const PAGE = 10;
+  const MAX = 3000;
+  const api = (kind, start) => kind === 'v2'
+    ? `https://${co.host}/api/apply/v2/jobs?domain=${co.tenant}&location=India&start=${start}&num=${PAGE}`
+    : `https://${co.host}/api/pcsx/search?domain=${co.tenant}&query=&location=India&start=${start}&sort_by=timestamp`;
+  let kind = 'v2';
+  let first = await fetchJSON(api('v2', 0), {}, 2);
+  if (!eightfoldPositions(first).list.length) {
+    const alt = await fetchJSON(api('pcsx', 0), {}, 2);
+    if (eightfoldPositions(alt).list.length) { kind = 'pcsx'; first = alt; forgetFailures(); }
+  }
+  let d = first;
+  // Page by what each page actually returned: sites choose their own page size.
+  for (let start = 0; start < MAX;) {
+    if (start > 0) d = await fetchJSON(api(kind, start));
+    const { list, total } = eightfoldPositions(d);
+    if (!list.length) break;
+    noteReceived(list.length);
+    let fresh = 0;
+    for (const j of list) {
+      if (seen.has(j.id)) continue;
+      seen.add(j.id);
+      fresh += 1;
+      const job = eightfoldJob(co, j);
+      // The location filter is a request, not a promise: keep only jobs that say India.
+      if (classifyIndia(job.location, 3, 'eightfold-checked') === 'skip') continue;
+      jobs.push(job);
     }
-    cursor = d.next_cursor;
-    if (!cursor || !d.next_cursor) break;
-    page++;
-    if (page >= MAX_PAGES) {
-      console.log(`  ⚠️  Eightfold ${co.n} hit ${MAX_PAGES}-page cap — may be truncated`);
-      break;
-    }
-    await sleep(400);
+    start += list.length;
+    // Stop when the site has no more, or keeps sending the same page.
+    if (!fresh || (total && start >= total)) break;
+    await sleep(300);
   }
   return jobs;
 }
@@ -1162,6 +1199,102 @@ async function fetchJSearch(query) {
   return jobs;
 }
 
+// ── PHENOM AND AVATURE CAREER SITES (v13.3) ──────────────────────────────────
+/**
+ * Pulls the JSON object that follows `"key":` out of a page, by matching braces (strings respected).
+ * Phenom career sites (careers.united.com, careers.bcg.com) embed their search results in the page as
+ * phApp.ddo = {…"eagerLoadRefineSearch":{…"data":{"jobs":[…]}}…}.
+ */
+export function jsonAfter(html, key) {
+  const at = String(html || '').indexOf(`"${key}":`);
+  if (at === -1) return null;
+  let i = html.indexOf('{', at);
+  if (i === -1) return null;
+  const start = i;
+  let depth = 0, inStr = false, esc = false;
+  for (; i < html.length; i++) {
+    const ch = html[i];
+    if (inStr) { if (esc) esc = false; else if (ch === '\\') esc = true; else if (ch === '"') inStr = false; continue; }
+    if (ch === '"') inStr = true;
+    else if (ch === '{') depth++;
+    else if (ch === '}' && --depth === 0) {
+      try { return JSON.parse(html.slice(start, i + 1)); } catch { return null; }
+    }
+  }
+  return null;
+}
+
+/** Phenom: GET {host}/{site}/search-results?location=India&from=N — 10 jobs a page, read from the page itself. */
+async function fetchPhenom(co) {
+  const jobs = [];
+  const seen = new Set();
+  for (let from = 0; from < 2000;) {
+    const html = await fetchText(`https://${co.host}/${co.site}/search-results?keywords=&location=India&from=${from}&s=1`);
+    const box = jsonAfter(html, 'eagerLoadRefineSearch');
+    const list = box?.data?.jobs || [];
+    if (!list.length) { if (from === 0 && html !== null && !box) noteError('no job list on the search page'); break; }
+    noteReceived(list.length);
+    for (const j of list) {
+      const id = j.jobId || j.jobSeqNo || j.reqId;
+      if (!id || seen.has(id)) continue;
+      seen.add(id);
+      const loc = [j.city, j.state, j.country].filter(Boolean).join(', ') || j.location || j.cityStateCountry || '';
+      if (classifyIndia(loc, 3, 'phenom') === 'skip') continue;
+      jobs.push(makeJob({
+        id: `ph-${hashStr(co.host)}-${id}`,
+        title: j.title, company: co.n, location: loc, dept: j.category || '',
+        url: `https://${co.host}/${co.site}/job/${id}`,
+        color: co.c, tier: co.t, posted_at: String(j.postedDate || j.dateCreated || '').slice(0, 10), src: 'phenom',
+      }));
+    }
+    from += list.length;
+    if (box.totalHits && from >= box.totalHits) break;
+    await sleep(400);
+  }
+  return jobs;
+}
+
+/**
+ * Avature (careers.bain.com): server-rendered search pages, 10 jobs each, paged with ?jobOffset=N. Each job is
+ * a link to …/FolderDetail/{title}/{id}; co.s is the search path, already limited to India (…/SearchJobs/India).
+ */
+export function avatureJobsFromHtml(html, base) {
+  const out = [];
+  const re = /<a[^>]+href="([^"]*\/FolderDetail\/[^"\/]+\/(\d+))"[^>]*>([\s\S]*?)<\/a>/gi;
+  let m;
+  while ((m = re.exec(String(html || '')))) {
+    const title = m[3].replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+    if (!title || /^(learn more|apply|share)/i.test(title) || out.some(o => o.id === m[2])) continue;
+    // The location usually follows the link within the same result block.
+    const after = html.slice(m.index + m[0].length, m.index + m[0].length + 600).replace(/<[^>]+>/g, '\n');
+    const loc = after.split('\n').map(t => t.trim()).find(t => t && !/learn more|share|linkedin/i.test(t)) || '';
+    out.push({ id: m[2], title, location: loc, url: new URL(m[1], base).href });
+  }
+  return out;
+}
+
+async function fetchAvature(co) {
+  const jobs = [];
+  const base = `https://${co.s}`;
+  for (let offset = 0; offset < 1000; offset += 10) {
+    const html = await fetchText(`${base}${base.includes('?') ? '&' : '?'}jobOffset=${offset}`);
+    const list = avatureJobsFromHtml(html, base);
+    if (!list.length) { if (offset === 0 && html !== null) noteError('no jobs found on the search page'); break; }
+    noteReceived(list.length);
+    let fresh = 0;
+    for (const j of list) {
+      const id = `av-${hashStr(co.s)}-${j.id}`;
+      if (jobs.some(x => x.id === id)) continue;
+      fresh += 1;
+      jobs.push(makeJob({ id, title: j.title, company: co.n, location: j.location || 'India', url: j.url,
+        color: co.c, tier: co.t, src: 'avature' }));
+    }
+    if (!fresh || list.length < 10) break;
+    await sleep(400);
+  }
+  return jobs;
+}
+
 // ── DISPATCH ──────────────────────────────────────────────────────────────────
 async function scrapeCompany(method, co, state) {
   const slug = co.s || co.host || co.q || co.n;
@@ -1178,7 +1311,7 @@ async function scrapeCompany(method, co, state) {
   const FETCHERS = {
     greenhouse: fetchGreenhouse, lever: fetchLever, ashby: fetchAshby, workable: fetchWorkable,
     smartrecruiters: fetchSmartRecruiters, eightfold: fetchEightfold, workday: fetchWorkday, keka: fetchKeka,
-    zohorecruit: fetchZoho, oracle: fetchOracle, adzuna_mnc: fetchAdzunaMNC,
+    zohorecruit: fetchZoho, oracle: fetchOracle, adzuna_mnc: fetchAdzunaMNC, phenom: fetchPhenom, avature: fetchAvature,
     workable_feed: () => fetchWorkableFeed({ fetchFn: httpFetch, makeJob, noteHttp, noteReceived, noteError }),
   };
   if (!FETCHERS[method]) {
@@ -1397,7 +1530,7 @@ async function main() {
   const skippedCompanies = new Set(); // companies we skipped (will use existing)
 
   // Scrape each method/source group
-  const methods = ['greenhouse','lever','ashby','workable','smartrecruiters','eightfold','workday','keka','zohorecruit','oracle','workable_feed'];
+  const methods = ['greenhouse','lever','ashby','workable','smartrecruiters','eightfold','workday','keka','zohorecruit','oracle','phenom','avature','workable_feed'];
   let feedSkipped = false;
   for (const method of methods) {
     const companies = (CONFIG[method] || []).filter(co => (co.status || 'active') === 'active');
@@ -1638,6 +1771,6 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
 
 export {
   classifyIndia, detectFn, detectSeniority, isAgency, makeJob, dedup, fetchJSON,
-  fetchGreenhouse, fetchLever, fetchAshby, fetchWorkable, fetchSmartRecruiters, fetchEightfold, fetchWorkday,
+  fetchPhenom, fetchAvature, fetchGreenhouse, fetchLever, fetchAshby, fetchWorkable, fetchSmartRecruiters, fetchEightfold, fetchWorkday,
   scrapeCompany, recordState, main, ALL_F, fetchKeka, fetchZoho, fetchOracle, fetchText,
 };
