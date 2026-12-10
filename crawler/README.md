@@ -164,6 +164,20 @@ tracked `package-lock.json` on GitHub's machine, so the pull before pushing refu
 with rebase: You have unstaged changes") and runs failed to save. An archive that rejects Common Crawl's
 server-side filter (HTTP 400) is now asked without it, quietly.
 
+## v14.1: operations, Kotak and coded titles (10 Dec 2026)
+
+- **Operations is its own type.** Running a process (branch, fraud, KYC, settlement, custody, back office, "Operations
+  Team Member", "Head of Operations") was filed as strategy, so 453 "strategy" jobs were mostly operations. Now `operations`.
+  Business operations, strategy and operations, revenue and sales operations stay where they were.
+- **Business roles count as strategy and business** (`bizops`): category management, growth manager, pricing.
+- **Kotak keeps only the site's fields** (`"roles_only": true`): its board had 3,378 jobs, mostly branch sales, and
+  took 748 of the website feed's other-role places. Any board can use the flag.
+- **Each job carries its company's industry** (`ind` from companies.json), for the sector pill on the site's cards.
+- **Coded titles tidied:** "Product Manager_Personal Loan_0408_1288_1111610" reads "Product Manager - Personal Loan".
+- On the 10 Dec jobs: 9,617 become 6,320; the site's five fields hold 1,055 genuine roles; operations 366.
+
+Tests: 4 new in `test/v14.test.js`. 150 pass.
+
 ## v14: companies from the master list (10 Dec 2026)
 
 Built from the company master list (a sheet of 130 employers by domain and category, with each one's real careers
