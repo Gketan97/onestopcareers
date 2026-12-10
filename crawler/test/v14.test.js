@@ -205,12 +205,60 @@ describe('v14.2: lesser-known US tech companies and new GCCs', () => {
 describe('v14.3: Uber, Netflix, European and AI companies', () => {
   const config = JSON.parse(readFileSync(new URL('../config/companies.json', import.meta.url)));
   const active = (m) => (config[m] || []).filter((c) => (c.status || 'active') === 'active');
-  it('reads Uber from its Oracle site and Netflix from Lever', () => {
+  it('reads Uber from its Oracle site', () => {
     assert.equal(active('oracle').find((c) => c.n === 'Uber').s, 'iaziqy.fa.ocs.oraclecloud.com/UberCareers');
-    assert.ok(active('lever').some((c) => c.n === 'Netflix' && c.s === 'netflix'));
   });
   it('has Adyen, Tide, Funding Societies and the AI startups', () => {
     for (const [m, n] of [['greenhouse', 'Adyen'], ['greenhouse', 'Tide'], ['workable', 'Funding Societies (Modalku)'], ['ashby', 'Sarvam AI'], ['ashby', 'Bolna AI'], ['lever', 'Level AI']])
       assert.ok(active(m).some((c) => c.n === n), n);
+  });
+});
+
+describe('v14.4: sportswear brands, travel companies, startups and fixes', () => {
+  const config = JSON.parse(readFileSync(new URL('../config/companies.json', import.meta.url)));
+  const active = (m) => (config[m] || []).filter((c) => (c.status || 'active') === 'active');
+  it('reads Netflix from Eightfold now that its Lever board is gone', () => {
+    assert.ok(active('eightfold').some((c) => c.n === 'Netflix' && c.host === 'explore.jobs.netflix.net'));
+    assert.ok(!active('lever').some((c) => c.n === 'Netflix' || c.n === 'Spotify'));
+  });
+  it('has the new travel boards and brands', () => {
+    for (const [m, n] of [['greenhouse', 'Agoda'], ['ashby', 'Headout'], ['smartrecruiters', 'ixigo'], ['workday', 'Sabre'], ['workday', 'Amadeus'], ['workday', 'Nike'], ['avature', 'lululemon']])
+      assert.ok(active(m).some((c) => c.n === n), n);
+  });
+  it('keeps analytics jobs in operations teams as analytics', async () => {
+    const { detectFn } = await import('../lib/classify.js');
+    assert.equal(detectFn('Vice President - Wealth Operations Analytics'), 'data');
+    assert.equal(detectFn('Operations Analytics Manager'), 'data');
+    assert.equal(detectFn('KYC Operations Analyst'), 'operations');
+  });
+});
+
+describe('v14.5: Indian unicorns and Keka boards', () => {
+  const config = JSON.parse(readFileSync(new URL('../config/companies.json', import.meta.url)));
+  const active = (m) => (config[m] || []).filter((c) => (c.status || 'active') === 'active');
+  it('reads the unicorns found on 10 Dec', () => {
+    for (const [m, n] of [['lever', 'Upstox'], ['lever', 'Pocket FM'], ['greenhouse', 'Glance'], ['workday', 'BrowserStack'], ['workday', 'Uniphore'], ['workable', 'Innovaccer'], ['smartrecruiters', 'slice']])
+      assert.ok(active(m).some((c) => c.n === n), n);
+  });
+  it('has a Keka list the crawler reads', () => {
+    assert.deepEqual(active('keka').map((c) => c.s).sort(), ['gokwik', 'jupiter']);
+  });
+});
+
+describe('v14.6: 100 more companies and board fixes', () => {
+  const config = JSON.parse(readFileSync(new URL('../config/companies.json', import.meta.url)));
+  const active = (m) => (config[m] || []).filter((c) => (c.status || 'active') === 'active');
+  it('has boards from each batch', () => {
+    for (const [m, n] of [['lever', 'Hevo Data'], ['greenhouse', 'AlphaSense'], ['workday', 'FactSet'], ['eightfold', 'National Australia Bank'], ['workday', 'Lloyds Technology Centre'], ['workday', 'Amgen'], ['smartrecruiters', 'Nielsen'], ['phenom', "Lowe's India"]])
+      assert.ok(active(m).some((c) => c.n === n), n);
+  });
+  it('fixes Target, PwC and State Street boards', () => {
+    assert.ok(active('workday').some((c) => c.n === 'Target India' && c.board === 'targetcareers'));
+    assert.ok(active('workday').some((c) => c.board === 'Global_Experienced_Careers'));
+    assert.ok(!active('adzuna_mnc').some((c) => c.n === 'State Street'));
+  });
+  it('keeps only target roles for the biggest operations-heavy boards', () => {
+    for (const n of ['NTT DATA', 'Northern Trust', 'MUFG', 'Cigna (Evernorth)', 'State Street', 'Nielsen'])
+      assert.ok(Object.values(config).flat().some((c) => c && c.n === n && c.roles_only === true), n);
   });
 });
