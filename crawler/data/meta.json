@@ -1,15 +1,15 @@
 {
   "v": 9,
-  "count": 9280,
-  "updated_at": "2026-12-10T06:08:59.052Z",
+  "count": 9427,
+  "updated_at": "2026-12-10T08:09:35.110Z",
   "sources": {
-    "greenhouse": 795,
-    "lever": 231,
-    "ashby": 303,
+    "greenhouse": 806,
+    "lever": 237,
+    "ashby": 346,
     "smartrecruiters": 151,
-    "workday": 1956,
-    "oracle": 3623,
+    "workday": 2043,
     "manual": 1,
+    "oracle": 3623,
     "workable": 1101,
     "eightfold": 437,
     "amazon": 627,
@@ -18,17 +18,17 @@
     "avature": 10
   },
   "cities": {
-    "Delhi NCR": 762,
-    "Bengaluru": 2266,
-    "Mumbai": 940,
-    "Hyderabad": 778,
-    "Remote": 323,
-    "Pune": 514,
-    "India": 3300,
-    "Chennai": 240,
+    "Bengaluru": 2367,
+    "Delhi NCR": 773,
+    "India": 3317,
+    "Mumbai": 947,
+    "Remote": 322,
+    "Pune": 521,
+    "Chennai": 244,
+    "Hyderabad": 779,
     "Ahmedabad": 96,
     "Kolkata": 61
   },
-  "elapsed_s": 38.2,
-  "mode": "NEW-ONLY"
+  "elapsed_s": 23.5,
+  "mode": "INCREMENTAL"
 }

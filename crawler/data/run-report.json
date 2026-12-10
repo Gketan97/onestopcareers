@@ -1,100 +1,253 @@
 {
-  "at": "2026-12-10T06:08:58.989Z",
-  "mode": "NEW-ONLY",
-  "count": 9280,
-  "previous": 9617,
+  "at": "2026-12-10T08:09:35.055Z",
+  "mode": "INCREMENTAL",
+  "count": 9427,
+  "previous": 9280,
   "healthy": true,
   "protect": false,
   "problems": [],
   "bySource": {
     "greenhouse": {
-      "companies": 15,
-      "ok": 15,
-      "filtered": 0,
-      "empty": 0,
+      "companies": 37,
+      "ok": 25,
+      "filtered": 11,
+      "empty": 1,
       "error": 0,
-      "jobs": 400,
-      "received": 2175,
-      "problems": []
+      "jobs": 496,
+      "received": 6567,
+      "problems": [
+        {
+          "company": "Digit",
+          "slug": "digit",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Porter",
+          "slug": "porter",
+          "status": "filtered",
+          "reason": "5 jobs, none in India"
+        },
+        {
+          "company": "Cloudflare",
+          "slug": "cloudflare",
+          "status": "filtered",
+          "reason": "545 jobs, none in India"
+        },
+        {
+          "company": "TCS",
+          "slug": "tcs",
+          "status": "filtered",
+          "reason": "97 jobs, none in India"
+        },
+        {
+          "company": "Airtable",
+          "slug": "airtable",
+          "status": "filtered",
+          "reason": "12 jobs, none in India"
+        },
+        {
+          "company": "Asana",
+          "slug": "asana",
+          "status": "filtered",
+          "reason": "110 jobs, none in India"
+        },
+        {
+          "company": "Intercom",
+          "slug": "intercom",
+          "status": "filtered",
+          "reason": "134 jobs, none in India"
+        },
+        {
+          "company": "Klaviyo",
+          "slug": "klaviyo",
+          "status": "filtered",
+          "reason": "125 jobs, none in India"
+        },
+        {
+          "company": "Braze",
+          "slug": "braze",
+          "status": "filtered",
+          "reason": "380 jobs, none in India"
+        },
+        {
+          "company": "Reddit",
+          "slug": "reddit",
+          "status": "filtered",
+          "reason": "172 jobs, none in India"
+        },
+        {
+          "company": "Pinterest",
+          "slug": "pinterest",
+          "status": "filtered",
+          "reason": "132 jobs, none in India"
+        },
+        {
+          "company": "Discord",
+          "slug": "discord",
+          "status": "filtered",
+          "reason": "29 jobs, none in India"
+        }
+      ]
     },
     "lever": {
       "companies": 4,
-      "ok": 2,
+      "ok": 4,
       "filtered": 0,
-      "empty": 1,
-      "error": 1,
-      "jobs": 28,
-      "received": 39,
+      "empty": 0,
+      "error": 0,
+      "jobs": 288,
+      "received": 1147,
+      "problems": []
+    },
+    "ashby": {
+      "companies": 101,
+      "ok": 91,
+      "filtered": 7,
+      "empty": 3,
+      "error": 0,
+      "jobs": 758,
+      "received": 7654,
       "problems": [
         {
-          "company": "Netflix",
-          "slug": "netflix",
-          "status": "error",
-          "reason": "HTTP 404"
+          "company": "Navi",
+          "slug": "navi",
+          "status": "filtered",
+          "reason": "4 jobs, none in India"
         },
         {
-          "company": "Spotify",
-          "slug": "spotify",
+          "company": "Vercel",
+          "slug": "vercel",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Linear",
+          "slug": "linear",
+          "status": "filtered",
+          "reason": "31 jobs, none in India"
+        },
+        {
+          "company": "Loom",
+          "slug": "loom",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Ramp",
+          "slug": "ramp",
+          "status": "filtered",
+          "reason": "188 jobs, none in India"
+        },
+        {
+          "company": "Perplexity",
+          "slug": "perplexity",
+          "status": "filtered",
+          "reason": "146 jobs, none in India"
+        },
+        {
+          "company": "Neon",
+          "slug": "neon",
+          "status": "filtered",
+          "reason": "1 jobs, none in India"
+        },
+        {
+          "company": "Raycast",
+          "slug": "raycast",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Resend",
+          "slug": "resend",
+          "status": "filtered",
+          "reason": "8 jobs, none in India"
+        },
+        {
+          "company": "Bullpen Talent",
+          "slug": "bullpen-talent",
+          "status": "filtered",
+          "reason": "1 jobs, none in India"
+        }
+      ]
+    },
+    "workable": {
+      "companies": 3,
+      "ok": 0,
+      "filtered": 0,
+      "empty": 3,
+      "error": 0,
+      "jobs": 0,
+      "received": 0,
+      "problems": [
+        {
+          "company": "Exotel",
+          "slug": "exotel",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Zoho",
+          "slug": "zoho",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Freshworks",
+          "slug": "freshworks",
           "status": "empty",
           "reason": null
         }
       ]
     },
-    "ashby": {
-      "companies": 1,
-      "ok": 1,
-      "filtered": 0,
-      "empty": 0,
-      "error": 0,
-      "jobs": 5,
-      "received": 33,
-      "problems": []
-    },
-    "workable": {
-      "companies": 1,
-      "ok": 1,
-      "filtered": 0,
-      "empty": 0,
-      "error": 0,
-      "jobs": 1,
-      "received": 87,
-      "problems": []
-    },
     "smartrecruiters": {
-      "companies": 2,
+      "companies": 3,
       "ok": 1,
-      "filtered": 1,
-      "empty": 0,
+      "filtered": 0,
+      "empty": 2,
       "error": 0,
-      "jobs": 49,
-      "received": 52,
+      "jobs": 23,
+      "received": 23,
       "problems": [
         {
-          "company": "McDonald's",
-          "slug": "McDonaldsCorporation",
-          "status": "filtered",
-          "reason": "3 jobs, none in India"
+          "company": "Booking.com",
+          "slug": "Booking",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Zalando",
+          "slug": "Zalando",
+          "status": "empty",
+          "reason": null
+        }
+      ]
+    },
+    "eightfold": {
+      "companies": 1,
+      "ok": 0,
+      "filtered": 0,
+      "empty": 0,
+      "error": 1,
+      "jobs": 0,
+      "received": 0,
+      "problems": [
+        {
+          "company": "Wells Fargo",
+          "slug": "wellsfargo.eightfold.ai",
+          "status": "error",
+          "reason": "HTTP 403"
         }
       ]
     },
     "workday": {
-      "companies": 11,
-      "ok": 11,
+      "companies": 2,
+      "ok": 2,
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 534,
-      "received": 534,
-      "problems": []
-    },
-    "oracle": {
-      "companies": 1,
-      "ok": 1,
-      "filtered": 0,
-      "empty": 0,
-      "error": 0,
-      "jobs": 25,
-      "received": 500,
+      "jobs": 185,
+      "received": 185,
       "problems": []
     }
   },
