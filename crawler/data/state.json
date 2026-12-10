@@ -14,7 +14,7 @@
     }
   },
   "last_full_run": "2026-12-09T04:03:45.235Z",
-  "last_run_count": 9617,
+  "last_run_count": 9280,
   "companies": {
     "greenhouse:razorpaysoftwareprivatelimited": {
       "last_scraped": "2026-12-08T06:24:11.058Z",
@@ -3168,6 +3168,287 @@
       "status": "ok",
       "error": null,
       "received": 285,
+      "consecutive_errors": 0
+    },
+    "greenhouse:sumologic": {
+      "last_scraped": "2026-12-10T06:08:21.226Z",
+      "last_count": 10,
+      "status": "ok",
+      "error": null,
+      "received": 27,
+      "consecutive_errors": 0
+    },
+    "greenhouse:smartsheet": {
+      "last_scraped": "2026-12-10T06:08:21.232Z",
+      "last_count": 28,
+      "status": "ok",
+      "error": null,
+      "received": 79,
+      "consecutive_errors": 0
+    },
+    "greenhouse:harnessinc": {
+      "last_scraped": "2026-12-10T06:08:21.261Z",
+      "last_count": 10,
+      "status": "ok",
+      "error": null,
+      "received": 62,
+      "consecutive_errors": 0
+    },
+    "greenhouse:hackerrank": {
+      "last_scraped": "2026-12-10T06:08:21.295Z",
+      "last_count": 17,
+      "status": "ok",
+      "error": null,
+      "received": 30,
+      "consecutive_errors": 0
+    },
+    "greenhouse:gleanwork": {
+      "last_scraped": "2026-12-10T06:08:21.299Z",
+      "last_count": 16,
+      "status": "ok",
+      "error": null,
+      "received": 111,
+      "consecutive_errors": 0
+    },
+    "greenhouse:earnin": {
+      "last_scraped": "2026-12-10T06:08:21.311Z",
+      "last_count": 4,
+      "status": "ok",
+      "error": null,
+      "received": 30,
+      "consecutive_errors": 0
+    },
+    "greenhouse:netskope": {
+      "last_scraped": "2026-12-10T06:08:21.313Z",
+      "last_count": 16,
+      "status": "ok",
+      "error": null,
+      "received": 139,
+      "consecutive_errors": 0
+    },
+    "greenhouse:celonis": {
+      "last_scraped": "2026-12-10T06:08:21.488Z",
+      "last_count": 23,
+      "status": "ok",
+      "error": null,
+      "received": 243,
+      "consecutive_errors": 0
+    },
+    "greenhouse:yugabyte": {
+      "last_scraped": "2026-12-10T06:08:21.493Z",
+      "last_count": 4,
+      "status": "ok",
+      "error": null,
+      "received": 19,
+      "consecutive_errors": 0
+    },
+    "greenhouse:doordashindia": {
+      "last_scraped": "2026-12-10T06:08:21.541Z",
+      "last_count": 13,
+      "status": "ok",
+      "error": null,
+      "received": 13,
+      "consecutive_errors": 0
+    },
+    "greenhouse:tide": {
+      "last_scraped": "2026-12-10T06:08:21.550Z",
+      "last_count": 27,
+      "status": "ok",
+      "error": null,
+      "received": 89,
+      "consecutive_errors": 0
+    },
+    "greenhouse:adyen": {
+      "last_scraped": "2026-12-10T06:08:21.558Z",
+      "last_count": 2,
+      "status": "ok",
+      "error": null,
+      "received": 234,
+      "consecutive_errors": 0
+    },
+    "greenhouse:rzr": {
+      "last_scraped": "2026-12-10T06:08:21.692Z",
+      "last_count": 14,
+      "status": "ok",
+      "error": null,
+      "received": 43,
+      "consecutive_errors": 0
+    },
+    "greenhouse:zscaler": {
+      "last_scraped": "2026-12-10T06:08:23.249Z",
+      "last_count": 87,
+      "status": "ok",
+      "error": null,
+      "received": 358,
+      "consecutive_errors": 0
+    },
+    "greenhouse:capco": {
+      "last_scraped": "2026-12-10T06:08:24.764Z",
+      "last_count": 129,
+      "status": "ok",
+      "error": null,
+      "received": 698,
+      "consecutive_errors": 0
+    },
+    "lever:netflix": {
+      "last_scraped": "2026-12-10T06:08:24.867Z",
+      "last_count": 0,
+      "status": "error",
+      "error": "HTTP 404",
+      "received": 0,
+      "consecutive_errors": 1
+    },
+    "lever:levelai": {
+      "last_scraped": "2026-12-10T06:08:25.096Z",
+      "last_count": 16,
+      "status": "ok",
+      "error": null,
+      "received": 19,
+      "consecutive_errors": 0
+    },
+    "lever:spotify": {
+      "last_scraped": "2026-12-10T06:08:25.143Z",
+      "last_count": 0,
+      "status": "empty",
+      "error": null,
+      "received": 0,
+      "consecutive_errors": 0
+    },
+    "lever:neuron7": {
+      "last_scraped": "2026-12-10T06:08:25.376Z",
+      "last_count": 12,
+      "status": "ok",
+      "error": null,
+      "received": 20,
+      "consecutive_errors": 0
+    },
+    "ashby:composio": {
+      "last_scraped": "2026-12-10T06:08:25.626Z",
+      "last_count": 5,
+      "status": "ok",
+      "error": null,
+      "received": 33,
+      "consecutive_errors": 0
+    },
+    "workable:fundingsocieties": {
+      "last_scraped": "2026-12-10T06:08:26.077Z",
+      "last_count": 1,
+      "status": "ok",
+      "error": null,
+      "received": 87,
+      "consecutive_errors": 0
+    },
+    "smartrecruiters:LinkedIn3": {
+      "last_scraped": "2026-12-10T06:08:26.377Z",
+      "last_count": 49,
+      "status": "ok",
+      "error": null,
+      "received": 49,
+      "consecutive_errors": 0
+    },
+    "smartrecruiters:McDonaldsCorporation": {
+      "last_scraped": "2026-12-10T06:08:26.595Z",
+      "last_count": 0,
+      "status": "filtered",
+      "error": null,
+      "note": "3 jobs, none in India",
+      "received": 3,
+      "consecutive_errors": 0
+    },
+    "workday:Chevron": {
+      "last_scraped": "2026-12-10T06:08:27.102Z",
+      "last_count": 1,
+      "status": "ok",
+      "error": null,
+      "received": 1,
+      "consecutive_errors": 0
+    },
+    "workday:SEI": {
+      "last_scraped": "2026-12-10T06:08:28.080Z",
+      "last_count": 9,
+      "status": "ok",
+      "error": null,
+      "received": 9,
+      "consecutive_errors": 0
+    },
+    "workday:S&P Global": {
+      "last_scraped": "2026-12-10T06:08:32.095Z",
+      "last_count": 57,
+      "status": "ok",
+      "error": null,
+      "received": 57,
+      "consecutive_errors": 0
+    },
+    "workday:IFF": {
+      "last_scraped": "2026-12-10T06:08:32.915Z",
+      "last_count": 41,
+      "status": "ok",
+      "error": null,
+      "received": 41,
+      "consecutive_errors": 0
+    },
+    "workday:Vanguard": {
+      "last_scraped": "2026-12-10T06:08:34.620Z",
+      "last_count": 85,
+      "status": "ok",
+      "error": null,
+      "received": 85,
+      "consecutive_errors": 0
+    },
+    "workday:Broadridge": {
+      "last_scraped": "2026-12-10T06:08:37.023Z",
+      "last_count": 36,
+      "status": "ok",
+      "error": null,
+      "received": 36,
+      "consecutive_errors": 0
+    },
+    "workday:Bristol Myers Squibb": {
+      "last_scraped": "2026-12-10T06:08:37.769Z",
+      "last_count": 54,
+      "status": "ok",
+      "error": null,
+      "received": 54,
+      "consecutive_errors": 0
+    },
+    "workday:Fidelity International": {
+      "last_scraped": "2026-12-10T06:08:41.282Z",
+      "last_count": 5,
+      "status": "ok",
+      "error": null,
+      "received": 5,
+      "consecutive_errors": 0
+    },
+    "workday:Revantage (Blackstone)": {
+      "last_scraped": "2026-12-10T06:08:42.631Z",
+      "last_count": 115,
+      "status": "ok",
+      "error": null,
+      "received": 115,
+      "consecutive_errors": 0
+    },
+    "workday:Maersk": {
+      "last_scraped": "2026-12-10T06:08:44.886Z",
+      "last_count": 2,
+      "status": "ok",
+      "error": null,
+      "received": 2,
+      "consecutive_errors": 0
+    },
+    "workday:Novartis": {
+      "last_scraped": "2026-12-10T06:08:48.817Z",
+      "last_count": 129,
+      "status": "ok",
+      "error": null,
+      "received": 129,
+      "consecutive_errors": 0
+    },
+    "oracle:iaziqy.fa.ocs.oraclecloud.com/UberCareers": {
+      "last_scraped": "2026-12-10T06:08:57.805Z",
+      "last_count": 25,
+      "status": "ok",
+      "error": null,
+      "received": 500,
       "consecutive_errors": 0
     }
   }
