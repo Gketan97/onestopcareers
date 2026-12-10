@@ -132,7 +132,22 @@
     {"n": "Zeta Global", "t": 3, "ind": "martech", "c": "#111827", "s": "zetaglobal", "status": "active", "added": "2026-12-09"},
     {"n": "Truecaller", "t": 3, "ind": "consumer", "c": "#0087FF", "s": "truecaller", "status": "active", "added": "2026-12-09"},
     {"n": "Coupang", "t": 4, "ind": "ecommerce", "c": "#E52528", "s": "coupang", "status": "active", "added": "2026-12-09"},
-    {"n": "Krafton India", "t": 3, "ind": "gaming", "c": "#111111", "s": "kraftonindia", "status": "active", "added": "2026-12-10"}
+    {"n": "Krafton India", "t": 3, "ind": "gaming", "c": "#111111", "s": "kraftonindia", "status": "active", "added": "2026-12-10"},
+    {"n": "Sumo Logic", "t": 4, "ind": "saas", "c": "#000099", "s": "sumologic", "status": "active", "added": "2026-12-10", "notes": "US observability SaaS; product and engineering hub in Noida and Bengaluru"},
+    {"n": "Smartsheet", "t": 4, "ind": "saas", "c": "#0B347D", "s": "smartsheet", "status": "active", "added": "2026-12-10", "notes": "US work-management SaaS; Bengaluru GCC expanding (strategy, product, data roles)"},
+    {"n": "Zscaler", "t": 4, "ind": "saas", "c": "#2A7DE1", "s": "zscaler", "status": "active", "added": "2026-12-10", "notes": "US security SaaS; large Bengaluru and Mohali teams"},
+    {"n": "Harness", "t": 4, "ind": "saas", "c": "#00ADE4", "s": "harnessinc", "status": "active", "added": "2026-12-10", "notes": "US developer-platform startup; Bengaluru office"},
+    {"n": "Netskope", "t": 4, "ind": "saas", "c": "#002F6C", "s": "netskope", "status": "active", "added": "2026-12-10", "notes": "US security SaaS; Bengaluru office"},
+    {"n": "Glean", "t": 4, "ind": "ai", "c": "#343CED", "s": "gleanwork", "status": "active", "added": "2026-12-10", "notes": "US enterprise-AI startup; Bengaluru office"},
+    {"n": "HackerRank", "t": 4, "ind": "saas", "c": "#1BA94C", "s": "hackerrank", "status": "active", "added": "2026-12-10", "notes": "US hiring-tech company; product and analytics roles in Bengaluru"},
+    {"n": "EarnIn", "t": 4, "ind": "fintech", "c": "#3DDC97", "s": "earnin", "status": "active", "added": "2026-12-10", "notes": "US fintech; product analytics team in Bengaluru"},
+    {"n": "Yugabyte", "t": 4, "ind": "saas", "c": "#FF6E42", "s": "yugabyte", "status": "active", "added": "2026-12-10", "notes": "US database startup; Bengaluru office"},
+    {"n": "Celonis", "t": 4, "ind": "saas", "c": "#00BB7E", "s": "celonis", "status": "active", "added": "2026-12-10", "notes": "German process-intelligence SaaS; Bengaluru hub"},
+    {"n": "Capco", "t": 3, "ind": "consulting", "c": "#0B2A4A", "s": "capco", "status": "active", "added": "2026-12-10", "notes": "Financial-services consultancy; many business-analyst roles in India"},
+    {"n": "DoorDash", "t": 3, "ind": "ecommerce", "c": "#FF3008", "s": "doordashindia", "status": "active", "added": "2026-12-10", "notes": "New Hyderabad tech hub (Sep 2026); India board, not the US one"},
+    {"n": "RZR (Aarki)", "t": 4, "ind": "adtech", "c": "#111111", "s": "rzr", "status": "active", "added": "2026-12-10", "notes": "Mobile ad-tech; analyst and product-analyst roles in Bengaluru"},
+    {"n": "Adyen", "t": 3, "ind": "fintech", "c": "#0ABF53", "s": "adyen", "status": "active", "added": "2026-12-10", "notes": "Dutch payments company; Bengaluru office (product, data, payments ops)"},
+    {"n": "Tide", "t": 3, "ind": "fintech", "c": "#1929D6", "s": "tide", "status": "active", "added": "2026-12-10", "notes": "UK business-banking fintech; large Hyderabad, Bengaluru and Delhi NCR teams (product analysts)"}
   ],
   "lever": [
     {"n": "Meesho", "t": 1, "ind": "ecommerce", "c": "#F43397", "s": "meesho", "status": "active"},
@@ -165,7 +180,11 @@
     {"n": "Paytm Payments Services", "t": 1, "ind": "fintech", "c": "#00BAF2", "s": "paytmpayments", "status": "active", "added": "2026-12-09"},
     {"n": "Nium", "t": 2, "ind": "fintech", "c": "#1D4ED8", "s": "nium", "status": "active", "added": "2026-12-09"},
     {"n": "Fam", "t": 2, "ind": "fintech", "c": "#FFAD00", "s": "fampay", "status": "active", "added": "2026-12-09"},
-    {"n": "Mindtickle", "t": 2, "ind": "saas", "c": "#5B21B6", "s": "mindtickle", "status": "active", "added": "2026-12-09"}
+    {"n": "Mindtickle", "t": 2, "ind": "saas", "c": "#5B21B6", "s": "mindtickle", "status": "active", "added": "2026-12-09"},
+    {"n": "Netflix", "t": 3, "ind": "media", "c": "#E50914", "s": "netflix", "status": "active", "added": "2026-12-10", "notes": "Netflix posts on Lever; Mumbai office (analytics, launch ops, marketing)"},
+    {"n": "Spotify", "t": 3, "ind": "media", "c": "#1DB954", "s": "spotify", "status": "active", "added": "2026-12-10", "notes": "Swedish; Mumbai office (ads, partnerships, analytics)"},
+    {"n": "Level AI", "t": 4, "ind": "ai", "c": "#5B3DF5", "s": "levelai", "status": "active", "added": "2026-12-10", "notes": "AI startup; Noida and Bengaluru teams"},
+    {"n": "Neuron7", "t": 4, "ind": "ai", "c": "#0B5FFF", "s": "neuron7", "status": "active", "added": "2026-12-10", "notes": "AI startup; Bengaluru (product, data analyst)"}
   ],
   "ashby": [
     {"n": "Razorpay", "t": 1, "ind": "fintech", "c": "#2666CF", "s": "razorpay", "status": "moved", "notes": "2026-12-10: real board is Greenhouse razorpaysoftwareprivatelimited"},
@@ -192,7 +211,10 @@
     {"n": "Anyscale", "t": 4, "ind": "ai", "c": "#00BFFF", "s": "anyscale", "status": "active"},
     {"n": "Snowflake", "t": 4, "ind": "saas", "c": "#29B5E8", "s": "snowflake", "status": "active", "added": "2026-12-09"},
     {"n": "Supabase", "t": 4, "ind": "saas", "c": "#3ECF8E", "s": "supabase", "status": "inactive", "added": "2026-12-09", "notes": "no India jobs on 9 Dec"},
-    {"n": "Substack", "t": 4, "ind": "media", "c": "#FF6719", "s": "substack", "status": "inactive", "added": "2026-12-09", "notes": "no India jobs on 9 Dec"}
+    {"n": "Substack", "t": 4, "ind": "media", "c": "#FF6719", "s": "substack", "status": "inactive", "added": "2026-12-09", "notes": "no India jobs on 9 Dec"},
+    {"n": "Sarvam AI", "t": 2, "ind": "ai", "c": "#FF6B00", "s": "sarvam", "status": "active", "added": "2026-12-10", "notes": "Indian AI lab, Bengaluru (product, research, GTM)"},
+    {"n": "Composio", "t": 4, "ind": "ai", "c": "#111111", "s": "composio", "status": "active", "added": "2026-12-10", "notes": "AI-agent tooling startup; Bangalore team"},
+    {"n": "Bolna AI", "t": 2, "ind": "ai", "c": "#4F46E5", "s": "bolna", "status": "active", "added": "2026-12-10", "notes": "Voice-AI startup; Bengaluru (product, business)"}
   ],
   "workable": [
     {"n": "Atlassian", "t": 3, "ind": "saas", "c": "#0052CC", "s": "witatl", "status": "inactive", "notes": "2026-12-10: board name answers \"not found\" (it was a guess); see the company master list for its real careers site"},
@@ -202,7 +224,8 @@
     {"n": "Haptik", "t": 2, "ind": "ai", "c": "#00BCD4", "s": "haptik", "status": "inactive", "notes": "2026-12-10: board name answers \"not found\" (it was a guess); see the company master list for its real careers site"},
     {"n": "Tiger Analytics", "t": 2, "ind": "analytics", "c": "#F59E0B", "s": "tiger-analytics", "status": "active", "added": "2026-12-09"},
     {"n": "Cars24", "t": 1, "ind": "auto", "c": "#2563EB", "s": "cars24", "status": "inactive", "added": "2026-12-09", "notes": "no postings on 9 Dec (its India hiring is elsewhere)"},
-    {"n": "PriceLabs", "t": 4, "ind": "saas", "c": "#4F46E5", "s": "pricelabs", "status": "active", "added": "2026-12-10"}
+    {"n": "PriceLabs", "t": 4, "ind": "saas", "c": "#4F46E5", "s": "pricelabs", "status": "active", "added": "2026-12-10"},
+    {"n": "Funding Societies (Modalku)", "t": 4, "ind": "fintech", "c": "#E61E2A", "s": "fundingsocieties", "status": "active", "added": "2026-12-10", "notes": "Singapore SME lender; Bengaluru data and product team"}
   ],
   "smartrecruiters": [
     {"n": "Freshworks", "t": 1, "ind": "saas", "c": "#2B99C5", "s": "Freshworks", "status": "active"},
@@ -217,7 +240,9 @@
     {"n": "Shopify", "t": 4, "ind": "ecommerce", "c": "#95BF47", "s": "Shopify", "status": "inactive", "added": "2026-12-09", "notes": "no postings on 9 Dec"},
     {"n": "Rebel Foods", "t": 2, "ind": "foodtech", "c": "#E63946", "s": "rebelfoods", "status": "inactive", "added": "2026-12-09", "notes": "no India jobs on 9 Dec"},
     {"n": "Roland Berger", "t": 3, "ind": "consulting", "c": "#0F3E5C", "s": "RolandBerger", "status": "inactive", "added": "2026-12-09", "notes": "214 jobs, none in India on 9 Dec"},
-    {"n": "PhonePe", "t": 1, "ind": "fintech", "c": "#5F259F", "s": "PHONEPELIMITED", "status": "active", "added": "2026-12-10"}
+    {"n": "PhonePe", "t": 1, "ind": "fintech", "c": "#5F259F", "s": "PHONEPELIMITED", "status": "active", "added": "2026-12-10"},
+    {"n": "LinkedIn", "t": 3, "ind": "tech", "c": "#0A66C2", "s": "LinkedIn3", "status": "active", "added": "2026-12-10", "notes": "Bengaluru engineering and business roles"},
+    {"n": "McDonald's", "t": 3, "ind": "retail", "c": "#DA291C", "s": "McDonaldsCorporation", "status": "active", "added": "2026-12-10", "notes": "Largest GCC outside the US opened in Hyderabad, Oct 2025"}
   ],
   "eightfold": [
     {"n": "American Express", "t": 3, "ind": "bfsi", "c": "#0077C0", "host": "aexp.eightfold.ai", "tenant": "aexp.com", "status": "active", "notes": "2026-12-09: connector now falls back to the newer pcsx API"},
@@ -251,7 +276,7 @@
     {"n": "Mastercard", "t": 3, "ind": "bfsi", "c": "#EB001B", "tenant": "mastercard", "board": "CorporateCareers", "api_base": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs", "status": "active", "added": "2026-12-09"},
     {"n": "GE", "t": 3, "ind": "industrial", "c": "#3B73B9", "tenant": "ge", "board": "GE_ExternalSite", "api_base": "https://ge.wd5.myworkdayjobs.com/wday/cxs/ge/GE_ExternalSite/jobs", "status": "inactive", "added": "2026-12-09", "notes": "HTTP 422 on 9 Dec: site name or search format differs"},
     {"n": "CrowdStrike", "t": 4, "ind": "security", "c": "#E01F3D", "tenant": "crowdstrike", "board": "crowdstrikecareers", "api_base": "https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs", "status": "active", "added": "2026-12-09"},
-    {"n": "Walmart Global Tech", "t": 3, "ind": "retail", "c": "#0071CE", "tenant": "walmart", "board": "WalmartExternal", "api_base": "https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs", "status": "inactive", "added": "2026-12-09", "notes": "HTTP 422 on 9 Dec: site name or search format differs"},
+    {"n": "Walmart Global Tech", "t": 3, "ind": "retail", "c": "#0071CE", "tenant": "walmart", "board": "WalmartExternal", "api_base": "https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs", "status": "active", "added": "2026-12-09", "notes": "10 Dec: moved to wd504 (wd5 answered HTTP 422)"},
     {"n": "HPE", "t": 3, "ind": "hardware", "c": "#01A982", "tenant": "hpe", "board": "Jobsathpe", "api_base": "https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs", "status": "active", "added": "2026-12-09"},
     {"n": "Philips", "t": 3, "ind": "health", "c": "#0B5ED7", "tenant": "philips", "board": "jobs-and-careers", "api_base": "https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs", "status": "active", "added": "2026-12-09"},
     {"n": "MiQ", "t": 3, "ind": "adtech", "c": "#6D28D9", "tenant": "miqdigital", "board": "MiQ_Careers", "api_base": "https://miqdigital.wd3.myworkdayjobs.com/wday/cxs/miqdigital/MiQ_Careers/jobs", "status": "active", "added": "2026-12-09"},
@@ -270,7 +295,18 @@
     {"n": "Kantar", "t": 3, "ind": "analytics", "c": "#2E2E2E", "tenant": "kantar", "board": "KANTAR", "api_base": "https://kantar.wd3.myworkdayjobs.com/wday/cxs/kantar/KANTAR/jobs", "status": "active", "added": "2026-12-10"},
     {"n": "Morningstar", "t": 3, "ind": "bfsi", "c": "#C8102E", "tenant": "morningstar", "board": "morningstar", "api_base": "https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/jobs", "status": "active", "added": "2026-12-10"},
     {"n": "Apollo Global", "t": 3, "ind": "bfsi", "c": "#00205B", "tenant": "athene", "board": "Apollo_Careers", "api_base": "https://athene.wd5.myworkdayjobs.com/wday/cxs/athene/Apollo_Careers/jobs", "status": "active", "added": "2026-12-10"},
-    {"n": "Visa", "t": 3, "ind": "fintech", "c": "#1A1F71", "tenant": "visa", "board": "Visa_Early_Careers", "api_base": "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Early_Careers/jobs", "status": "active", "added": "2026-12-10", "notes": "Early-careers site, beside the main Visa site"}
+    {"n": "Visa", "t": 3, "ind": "fintech", "c": "#1A1F71", "tenant": "visa", "board": "Visa_Early_Careers", "api_base": "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Early_Careers/jobs", "status": "active", "added": "2026-12-10", "notes": "Early-careers site, beside the main Visa site"},
+    {"n": "Vanguard", "t": 3, "ind": "bfsi", "c": "#96151D", "tenant": "vanguard", "board": "vanguard_external", "api_base": "https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs", "status": "active", "added": "2026-12-10", "notes": "First India GCC, Hyderabad, Nov 2025"},
+    {"n": "Chevron", "t": 3, "ind": "industrial", "c": "#0054A4", "tenant": "chevron", "board": "jobs", "api_base": "https://chevron.wd5.myworkdayjobs.com/wday/cxs/chevron/jobs/jobs", "status": "active", "added": "2026-12-10", "notes": "Bengaluru engineering and data centre"},
+    {"n": "S&P Global", "t": 3, "ind": "bfsi", "c": "#D6002A", "tenant": "spgi", "board": "SPGI_Careers", "api_base": "https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs", "status": "active", "added": "2026-12-10", "notes": "Data, research and analytics roles in Bengaluru, Gurugram, Hyderabad"},
+    {"n": "SEI", "t": 3, "ind": "bfsi", "c": "#00205B", "tenant": "seic", "board": "SEI_Global_Services", "api_base": "https://seic.wd1.myworkdayjobs.com/wday/cxs/seic/SEI_Global_Services/jobs", "status": "active", "added": "2026-12-10", "notes": "New Hyderabad GCC"},
+    {"n": "IFF", "t": 3, "ind": "industrial", "c": "#0072CE", "tenant": "iff", "board": "IFF_Careers", "api_base": "https://iff.wd5.myworkdayjobs.com/wday/cxs/iff/IFF_Careers/jobs", "status": "active", "added": "2026-12-10", "notes": "Hyderabad global business services"},
+    {"n": "Bristol Myers Squibb", "t": 3, "ind": "healthtech", "c": "#BE2BBB", "tenant": "bristolmyerssquibb", "board": "BMS", "api_base": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs", "status": "active", "added": "2026-12-10", "notes": "Hyderabad hub"},
+    {"n": "Broadridge", "t": 3, "ind": "bfsi", "c": "#2E7D32", "tenant": "broadridge", "board": "Careers", "api_base": "https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/jobs", "status": "active", "added": "2026-12-10", "notes": "Bengaluru and Hyderabad"},
+    {"n": "Revantage (Blackstone)", "t": 3, "ind": "bfsi", "c": "#111111", "tenant": "revantage", "board": "Revantage", "api_base": "https://revantage.wd1.myworkdayjobs.com/wday/cxs/revantage/Revantage/jobs", "status": "active", "added": "2026-12-10", "notes": "Blackstone real-estate operations; Bengaluru finance and analytics"},
+    {"n": "Fidelity International", "t": 3, "ind": "bfsi", "c": "#00754A", "tenant": "fil", "board": "001", "api_base": "https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/001/jobs", "status": "active", "added": "2026-12-10", "notes": "Bengaluru and Gurugram"},
+    {"n": "Novartis", "t": 3, "ind": "healthtech", "c": "#0460A9", "tenant": "novartis", "board": "Novartis_Careers", "api_base": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs", "status": "active", "added": "2026-12-10", "notes": "Swiss; big Hyderabad hub (data, analytics, insights)"},
+    {"n": "Maersk", "t": 3, "ind": "logistics", "c": "#42B0D5", "tenant": "maersk", "board": "Maersk_Careers", "api_base": "https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs", "status": "active", "added": "2026-12-10", "notes": "Danish; Pune and Bengaluru centres (finance and analytics)"}
   ],
   "workable_feed": [
     {"n": "Workable feed (every company on Workable)", "s": "all", "status": "active", "notes": "v13: one daily download of www.workable.com/boards/workable.xml, India postings only. Set status to inactive to switch it off."}
@@ -352,7 +388,8 @@
     {"n": "Goldman Sachs", "t": 3, "ind": "bfsi", "c": "#6B96C3", "s": "hdpc.fa.us2.oraclecloud.com/LateralHiring", "status": "active", "added": "2026-12-09"},
     {"n": "JPMorgan Chase", "t": 3, "ind": "bfsi", "c": "#003087", "s": "jpmc.fa.oraclecloud.com/CX_1001", "status": "active", "added": "2026-12-09"},
     {"n": "BNY", "t": 3, "ind": "bfsi", "c": "#0D47A1", "s": "eofe.fa.us2.oraclecloud.com/BNY-Careers", "status": "active", "added": "2026-12-09"},
-    {"n": "Kotak Mahindra Bank", "t": 1, "ind": "bfsi", "c": "#ED1C24", "s": "hcbt.fa.em2.oraclecloud.com/CX_1001", "status": "active", "added": "2026-12-10"}
+    {"n": "Kotak Mahindra Bank", "t": 1, "ind": "bfsi", "c": "#ED1C24", "s": "hcbt.fa.em2.oraclecloud.com/CX_1001", "status": "active", "added": "2026-12-10", "roles_only": true},
+    {"n": "Uber", "t": 3, "ind": "mobility", "c": "#000000", "s": "iaziqy.fa.ocs.oraclecloud.com/UberCareers", "status": "active", "added": "2026-12-10", "notes": "Uber moved its careers site to Oracle (jobs.uber.com); big Bengaluru and Hyderabad hubs"}
   ],
   "zohorecruit": [
     {"n": "Setu", "t": 2, "ind": "fintech", "c": "#0EA5E9", "s": "setu.zohorecruit.in", "status": "inactive", "added": "2026-12-09", "notes": "no postings on 9 Dec"},
@@ -371,5 +408,6 @@
   ],
   "jibe": [
     {"n": "ZS Associates", "t": 3, "ind": "consulting", "c": "#E0234E", "host": "jobs.zs.com", "status": "active", "added": "2026-12-10"}
-  ]
+  ],
+  "_watchlist": "2026-12-10: new GCCs to add once their careers sites can be read: Costco (Hyderabad, Taleo), Albertsons (Bengaluru, Oracle, mostly US store jobs: needs an India filter), Woolworths Group (Bengaluru, hires through Zinnov and job boards), Southwest Airlines, Heineken, LPL Financial, JLL, The Standard, Intuit, Tesco, ANZ. | 2026-12-10 (v14.3): need a new connector or a careers board first: Meta (metacareers.com, custom site), PhysicsWallah (careers.pw.live is a Naukri-hosted page), Cvent (Gurugram, likely iCIMS), Dashverse (no public board yet; hires via job sites)."
 }

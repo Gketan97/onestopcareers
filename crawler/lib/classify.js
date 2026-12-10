@@ -1,7 +1,7 @@
 /**
  * Role, seniority and agency classification (v13).
  *
- * detectFn(title, dept) → engineering | product | design | data | bizops | consulting | marketing |
+ * detectFn(title, dept) → engineering | product | design | data | bizops | operations | consulting | marketing |
  *   sales | people | finance | legal | cx | security | other
  *   The website shows data as Analytics and bizops as Strategy (src/features/jobs/feed.ts).
  *
@@ -31,15 +31,17 @@ const TITLE_RULES = [
   // "Product Manager - Finance" is product, "Data Analyst - Finance" is data.
   ['data',        / analytics engineer| business intelligence engineer| bi engineer| data scien| data analy| applied scien| applied research| decision scien| ml scientist| machine learning scientist| research scientist/],
   ['engineering', / engineer | engineers | engineering manager| developer| sde | sdet | swe | programmer| architect| (application|applications|systems|system|technology|technical|it) (development )?analyst/],
-  ['bizops',      / business operations| strategy (and|&) operations| strategy (manager|lead|associate|analyst|director|head)| bizops| biz ops| chief of staff| founders? office| corporate development| m&a | strategist/],
+  ['bizops',      / business operations| strategy (and|&) operations| revenue operations| revops| sales operations| gtm operations| strategy (manager|lead|associate|analyst|director|head)| bizops| biz ops| chief of staff| founders? office| corporate development| m&a | strategist/],
   ['product',     / product (manager|owner|lead|head|director|management|ops|operations|specialist|strategist)| head of product| vp product| chief product| apm | associate pm | (senior |group |principal )?pm | technical product/],
+  // v14.1: running a process is operations work, not strategy: branch, fraud, KYC, settlement, custody, back office.
+  ['operations',  / (branch|fraud|kyc|aml|settlement|reconcil|custody|asset servicing|fund accounting|fund operations|transaction services|markets operations|trade (support|operations|processing)|cash operations|credit operations|loan operations|liability operations|back office|operations team|ops team|operations (support|officer|member|executive|associate|specialist|supervisor|analyst|manager|lead|head|director|apprentice)|processing |documentation |operations )/],
   ['finance',     / financial analyst| finance analyst| fp&a | fpa | accountant| accounting| accounts (payable|receivable)| ap | ar | audit| tax | treasury| controller| actuar| underwrit| investment (analyst|associate|banking)| equity research| billing /],
   ['data',        / analytics| business intelligence| bi (developer|analyst|engineer|lead|manager)| insights? (analyst|manager|lead|specialist|associate|scientist)| quantitative| quant | statistic| econometric| economist| research (and|&) data| research associate| knowledge analyst| mis (executive|analyst)| reporting analyst| analyst /],
   ['people',      / recruit| talent (acquisition|partner|sourcer|management)| human resource| hr | hrbp | people (ops|operations|partner|team)| payroll| learning (and|&) development| l&d | compensation| employer brand| sourcer| employee (relations|experience)| workplace experience| benefits administrator/],
   ['legal',       / legal | counsel | lawyer| advocate | attorney| paralegal| compliance| company secretary| regulatory affairs| contracts? manager| policy | public affairs| government affairs/],
   ['finance',     / financ| credit (analyst|manager|underwriter)| risk management| collections? /],
   ['consulting',  / (management|strategy|business|analytics|data|associate|senior|principal) consultant| consultant (strategy|management|analytics)| engagement manager| case team| associate partner| consulting (analyst|associate|manager)| advisory (associate|consultant|manager)/],
-  ['bizops',      / strategy| strategic| category (manager|lead|head|associate)| program manager| programme manager| project manager| business (manager|lead|head|associate|planning)| revenue operations| revops| sales operations| gtm operations| operations (manager|lead|head|associate|executive|analyst|specialist|director)| ops (manager|lead|associate|executive)| expansion| city (manager|lead)| planning manager| pmo | operations /],
+  ['bizops',      / strategy| strategic| category (manager|lead|head|associate|management)| growth (manager|lead|analyst|associate)| pricing (manager|analyst|lead|strategy)| program manager| programme manager| project manager| business (manager|lead|head|associate|planning)| expansion| city (manager|lead)| planning manager| pmo /],
   ['engineering', / engineering| development engineer| devops| sre | site reliability| tech lead| technical lead| full ?stack| backend| back end| frontend| front end| ios | android | mobile | firmware| embedded| qa | quality assurance| test (engineer|analyst|lead)| tester| automation| machine learning| ml | ai | data platform| database| dba | infrastructure| cloud | network | system administrator| sysadmin| scrum master| coder | technical writer| documentation/],
 ];
 

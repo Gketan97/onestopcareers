@@ -235,6 +235,7 @@ function stateKey(method, slug) {
  * (v13). Job-board-aggregator keeps a dead-slug cache for the same reason. A parked board that comes
  * back is scraped normally again; --force and --diagnose still try every board.
  */
+export const ROLES_ONLY_FNS = new Set(['data', 'product', 'bizops', 'consulting']);
 export const PARK_AFTER = 5;
 export const PARKED_RETRY_DAYS = 7;
 export function isParked(entry) {
@@ -469,7 +470,7 @@ async function postJSON(url, body, retries = 3) {
 function makeJob(fields) {
   return {
     id:        fields.id,
-    title:     (fields.title || '').trim(),
+    title:     tidyCodedTitle(fields.title || ''),
     company:   (fields.company || '').trim(),
     location:  (fields.location || '').trim(),
     city:      fields.city || detectCity(fields.location || ''),
@@ -486,6 +487,14 @@ function makeJob(fields) {
     ...(isAgency(fields.company) ? { agency: true } : {}),
     ...(fields.via ? { via: fields.via } : {}),
   };
+}
+
+/** v14.1: "Product Manager_Personal Loan_0408_1288_1111610" → "Product Manager - Personal Loan" (Kotak's codes). */
+export function tidyCodedTitle(title) {
+  const t = String(title).trim();
+  if (!t.includes('_')) return t;
+  const parts = t.split('_').map(p => p.trim()).filter(p => p && !/^\d+$/.test(p));
+  return parts.join(' - ');
 }
 
 function hashStr(s) {
@@ -1433,7 +1442,12 @@ async function scrapeCompany(method, co, state) {
     return [];
   }
 
-  const { value: jobs, error, diag } = await withDiag(() => FETCHERS[method](co));
+  const { value: fetched, error, diag } = await withDiag(() => FETCHERS[method](co));
+  // v14.1: "roles_only": true keeps only the site's fields for an employer whose board is mostly other work
+  // (Kotak: 3,378 jobs, mostly branch sales). The run report still counts what the board held.
+  const jobs = co.roles_only && Array.isArray(fetched) ? fetched.filter(j => ROLES_ONLY_FNS.has(j.fn)) : fetched;
+  // v14.1: the company's industry tag travels with each job, so the site can show a sector on the card.
+  if (co.ind && Array.isArray(jobs)) for (const j of jobs) j.ind = co.ind;
   if (error) {
     console.log(`  ✗  ${co.n} — error: ${error.message}`);
     recordState(state, method, slug, 0, error.message);

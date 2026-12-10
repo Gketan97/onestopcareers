@@ -148,3 +148,69 @@ describe('company list (v14)', () => {
     assert.equal(CONCURRENCY.jibe, 1);
   });
 });
+
+describe('v14.1: operations work, Kotak, coded titles', async () => {
+  const { detectFn } = await import('../lib/classify.js');
+  const { tidyCodedTitle, ROLES_ONLY_FNS } = await import('../crawler.js');
+
+  it('files running a process as operations, not strategy', () => {
+    for (const t of ['Fraud Operations Specialist', 'KYC Operations Senior Manager - Vice President', 'Operations Team Member - DVU',
+      'Assistant Manager - Branch Operations', 'Markets Operations - SVP', 'Head of Operations']) assert.equal(detectFn(t), 'operations', t);
+  });
+
+  it('keeps real strategy, business and product roles where they were', () => {
+    assert.equal(detectFn('Business Operations Manager'), 'bizops');
+    assert.equal(detectFn('Strategy & Operations Lead'), 'bizops');
+    assert.equal(detectFn('Chief of Staff'), 'bizops');
+    assert.equal(detectFn('Assistant Manager, Category Management'), 'bizops');
+    assert.equal(detectFn('Growth Manager'), 'bizops');
+    assert.equal(detectFn('Product Operations Manager'), 'product');
+    assert.equal(detectFn('Data Analyst - Operations'), 'data');
+  });
+
+  it('tidies coded titles', () => {
+    assert.equal(tidyCodedTitle('Product Manager_Personal Loan_0408_1288_1111610'), 'Product Manager - Personal Loan');
+    assert.equal(tidyCodedTitle('Policy Analyst_Support Services-Consumer Risk_Mumbai'), 'Policy Analyst - Support Services-Consumer Risk - Mumbai');
+    assert.equal(tidyCodedTitle('Senior Analyst'), 'Senior Analyst');
+  });
+
+  it('keeps only the site fields for Kotak', () => {
+    const config = JSON.parse(readFileSync(new URL('../config/companies.json', import.meta.url)));
+    assert.equal(config.oracle.find((c) => c.n === 'Kotak Mahindra Bank').roles_only, true);
+    assert.deepEqual([...ROLES_ONLY_FNS].sort(), ['bizops', 'consulting', 'data', 'product']);
+  });
+});
+
+describe('v14.2: lesser-known US tech companies and new GCCs', () => {
+  const config = JSON.parse(readFileSync(new URL('../config/companies.json', import.meta.url)));
+  const active = (method) => (config[method] || []).filter((c) => (c.status || 'active') === 'active');
+  it('has the boards found on 10 Dec', () => {
+    for (const n of ['Sumo Logic', 'Smartsheet', 'Zscaler', 'Glean', 'DoorDash', 'Capco'])
+      assert.ok(active('greenhouse').some((c) => c.n === n), n);
+    for (const n of ['Vanguard', 'Walmart Global Tech', 'S&P Global', 'Fidelity International'])
+      assert.ok(active('workday').some((c) => c.n === n), n);
+    assert.ok(active('smartrecruiters').some((c) => c.n === "McDonald's"));
+    assert.equal(active('greenhouse').find((c) => c.n === 'DoorDash').s, 'doordashindia');
+    assert.match(active('workday').find((c) => c.n === 'Walmart Global Tech').api_base, /wd504/);
+  });
+  it('names each company once per board', () => {
+    for (const [method, list] of Object.entries(config)) {
+      if (!Array.isArray(list)) continue;
+      const keys = list.filter((c) => c.n && (c.status || 'active') === 'active').map((c) => `${c.n}|${c.api_base || c.s || c.host || c.q}`);
+      assert.equal(new Set(keys).size, keys.length, method);
+    }
+  });
+});
+
+describe('v14.3: Uber, Netflix, European and AI companies', () => {
+  const config = JSON.parse(readFileSync(new URL('../config/companies.json', import.meta.url)));
+  const active = (m) => (config[m] || []).filter((c) => (c.status || 'active') === 'active');
+  it('reads Uber from its Oracle site and Netflix from Lever', () => {
+    assert.equal(active('oracle').find((c) => c.n === 'Uber').s, 'iaziqy.fa.ocs.oraclecloud.com/UberCareers');
+    assert.ok(active('lever').some((c) => c.n === 'Netflix' && c.s === 'netflix'));
+  });
+  it('has Adyen, Tide, Funding Societies and the AI startups', () => {
+    for (const [m, n] of [['greenhouse', 'Adyen'], ['greenhouse', 'Tide'], ['workable', 'Funding Societies (Modalku)'], ['ashby', 'Sarvam AI'], ['ashby', 'Bolna AI'], ['lever', 'Level AI']])
+      assert.ok(active(m).some((c) => c.n === n), n);
+  });
+});
