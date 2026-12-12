@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-11T09:53:10.821Z",
+  "at": "2026-12-12T10:15:31.172Z",
   "mode": "INCREMENTAL",
-  "count": 11045,
-  "previous": 12948,
+  "count": 10065,
+  "previous": 11045,
   "healthy": true,
   "protect": false,
   "problems": [],
@@ -13,15 +13,9 @@
       "filtered": 12,
       "empty": 1,
       "error": 2,
-      "jobs": 1564,
-      "received": 11649,
+      "jobs": 1555,
+      "received": 11722,
       "problems": [
-        {
-          "company": "Porter",
-          "slug": "porter",
-          "status": "filtered",
-          "reason": "5 jobs, none in India"
-        },
         {
           "company": "Digit",
           "slug": "digit",
@@ -29,16 +23,22 @@
           "reason": null
         },
         {
-          "company": "Cloudflare",
-          "slug": "cloudflare",
+          "company": "Porter",
+          "slug": "porter",
           "status": "filtered",
-          "reason": "552 jobs, none in India"
+          "reason": "5 jobs, none in India"
         },
         {
           "company": "TCS",
           "slug": "tcs",
           "status": "filtered",
           "reason": "97 jobs, none in India"
+        },
+        {
+          "company": "Cloudflare",
+          "slug": "cloudflare",
+          "status": "filtered",
+          "reason": "553 jobs, none in India"
         },
         {
           "company": "Airtable",
@@ -50,31 +50,25 @@
           "company": "Asana",
           "slug": "asana",
           "status": "filtered",
-          "reason": "113 jobs, none in India"
+          "reason": "116 jobs, none in India"
         },
         {
           "company": "Intercom",
           "slug": "intercom",
           "status": "filtered",
-          "reason": "135 jobs, none in India"
-        },
-        {
-          "company": "Braze",
-          "slug": "braze",
-          "status": "filtered",
-          "reason": "386 jobs, none in India"
+          "reason": "142 jobs, none in India"
         },
         {
           "company": "Klaviyo",
           "slug": "klaviyo",
           "status": "filtered",
-          "reason": "128 jobs, none in India"
+          "reason": "126 jobs, none in India"
         },
         {
-          "company": "Reddit",
-          "slug": "reddit",
+          "company": "Braze",
+          "slug": "braze",
           "status": "filtered",
-          "reason": "176 jobs, none in India"
+          "reason": "398 jobs, none in India"
         },
         {
           "company": "Pinterest",
@@ -83,10 +77,16 @@
           "reason": "131 jobs, none in India"
         },
         {
+          "company": "Reddit",
+          "slug": "reddit",
+          "status": "filtered",
+          "reason": "183 jobs, none in India"
+        },
+        {
           "company": "Discord",
           "slug": "discord",
           "status": "filtered",
-          "reason": "31 jobs, none in India"
+          "reason": "28 jobs, none in India"
         },
         {
           "company": "Myntra",
@@ -98,7 +98,7 @@
           "company": "Sporty Group",
           "slug": "sportygroup",
           "status": "filtered",
-          "reason": "32 jobs, none in India"
+          "reason": "33 jobs, none in India"
         },
         {
           "company": "Anchanto",
@@ -114,8 +114,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 2,
-      "jobs": 2046,
-      "received": 3494,
+      "jobs": 2041,
+      "received": 3484,
       "problems": [
         {
           "company": "Upstox",
@@ -137,8 +137,8 @@
       "filtered": 7,
       "empty": 3,
       "error": 0,
-      "jobs": 840,
-      "received": 7805,
+      "jobs": 836,
+      "received": 7813,
       "problems": [
         {
           "company": "Vercel",
@@ -156,19 +156,19 @@
           "company": "Linear",
           "slug": "linear",
           "status": "filtered",
-          "reason": "31 jobs, none in India"
-        },
-        {
-          "company": "Loom",
-          "slug": "loom",
-          "status": "empty",
-          "reason": null
+          "reason": "30 jobs, none in India"
         },
         {
           "company": "Ramp",
           "slug": "ramp",
           "status": "filtered",
           "reason": "185 jobs, none in India"
+        },
+        {
+          "company": "Loom",
+          "slug": "loom",
+          "status": "empty",
+          "reason": null
         },
         {
           "company": "Perplexity",
@@ -208,12 +208,12 @@
       "filtered": 0,
       "empty": 3,
       "error": 0,
-      "jobs": 83,
-      "received": 439,
+      "jobs": 88,
+      "received": 451,
       "problems": [
         {
-          "company": "Zoho",
-          "slug": "zoho",
+          "company": "Exotel",
+          "slug": "exotel",
           "status": "empty",
           "reason": null
         },
@@ -224,8 +224,8 @@
           "reason": null
         },
         {
-          "company": "Exotel",
-          "slug": "exotel",
+          "company": "Zoho",
+          "slug": "zoho",
           "status": "empty",
           "reason": null
         }
@@ -237,8 +237,8 @@
       "filtered": 2,
       "empty": 4,
       "error": 0,
-      "jobs": 895,
-      "received": 966,
+      "jobs": 900,
+      "received": 972,
       "problems": [
         {
           "company": "Booking.com",
@@ -284,8 +284,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 3,
-      "jobs": 1093,
-      "received": 1094,
+      "jobs": 735,
+      "received": 736,
       "problems": [
         {
           "company": "Wells Fargo",
@@ -294,8 +294,8 @@
           "reason": "HTTP 403"
         },
         {
-          "company": "Microsoft",
-          "slug": "apply.careers.microsoft.com",
+          "company": "Qualcomm",
+          "slug": "careers.qualcomm.com",
           "status": "error",
           "reason": "HTTP 403"
         },
@@ -309,13 +309,61 @@
     },
     "workday": {
       "companies": 81,
-      "ok": 80,
+      "ok": 72,
       "filtered": 0,
-      "empty": 0,
+      "empty": 8,
       "error": 1,
-      "jobs": 9170,
-      "received": 13370,
+      "jobs": 7773,
+      "received": 8668,
       "problems": [
+        {
+          "company": "Deutsche Bank",
+          "slug": "Deutsche Bank",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Philips",
+          "slug": "Philips",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "MiQ",
+          "slug": "MiQ",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Barclays",
+          "slug": "Barclays",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Fidelity International",
+          "slug": "Fidelity International",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Novartis",
+          "slug": "Novartis",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Maersk",
+          "slug": "Maersk",
+          "status": "empty",
+          "reason": null
+        },
+        {
+          "company": "Elsevier",
+          "slug": "Elsevier",
+          "status": "empty",
+          "reason": null
+        },
         {
           "company": "Zelis",
           "slug": "Zelis",
@@ -330,8 +378,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 31,
-      "received": 31,
+      "jobs": 29,
+      "received": 29,
       "problems": []
     },
     "zohorecruit": {
@@ -357,8 +405,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 410,
-      "received": 8600,
+      "jobs": 412,
+      "received": 8500,
       "problems": []
     },
     "phenom": {
@@ -367,8 +415,8 @@
       "filtered": 0,
       "empty": 1,
       "error": 0,
-      "jobs": 120,
-      "received": 1004,
+      "jobs": 122,
+      "received": 1002,
       "problems": [
         {
           "company": "United Airlines",
@@ -401,8 +449,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 1960,
-      "received": 1960,
+      "jobs": 1951,
+      "received": 1951,
       "problems": []
     },
     "jibe": {
@@ -411,8 +459,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 50,
-      "received": 283,
+      "jobs": 51,
+      "received": 285,
       "problems": []
     },
     "workable_feed": {
@@ -421,8 +469,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 3625,
-      "received": 173598,
+      "jobs": 3579,
+      "received": 172823,
       "problems": []
     }
   },
