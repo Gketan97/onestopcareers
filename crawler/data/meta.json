@@ -1,14 +1,15 @@
 {
   "v": 9,
-  "count": 25272,
-  "updated_at": "2026-12-17T01:34:59.384Z",
+  "count": 25244,
+  "updated_at": "2026-12-17T22:43:06.286Z",
   "sources": {
+    "manual": 1,
     "greenhouse": 1791,
     "lever": 724,
     "ashby": 314,
     "workable": 1163,
     "smartrecruiters": 1857,
-    "workday": 17865,
+    "workday": 17837,
     "eightfold": 567,
     "keka": 18,
     "zohorecruit": 35,
@@ -16,12 +17,11 @@
     "phenom": 66,
     "avature": 10,
     "amazon": 628,
-    "jibe": 25,
-    "manual": 1
+    "jibe": 25
   },
   "cities": {
-    "Bengaluru": 8239,
-    "India": 4990,
+    "India": 4988,
+    "Bengaluru": 8213,
     "Mumbai": 2287,
     "Remote": 539,
     "Delhi NCR": 2451,
@@ -31,6 +31,6 @@
     "Ahmedabad": 220,
     "Kolkata": 335
   },
-  "elapsed_s": 2685.3,
+  "elapsed_s": 0.9,
   "mode": "INCREMENTAL"
 }
