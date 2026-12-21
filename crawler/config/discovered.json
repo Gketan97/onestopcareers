@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:21:44.651Z",
+ "generated_at": "2026-12-21T00:12:02.411Z",
  "platforms": {
   "greenhouse": [
    {
@@ -212,6 +212,17 @@
     "checked": "2026-12-14T09:21:44.651Z"
    },
    {
+    "n": "DigitalOcean",
+    "s": "digitalocean98",
+    "t": 3,
+    "c": "#334155",
+    "status": "active",
+    "src": "discovered",
+    "india": 16,
+    "total": 115,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
     "n": "Astera Labs",
     "s": "asteralabs",
     "t": 3,
@@ -234,6 +245,28 @@
     "checked": "2026-12-14T09:21:44.651Z"
    },
    {
+    "n": "Deliveroo",
+    "s": "deliveroo",
+    "t": 3,
+    "c": "#9333EA",
+    "status": "active",
+    "src": "discovered",
+    "india": 14,
+    "total": 188,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "DoorDash India",
+    "s": "doordashindia",
+    "t": 3,
+    "c": "#C2410C",
+    "status": "active",
+    "src": "discovered",
+    "india": 14,
+    "total": 14,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
     "n": "GHX",
     "s": "globalhealthcareexchangeinc",
     "t": 3,
@@ -254,6 +287,17 @@
     "india": 13,
     "total": 423,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "Emergent Labs",
+    "s": "emergentlabsinc",
+    "t": 3,
+    "c": "#C2410C",
+    "status": "active",
+    "src": "discovered",
+    "india": 13,
+    "total": 22,
+    "checked": "2026-12-21T00:12:02.411Z"
    },
    {
     "n": "Bottomline",
@@ -344,6 +388,17 @@
     "checked": "2026-12-14T09:21:44.651Z"
    },
    {
+    "n": "Elastic",
+    "s": "elastic",
+    "t": 3,
+    "c": "#1D4ED8",
+    "status": "active",
+    "src": "discovered",
+    "india": 10,
+    "total": 323,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
     "n": "legion",
     "s": "legion",
     "t": 3,
@@ -430,6 +485,17 @@
     "india": 9,
     "total": 56,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "Energy Exemplar",
+    "s": "energyexemplarllc",
+    "t": 3,
+    "c": "#BE185D",
+    "status": "active",
+    "src": "discovered",
+    "india": 9,
+    "total": 39,
+    "checked": "2026-12-21T00:12:02.411Z"
    },
    {
     "n": "6sense",
@@ -564,6 +630,28 @@
     "checked": "2026-12-14T09:21:44.651Z"
    },
    {
+    "n": "DeepIntent",
+    "s": "deepintent",
+    "t": 3,
+    "c": "#334155",
+    "status": "active",
+    "src": "discovered",
+    "india": 7,
+    "total": 36,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "EarnIn",
+    "s": "earnin",
+    "t": 3,
+    "c": "#B45309",
+    "status": "active",
+    "src": "discovered",
+    "india": 7,
+    "total": 33,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
     "n": "Putnam",
     "s": "putnamassociatesllc",
     "t": 3,
@@ -650,6 +738,28 @@
     "india": 6,
     "total": 17,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "Datadog",
+    "s": "datadog",
+    "t": 3,
+    "c": "#15803D",
+    "status": "active",
+    "src": "discovered",
+    "india": 6,
+    "total": 392,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Emergence AI",
+    "s": "emergenceai",
+    "t": 3,
+    "c": "#C2410C",
+    "status": "active",
+    "src": "discovered",
+    "india": 6,
+    "total": 18,
+    "checked": "2026-12-21T00:12:02.411Z"
    },
    {
     "n": "HackerRank",
@@ -771,6 +881,28 @@
     "india": 5,
     "total": 8,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "DISCO",
+    "s": "disco",
+    "t": 3,
+    "c": "#2563EB",
+    "status": "active",
+    "src": "discovered",
+    "india": 5,
+    "total": 51,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "dunnhumby",
+    "s": "dunnhumby",
+    "t": 3,
+    "c": "#334155",
+    "status": "active",
+    "src": "discovered",
+    "india": 5,
+    "total": 34,
+    "checked": "2026-12-21T00:12:02.411Z"
    },
    {
     "n": "FalconX",
@@ -1026,6 +1158,39 @@
     "checked": "2026-12-14T09:21:44.651Z"
    },
    {
+    "n": "DigiCert",
+    "s": "digicert",
+    "t": 3,
+    "c": "#C2410C",
+    "status": "active",
+    "src": "discovered",
+    "india": 3,
+    "total": 37,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Dragos",
+    "s": "dragos",
+    "t": 3,
+    "c": "#15803D",
+    "status": "active",
+    "src": "discovered",
+    "india": 3,
+    "total": 70,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "eClinical Solutions",
+    "s": "eclinicalsolutions",
+    "t": 3,
+    "c": "#2563EB",
+    "status": "active",
+    "src": "discovered",
+    "india": 3,
+    "total": 22,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
     "n": "Gather AI",
     "s": "gatherai",
     "t": 3,
@@ -1222,6 +1387,50 @@
     "india": 2,
     "total": 13,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "DEPT®",
+    "s": "dept",
+    "t": 3,
+    "c": "#1D4ED8",
+    "status": "active",
+    "src": "discovered",
+    "india": 2,
+    "total": 229,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Echodyne Corp",
+    "s": "echodynecorp",
+    "t": 3,
+    "c": "#9333EA",
+    "status": "active",
+    "src": "discovered",
+    "india": 2,
+    "total": 75,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "EDB",
+    "s": "edb",
+    "t": 3,
+    "c": "#B45309",
+    "status": "active",
+    "src": "discovered",
+    "india": 2,
+    "total": 53,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Endor Labs",
+    "s": "endorlabs",
+    "t": 3,
+    "c": "#BE185D",
+    "status": "active",
+    "src": "discovered",
+    "india": 2,
+    "total": 37,
+    "checked": "2026-12-21T00:12:02.411Z"
    },
    {
     "n": "Reltio",
@@ -1466,6 +1675,17 @@
     "checked": "2026-12-14T09:21:44.651Z"
    },
    {
+    "n": "Design Bridge and Partners",
+    "s": "designbridge",
+    "t": 3,
+    "c": "#0F766E",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 23,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
     "n": "DevRev",
     "s": "devrev",
     "t": 3,
@@ -1475,6 +1695,72 @@
     "india": 1,
     "total": 1,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "Domino",
+    "s": "dominodatalab",
+    "t": 3,
+    "c": "#BE185D",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 13,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Dscout",
+    "s": "dscout",
+    "t": 3,
+    "c": "#334155",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 13,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Duolingo",
+    "s": "duolingo",
+    "t": 3,
+    "c": "#B45309",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 61,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "EBANX",
+    "s": "ebanx",
+    "t": 3,
+    "c": "#334155",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 46,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Edelman Financial Engines, LLC",
+    "s": "edelmanfinancialenginesllc",
+    "t": 3,
+    "c": "#0F766E",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 45,
+    "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Eltropy Inc.",
+    "s": "eltropyinc",
+    "t": 3,
+    "c": "#B45309",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 4,
+    "checked": "2026-12-21T00:12:02.411Z"
    },
    {
     "n": "Figma",

@@ -9400,121 +9400,153 @@
   "greenhouse:coursera": {
    "platform": "greenhouse",
    "board": "coursera",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:cowbellcyber": {
    "platform": "greenhouse",
    "board": "cowbellcyber",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:cpgroup": {
    "platform": "greenhouse",
    "board": "cpgroup",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 10,
+   "status": "filtered",
+   "reason": "10 jobs, none in India"
   },
   "greenhouse:creativefabrica": {
    "platform": "greenhouse",
    "board": "creativefabrica",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 11,
+   "status": "filtered",
+   "reason": "11 jobs, none in India"
   },
   "greenhouse:creatordao": {
    "platform": "greenhouse",
    "board": "creatordao",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:credible": {
    "platform": "greenhouse",
    "board": "credible",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 10,
+   "status": "filtered",
+   "reason": "10 jobs, none in India"
   },
   "greenhouse:creditbook": {
    "platform": "greenhouse",
    "board": "creditbook",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:creditkarma": {
    "platform": "greenhouse",
    "board": "creditkarma",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:cresta": {
    "platform": "greenhouse",
    "board": "cresta",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 59,
+   "status": "filtered",
+   "reason": "59 jobs, none in India"
   },
   "greenhouse:crexi": {
    "platform": "greenhouse",
    "board": "crexi",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 16,
+   "status": "filtered",
+   "reason": "16 jobs, none in India"
   },
   "greenhouse:cribl": {
    "platform": "greenhouse",
    "board": "cribl",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:crisprecruit": {
    "platform": "greenhouse",
    "board": "crisprecruit",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 75,
+   "status": "filtered",
+   "reason": "75 jobs, none in India"
   },
   "greenhouse:criticalideas": {
    "platform": "greenhouse",
    "board": "criticalideas",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:crossbeam": {
    "platform": "greenhouse",
    "board": "crossbeam",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:crosschq": {
    "platform": "greenhouse",
    "board": "crosschq",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:crosslendgmbh": {
    "platform": "greenhouse",
    "board": "crosslendgmbh",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:crowdbotics": {
    "platform": "greenhouse",
    "board": "crowdbotics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:crunchyroll": {
    "platform": "greenhouse",
@@ -9529,142 +9561,181 @@
   "greenhouse:crystaldynamics": {
    "platform": "greenhouse",
    "board": "crystaldynamics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:css": {
    "platform": "greenhouse",
    "board": "css",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 25,
+   "status": "filtered",
+   "reason": "25 jobs, none in India"
   },
   "greenhouse:culinahealth": {
    "platform": "greenhouse",
    "board": "culinahealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:cultureamp": {
    "platform": "greenhouse",
    "board": "cultureamp",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
   },
   "greenhouse:curaleaf": {
    "platform": "greenhouse",
    "board": "curaleaf",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 207,
+   "status": "filtered",
+   "reason": "207 jobs, none in India"
   },
   "greenhouse:curated": {
    "platform": "greenhouse",
    "board": "curated",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:curativeinc": {
    "platform": "greenhouse",
    "board": "curativeinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:curiebiooperationsllc": {
    "platform": "greenhouse",
    "board": "curiebiooperationsllc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:current81": {
    "platform": "greenhouse",
    "board": "current81",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 24,
+   "status": "filtered",
+   "reason": "24 jobs, none in India"
   },
   "greenhouse:customerio": {
    "platform": "greenhouse",
    "board": "customerio",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 14,
+   "status": "filtered",
+   "reason": "14 jobs, none in India"
   },
   "greenhouse:cutover": {
    "platform": "greenhouse",
    "board": "cutover",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:cvx": {
    "platform": "greenhouse",
    "board": "cvx",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:cyluscybersecurity": {
    "platform": "greenhouse",
    "board": "cyluscybersecurity",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:cymulate": {
    "platform": "greenhouse",
    "board": "cymulate",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 8,
+   "status": "filtered",
+   "reason": "8 jobs, none in India"
   },
   "greenhouse:dailyharvest": {
    "platform": "greenhouse",
    "board": "dailyharvest",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dandelionenergy": {
    "platform": "greenhouse",
    "board": "dandelionenergy",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:darktracelimited": {
    "platform": "greenhouse",
    "board": "darktracelimited",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:darkwolfsolutions": {
    "platform": "greenhouse",
    "board": "darkwolfsolutions",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 37,
+   "status": "filtered",
+   "reason": "37 jobs, none in India"
   },
   "greenhouse:dashlane": {
    "platform": "greenhouse",
    "board": "dashlane",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 20,
+   "status": "filtered",
+   "reason": "20 jobs, none in India"
   },
   "greenhouse:databento": {
    "platform": "greenhouse",
    "board": "databento",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
   },
   "greenhouse:databricks": {
    "platform": "greenhouse",
@@ -9679,107 +9750,137 @@
   "greenhouse:datacamp": {
    "platform": "greenhouse",
    "board": "datacamp",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 46,
+   "status": "filtered",
+   "reason": "46 jobs, none in India"
   },
   "greenhouse:datadog": {
    "platform": "greenhouse",
    "board": "datadog",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 6,
+   "total": 392,
+   "name": "Datadog",
+   "status": "ok"
   },
   "greenhouse:datagrail": {
    "platform": "greenhouse",
    "board": "datagrail",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:dataiku": {
    "platform": "greenhouse",
    "board": "dataiku",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 35,
+   "status": "filtered",
+   "reason": "35 jobs, none in India"
   },
   "greenhouse:datakindinc": {
    "platform": "greenhouse",
    "board": "datakindinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:dataminr": {
    "platform": "greenhouse",
    "board": "dataminr",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:datarails": {
    "platform": "greenhouse",
    "board": "datarails",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 8,
+   "status": "filtered",
+   "reason": "8 jobs, none in India"
   },
   "greenhouse:datavant2": {
    "platform": "greenhouse",
    "board": "datavant2",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 160,
+   "status": "filtered",
+   "reason": "160 jobs, none in India"
   },
   "greenhouse:datavations": {
    "platform": "greenhouse",
    "board": "datavations",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:day1academies": {
    "platform": "greenhouse",
    "board": "day1academies",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 23,
+   "status": "filtered",
+   "reason": "23 jobs, none in India"
   },
   "greenhouse:daybreakhealth": {
    "platform": "greenhouse",
    "board": "daybreakhealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 35,
+   "status": "filtered",
+   "reason": "35 jobs, none in India"
   },
   "greenhouse:daymarkhealth": {
    "platform": "greenhouse",
    "board": "daymarkhealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 20,
+   "status": "filtered",
+   "reason": "20 jobs, none in India"
   },
   "greenhouse:debtbook": {
    "platform": "greenhouse",
    "board": "debtbook",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:debutbiotech25": {
    "platform": "greenhouse",
    "board": "debutbiotech25",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:deeplocal": {
    "platform": "greenhouse",
    "board": "deeplocal",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:deepmind": {
    "platform": "greenhouse",
@@ -9795,79 +9896,100 @@
   "greenhouse:defcon": {
    "platform": "greenhouse",
    "board": "defcon",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:defenseunicorns": {
    "platform": "greenhouse",
    "board": "defenseunicorns",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:definitivehc": {
    "platform": "greenhouse",
    "board": "definitivehc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 28,
+   "status": "filtered",
+   "reason": "28 jobs, none in India"
   },
   "greenhouse:delfina": {
    "platform": "greenhouse",
    "board": "delfina",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 30,
+   "status": "filtered",
+   "reason": "30 jobs, none in India"
   },
   "greenhouse:deliveroo": {
    "platform": "greenhouse",
    "board": "deliveroo",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 14,
+   "total": 188,
+   "name": "Deliveroo",
+   "status": "ok"
   },
   "greenhouse:democracypreppublicschools": {
    "platform": "greenhouse",
    "board": "democracypreppublicschools",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 25,
+   "status": "filtered",
+   "reason": "25 jobs, none in India"
   },
   "greenhouse:dept": {
    "platform": "greenhouse",
    "board": "dept",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 2,
+   "total": 229,
+   "name": "DEPT®",
+   "status": "ok"
   },
   "greenhouse:descript": {
    "platform": "greenhouse",
    "board": "descript",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 13,
+   "status": "filtered",
+   "reason": "13 jobs, none in India"
   },
   "greenhouse:desktopmetal": {
    "platform": "greenhouse",
    "board": "desktopmetal",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:devfuturetalent": {
    "platform": "greenhouse",
    "board": "devfuturetalent",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 8,
+   "status": "filtered",
+   "reason": "8 jobs, none in India"
   },
   "greenhouse:devillesteel": {
    "platform": "greenhouse",
    "board": "devillesteel",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:devrev": {
    "platform": "greenhouse",
@@ -9882,44 +10004,55 @@
   "greenhouse:devtechnology": {
    "platform": "greenhouse",
    "board": "devtechnology",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 9,
+   "status": "filtered",
+   "reason": "9 jobs, none in India"
   },
   "greenhouse:dexory": {
    "platform": "greenhouse",
    "board": "dexory",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 26,
+   "status": "filtered",
+   "reason": "26 jobs, none in India"
   },
   "greenhouse:dfinity": {
    "platform": "greenhouse",
    "board": "dfinity",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:dharma": {
    "platform": "greenhouse",
    "board": "dharma",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dialoguehealthtechnologiesinc": {
    "platform": "greenhouse",
    "board": "dialoguehealthtechnologiesinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dialoguetechnologiesdelasanteinc": {
    "platform": "greenhouse",
    "board": "dialoguetechnologiesdelasanteinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dialpad": {
    "platform": "greenhouse",
@@ -9935,44 +10068,56 @@
   "greenhouse:dianahealth94": {
    "platform": "greenhouse",
    "board": "dianahealth94",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 89,
+   "status": "filtered",
+   "reason": "89 jobs, none in India"
   },
   "greenhouse:dice": {
    "platform": "greenhouse",
    "board": "dice",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dicefm-careers": {
    "platform": "greenhouse",
    "board": "dicefm-careers",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 10,
+   "status": "filtered",
+   "reason": "10 jobs, none in India"
   },
   "greenhouse:digicert": {
    "platform": "greenhouse",
    "board": "digicert",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 3,
+   "total": 37,
+   "name": "DigiCert",
+   "status": "ok"
   },
   "greenhouse:digimarc": {
    "platform": "greenhouse",
    "board": "digimarc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:diginn": {
    "platform": "greenhouse",
    "board": "diginn",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:diligentcorporation": {
    "platform": "greenhouse",
@@ -9988,506 +10133,648 @@
   "greenhouse:diligentrobotics": {
    "platform": "greenhouse",
    "board": "diligentrobotics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:dimagi": {
    "platform": "greenhouse",
    "board": "dimagi",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:discord": {
    "platform": "greenhouse",
    "board": "discord",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 23,
+   "status": "filtered",
+   "reason": "23 jobs, none in India"
   },
   "greenhouse:dispatchbio": {
    "platform": "greenhouse",
    "board": "dispatchbio",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:dispatchhealth": {
    "platform": "greenhouse",
    "board": "dispatchhealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:distributional": {
    "platform": "greenhouse",
    "board": "distributional",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:distrokid": {
    "platform": "greenhouse",
    "board": "distrokid",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:dittoliveincorporated": {
    "platform": "greenhouse",
    "board": "dittoliveincorporated",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:divergehealth": {
    "platform": "greenhouse",
    "board": "divergehealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 20,
+   "status": "filtered",
+   "reason": "20 jobs, none in India"
   },
   "greenhouse:dmgevents": {
    "platform": "greenhouse",
    "board": "dmgevents",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 33,
+   "status": "filtered",
+   "reason": "33 jobs, none in India"
   },
   "greenhouse:dnsfilter": {
    "platform": "greenhouse",
    "board": "dnsfilter",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:doctolib": {
    "platform": "greenhouse",
    "board": "doctolib",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:doitintl": {
    "platform": "greenhouse",
    "board": "doitintl",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 41,
+   "status": "filtered",
+   "reason": "41 jobs, none in India"
   },
   "greenhouse:doma": {
    "platform": "greenhouse",
    "board": "doma",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:dominodatalab": {
    "platform": "greenhouse",
    "board": "dominodatalab",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 1,
+   "total": 13,
+   "name": "Domino",
+   "status": "ok"
   },
   "greenhouse:doordash": {
    "platform": "greenhouse",
    "board": "doordash",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:doordashusa": {
    "platform": "greenhouse",
    "board": "doordashusa",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 388,
+   "status": "filtered",
+   "reason": "388 jobs, none in India"
   },
   "greenhouse:doximity": {
    "platform": "greenhouse",
    "board": "doximity",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 14,
+   "status": "filtered",
+   "reason": "14 jobs, none in India"
   },
   "greenhouse:draftea": {
    "platform": "greenhouse",
    "board": "draftea",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dragonflycapital": {
    "platform": "greenhouse",
    "board": "dragonflycapital",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dragos": {
    "platform": "greenhouse",
    "board": "dragos",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 3,
+   "total": 70,
+   "name": "Dragos",
+   "status": "ok"
   },
   "greenhouse:dreamliveprospermgmt": {
    "platform": "greenhouse",
    "board": "dreamliveprospermgmt",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 16,
+   "status": "filtered",
+   "reason": "16 jobs, none in India"
   },
   "greenhouse:dreemhealth": {
    "platform": "greenhouse",
    "board": "dreemhealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:dremio": {
    "platform": "greenhouse",
    "board": "dremio",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 9,
+   "status": "filtered",
+   "reason": "9 jobs, none in India"
   },
   "greenhouse:drift": {
    "platform": "greenhouse",
    "board": "drift",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:drivewealth": {
    "platform": "greenhouse",
    "board": "drivewealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dropzoneai": {
    "platform": "greenhouse",
    "board": "dropzoneai",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 9,
+   "status": "filtered",
+   "reason": "9 jobs, none in India"
   },
   "greenhouse:drweng": {
    "platform": "greenhouse",
    "board": "drweng",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 144,
+   "status": "filtered",
+   "reason": "144 jobs, none in India"
   },
   "greenhouse:duolingo": {
    "platform": "greenhouse",
    "board": "duolingo",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 1,
+   "total": 61,
+   "name": "Duolingo",
+   "status": "ok"
   },
   "greenhouse:duracelllab": {
    "platform": "greenhouse",
    "board": "duracelllab",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:dv01": {
    "platform": "greenhouse",
    "board": "dv01",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:dvtrading": {
    "platform": "greenhouse",
    "board": "dvtrading",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 60,
+   "status": "filtered",
+   "reason": "60 jobs, none in India"
   },
   "greenhouse:dwelo": {
    "platform": "greenhouse",
    "board": "dwelo",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dydx": {
    "platform": "greenhouse",
    "board": "dydx",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dynetherapeutics": {
    "platform": "greenhouse",
    "board": "dynetherapeutics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 17,
+   "status": "filtered",
+   "reason": "17 jobs, none in India"
   },
   "greenhouse:dynotherapeutics": {
    "platform": "greenhouse",
    "board": "dynotherapeutics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:dyopath": {
    "platform": "greenhouse",
    "board": "dyopath",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:eagleslandinghealth": {
    "platform": "greenhouse",
    "board": "eagleslandinghealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 29,
+   "status": "filtered",
+   "reason": "29 jobs, none in India"
   },
   "greenhouse:earli": {
    "platform": "greenhouse",
    "board": "earli",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:earnin": {
    "platform": "greenhouse",
    "board": "earnin",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 7,
+   "total": 33,
+   "name": "EarnIn",
+   "status": "ok"
   },
   "greenhouse:eastharlemtutorialprogram": {
    "platform": "greenhouse",
    "board": "eastharlemtutorialprogram",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 14,
+   "status": "filtered",
+   "reason": "14 jobs, none in India"
   },
   "greenhouse:easygo": {
    "platform": "greenhouse",
    "board": "easygo",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 15,
+   "status": "filtered",
+   "reason": "15 jobs, none in India"
   },
   "greenhouse:ebanx": {
    "platform": "greenhouse",
    "board": "ebanx",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 1,
+   "total": 46,
+   "name": "EBANX",
+   "status": "ok"
   },
   "greenhouse:ebury": {
    "platform": "greenhouse",
    "board": "ebury",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 187,
+   "status": "filtered",
+   "reason": "187 jobs, none in India"
   },
   "greenhouse:echodynecorp": {
    "platform": "greenhouse",
    "board": "echodynecorp",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 2,
+   "total": 75,
+   "name": "Echodyne Corp",
+   "status": "ok"
   },
   "greenhouse:eclinicalsolutions": {
    "platform": "greenhouse",
    "board": "eclinicalsolutions",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 3,
+   "total": 22,
+   "name": "eClinical Solutions",
+   "status": "ok"
   },
   "greenhouse:ecore": {
    "platform": "greenhouse",
    "board": "ecore",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:edged_infrastructure": {
    "platform": "greenhouse",
    "board": "edged_infrastructure",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:edmentum": {
    "platform": "greenhouse",
    "board": "edmentum",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 33,
+   "status": "filtered",
+   "reason": "33 jobs, none in India"
   },
   "greenhouse:edobestsandbox": {
    "platform": "greenhouse",
    "board": "edobestsandbox",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:edx": {
    "platform": "greenhouse",
    "board": "edx",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:egineering": {
    "platform": "greenhouse",
    "board": "egineering",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:eh2": {
    "platform": "greenhouse",
    "board": "eh2",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 14,
+   "status": "filtered",
+   "reason": "14 jobs, none in India"
   },
   "greenhouse:eikontherapeutics": {
    "platform": "greenhouse",
    "board": "eikontherapeutics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 15,
+   "status": "filtered",
+   "reason": "15 jobs, none in India"
   },
   "greenhouse:elastic": {
    "platform": "greenhouse",
    "board": "elastic",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 10,
+   "total": 323,
+   "name": "Elastic",
+   "status": "ok"
   },
   "greenhouse:elationhealth": {
    "platform": "greenhouse",
    "board": "elationhealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 10,
+   "status": "filtered",
+   "reason": "10 jobs, none in India"
   },
   "greenhouse:eleanorhealth": {
    "platform": "greenhouse",
    "board": "eleanorhealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:elegen": {
    "platform": "greenhouse",
    "board": "elegen",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:elementalexcelerator": {
    "platform": "greenhouse",
    "board": "elementalexcelerator",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:eleoshealth": {
    "platform": "greenhouse",
    "board": "eleoshealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 17,
+   "status": "filtered",
+   "reason": "17 jobs, none in India"
   },
   "greenhouse:elevatebio": {
    "platform": "greenhouse",
    "board": "elevatebio",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 11,
+   "status": "filtered",
+   "reason": "11 jobs, none in India"
   },
   "greenhouse:ellevest": {
    "platform": "greenhouse",
    "board": "ellevest",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:emag": {
    "platform": "greenhouse",
    "board": "emag",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 27,
+   "status": "filtered",
+   "reason": "27 jobs, none in India"
   },
   "greenhouse:emoneyadvisor": {
    "platform": "greenhouse",
    "board": "emoneyadvisor",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 12,
+   "status": "filtered",
+   "reason": "12 jobs, none in India"
   },
   "greenhouse:enchargeai36": {
    "platform": "greenhouse",
    "board": "enchargeai36",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
   },
   "greenhouse:endorlabs": {
    "platform": "greenhouse",
    "board": "endorlabs",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 2,
+   "total": 37,
+   "name": "Endor Labs",
+   "status": "ok"
   },
   "greenhouse:endurance": {
    "platform": "greenhouse",
    "board": "endurance",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:energyandenvironmentlab": {
    "platform": "greenhouse",
    "board": "energyandenvironmentlab",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:engieenergyaccess": {
    "platform": "greenhouse",
    "board": "engieenergyaccess",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:engine": {
    "platform": "greenhouse",
    "board": "engine",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 81,
+   "status": "filtered",
+   "reason": "81 jobs, none in India"
   },
   "greenhouse:engineeringatgigs": {
    "platform": "greenhouse",
    "board": "engineeringatgigs",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:engineersgate": {
    "platform": "greenhouse",
    "board": "engineersgate",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 9,
+   "status": "filtered",
+   "reason": "9 jobs, none in India"
   },
   "greenhouse:enigmaio": {
    "platform": "greenhouse",
@@ -15585,268 +15872,339 @@
   "greenhouse:coursehero": {
    "platform": "greenhouse",
    "board": "coursehero",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:covant": {
    "platform": "greenhouse",
    "board": "covant",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:cowswap": {
    "platform": "greenhouse",
    "board": "cowswap",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:crabi": {
    "platform": "greenhouse",
    "board": "crabi",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:craevents": {
    "platform": "greenhouse",
    "board": "craevents",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:cranialtechnologies": {
    "platform": "greenhouse",
    "board": "cranialtechnologies",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 67,
+   "status": "filtered",
+   "reason": "67 jobs, none in India"
   },
   "greenhouse:creatorland": {
    "platform": "greenhouse",
    "board": "creatorland",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:crigroup": {
    "platform": "greenhouse",
    "board": "crigroup",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:criticalinnovations": {
    "platform": "greenhouse",
    "board": "criticalinnovations",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:cruise": {
    "platform": "greenhouse",
    "board": "cruise",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:cypressio": {
    "platform": "greenhouse",
    "board": "cypressio",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:cyware": {
    "platform": "greenhouse",
    "board": "cyware",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:datamilk": {
    "platform": "greenhouse",
    "board": "datamilk",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:datasocietyresearchinstitute": {
    "platform": "greenhouse",
    "board": "datasocietyresearchinstitute",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:dbeconorthamerica": {
    "platform": "greenhouse",
    "board": "dbeconorthamerica",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:ddome": {
    "platform": "greenhouse",
    "board": "ddome",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 23,
+   "status": "filtered",
+   "reason": "23 jobs, none in India"
   },
   "greenhouse:dealpath": {
    "platform": "greenhouse",
    "board": "dealpath",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:deardoc": {
    "platform": "greenhouse",
    "board": "deardoc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:decathlontechnology": {
    "platform": "greenhouse",
    "board": "decathlontechnology",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 66,
+   "status": "filtered",
+   "reason": "66 jobs, none in India"
   },
   "greenhouse:decimainternational": {
    "platform": "greenhouse",
    "board": "decimainternational",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 48,
+   "status": "filtered",
+   "reason": "48 jobs, none in India"
   },
   "greenhouse:degreed": {
    "platform": "greenhouse",
    "board": "degreed",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:depop": {
    "platform": "greenhouse",
    "board": "depop",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:detroitlions": {
    "platform": "greenhouse",
    "board": "detroitlions",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:developmentseed": {
    "platform": "greenhouse",
    "board": "developmentseed",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:digitalextremes": {
    "platform": "greenhouse",
    "board": "digitalextremes",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:digitalocean98": {
    "platform": "greenhouse",
    "board": "digitalocean98",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 16,
+   "total": 115,
+   "name": "DigitalOcean",
+   "status": "ok"
   },
   "greenhouse:digitaloceancitesremotes": {
    "platform": "greenhouse",
    "board": "digitaloceancitesremotes",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:digitalonus": {
    "platform": "greenhouse",
    "board": "digitalonus",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:diracinc": {
    "platform": "greenhouse",
    "board": "diracinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:disco": {
    "platform": "greenhouse",
    "board": "disco",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 5,
+   "total": 51,
+   "name": "DISCO",
+   "status": "ok"
   },
   "greenhouse:dkbcodefactory": {
    "platform": "greenhouse",
    "board": "dkbcodefactory",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
   },
   "greenhouse:donorschoose": {
    "platform": "greenhouse",
    "board": "donorschoose",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:drsquatch": {
    "platform": "greenhouse",
    "board": "drsquatch",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 20,
+   "status": "filtered",
+   "reason": "20 jobs, none in India"
   },
   "greenhouse:duettoresearch": {
    "platform": "greenhouse",
    "board": "duettoresearch",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:duos": {
    "platform": "greenhouse",
    "board": "duos",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:duplicati": {
    "platform": "greenhouse",
    "board": "duplicati",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:dvorakllc": {
    "platform": "greenhouse",
    "board": "dvorakllc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 14,
+   "status": "filtered",
+   "reason": "14 jobs, none in India"
   },
   "greenhouse:e2openllc": {
    "platform": "greenhouse",
    "board": "e2openllc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:easyship": {
    "platform": "greenhouse",
@@ -15862,72 +16220,92 @@
   "greenhouse:econetwork": {
    "platform": "greenhouse",
    "board": "econetwork",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:edgeandnode": {
    "platform": "greenhouse",
    "board": "edgeandnode",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:efuse": {
    "platform": "greenhouse",
    "board": "efuse",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:eightfoldai": {
    "platform": "greenhouse",
    "board": "eightfoldai",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:elementbiosciences": {
    "platform": "greenhouse",
    "board": "elementbiosciences",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 12,
+   "status": "filtered",
+   "reason": "12 jobs, none in India"
   },
   "greenhouse:empower": {
    "platform": "greenhouse",
    "board": "empower",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:enboarder": {
    "platform": "greenhouse",
    "board": "enboarder",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:energicorelimited": {
    "platform": "greenhouse",
    "board": "energicorelimited",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:energyhub": {
    "platform": "greenhouse",
    "board": "energyhub",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 10,
+   "status": "filtered",
+   "reason": "10 jobs, none in India"
   },
   "greenhouse:energysolutions": {
    "platform": "greenhouse",
    "board": "energysolutions",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 9,
+   "status": "filtered",
+   "reason": "9 jobs, none in India"
   },
   "greenhouse:myria": {
    "platform": "greenhouse",
@@ -23939,324 +24317,413 @@
   "greenhouse:couriernewsroom": {
    "platform": "greenhouse",
    "board": "couriernewsroom",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 8,
+   "status": "filtered",
+   "reason": "8 jobs, none in India"
   },
   "greenhouse:courtyardinc": {
    "platform": "greenhouse",
    "board": "courtyardinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:covar": {
    "platform": "greenhouse",
    "board": "covar",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:coveoen": {
    "platform": "greenhouse",
    "board": "coveoen",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 50,
+   "status": "filtered",
+   "reason": "50 jobs, none in India"
   },
   "greenhouse:cpisecurity": {
    "platform": "greenhouse",
    "board": "cpisecurity",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 46,
+   "status": "filtered",
+   "reason": "46 jobs, none in India"
   },
   "greenhouse:cpm": {
    "platform": "greenhouse",
    "board": "cpm",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 11,
+   "status": "filtered",
+   "reason": "11 jobs, none in India"
   },
   "greenhouse:crashplan": {
    "platform": "greenhouse",
    "board": "crashplan",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:creationkingdom": {
    "platform": "greenhouse",
    "board": "creationkingdom",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 12,
+   "status": "filtered",
+   "reason": "12 jobs, none in India"
   },
   "greenhouse:creativex": {
    "platform": "greenhouse",
    "board": "creativex",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:creditas": {
    "platform": "greenhouse",
    "board": "creditas",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:crescendohealth": {
    "platform": "greenhouse",
    "board": "crescendohealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:crescent": {
    "platform": "greenhouse",
    "board": "crescent",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 26,
+   "status": "filtered",
+   "reason": "26 jobs, none in India"
   },
   "greenhouse:crescolabs": {
    "platform": "greenhouse",
    "board": "crescolabs",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 59,
+   "status": "filtered",
+   "reason": "59 jobs, none in India"
   },
   "greenhouse:crestwoodcareers": {
    "platform": "greenhouse",
    "board": "crestwoodcareers",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 77,
+   "status": "filtered",
+   "reason": "77 jobs, none in India"
   },
   "greenhouse:crfamilyofcompanies": {
    "platform": "greenhouse",
    "board": "crfamilyofcompanies",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 53,
+   "status": "filtered",
+   "reason": "53 jobs, none in India"
   },
   "greenhouse:criticalmass": {
    "platform": "greenhouse",
    "board": "criticalmass",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:crossroadshealth": {
    "platform": "greenhouse",
    "board": "crossroadshealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 16,
+   "status": "filtered",
+   "reason": "16 jobs, none in India"
   },
   "greenhouse:crunchbase": {
    "platform": "greenhouse",
    "board": "crunchbase",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:csciconsulting": {
    "platform": "greenhouse",
    "board": "csciconsulting",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 15,
+   "status": "filtered",
+   "reason": "15 jobs, none in India"
   },
   "greenhouse:cssmerge": {
    "platform": "greenhouse",
    "board": "cssmerge",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 301,
+   "status": "filtered",
+   "reason": "301 jobs, none in India"
   },
   "greenhouse:csuglobalfaculty": {
    "platform": "greenhouse",
    "board": "csuglobalfaculty",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:csuglobalstaff": {
    "platform": "greenhouse",
    "board": "csuglobalstaff",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:ctccampusboard": {
    "platform": "greenhouse",
    "board": "ctccampusboard",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:cteph": {
    "platform": "greenhouse",
    "board": "cteph",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 10,
+   "status": "filtered",
+   "reason": "10 jobs, none in India"
   },
   "greenhouse:curative": {
    "platform": "greenhouse",
    "board": "curative",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:cybereason": {
    "platform": "greenhouse",
    "board": "cybereason",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:cybermediatechnologies": {
    "platform": "greenhouse",
    "board": "cybermediatechnologies",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 56,
+   "status": "filtered",
+   "reason": "56 jobs, none in India"
   },
   "greenhouse:cycles": {
    "platform": "greenhouse",
    "board": "cycles",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:cyclicmaterialsinc": {
    "platform": "greenhouse",
    "board": "cyclicmaterialsinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 12,
+   "status": "filtered",
+   "reason": "12 jobs, none in India"
   },
   "greenhouse:cytokinetics": {
    "platform": "greenhouse",
    "board": "cytokinetics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:d2consulting": {
    "platform": "greenhouse",
    "board": "d2consulting",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 27,
+   "status": "filtered",
+   "reason": "27 jobs, none in India"
   },
   "greenhouse:d2l": {
    "platform": "greenhouse",
    "board": "d2l",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 29,
+   "status": "filtered",
+   "reason": "29 jobs, none in India"
   },
   "greenhouse:d3": {
    "platform": "greenhouse",
    "board": "d3",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:daiyafoodsinc": {
    "platform": "greenhouse",
    "board": "daiyafoodsinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:dante": {
    "platform": "greenhouse",
    "board": "dante",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:darkburncreative": {
    "platform": "greenhouse",
    "board": "darkburncreative",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:datacor": {
    "platform": "greenhouse",
    "board": "datacor",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 9,
+   "status": "filtered",
+   "reason": "9 jobs, none in India"
   },
   "greenhouse:dataikujobs": {
    "platform": "greenhouse",
    "board": "dataikujobs",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:datapeople": {
    "platform": "greenhouse",
    "board": "datapeople",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:datasystemsanalystsinc": {
    "platform": "greenhouse",
    "board": "datasystemsanalystsinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 38,
+   "status": "filtered",
+   "reason": "38 jobs, none in India"
   },
   "greenhouse:david": {
    "platform": "greenhouse",
    "board": "david",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:daylightsecurity": {
    "platform": "greenhouse",
    "board": "daylightsecurity",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 34,
+   "status": "filtered",
+   "reason": "34 jobs, none in India"
   },
   "greenhouse:dbtlabsinc": {
    "platform": "greenhouse",
    "board": "dbtlabsinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dcard": {
    "platform": "greenhouse",
    "board": "dcard",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:deborahberkepartners": {
    "platform": "greenhouse",
    "board": "deborahberkepartners",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:deepintent": {
    "platform": "greenhouse",
    "board": "deepintent",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 7,
+   "total": 36,
+   "name": "DeepIntent",
+   "status": "ok"
   },
   "greenhouse:definitivehcindia": {
    "platform": "greenhouse",
@@ -24271,23 +24738,29 @@
   "greenhouse:definiumtherapeutics": {
    "platform": "greenhouse",
    "board": "definiumtherapeutics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
   },
   "greenhouse:defuselabs": {
    "platform": "greenhouse",
    "board": "defuselabs",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:deliveryassociates": {
    "platform": "greenhouse",
    "board": "deliveryassociates",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:demandbase": {
    "platform": "greenhouse",
@@ -24303,709 +24776,902 @@
   "greenhouse:democracydefendersaction": {
    "platform": "greenhouse",
    "board": "democracydefendersaction",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:democracyforward": {
    "platform": "greenhouse",
    "board": "democracyforward",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 9,
+   "status": "filtered",
+   "reason": "9 jobs, none in India"
   },
   "greenhouse:dendreon": {
    "platform": "greenhouse",
    "board": "dendreon",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 8,
+   "status": "filtered",
+   "reason": "8 jobs, none in India"
   },
   "greenhouse:densityai": {
    "platform": "greenhouse",
    "board": "densityai",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 32,
+   "status": "filtered",
+   "reason": "32 jobs, none in India"
   },
   "greenhouse:dental365": {
    "platform": "greenhouse",
    "board": "dental365",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 105,
+   "status": "filtered",
+   "reason": "105 jobs, none in India"
   },
   "greenhouse:dentalxchange": {
    "platform": "greenhouse",
    "board": "dentalxchange",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:denverbroncosteamllc": {
    "platform": "greenhouse",
    "board": "denverbroncosteamllc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:descope": {
    "platform": "greenhouse",
    "board": "descope",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 8,
+   "status": "filtered",
+   "reason": "8 jobs, none in India"
   },
   "greenhouse:desertvista": {
    "platform": "greenhouse",
    "board": "desertvista",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:designbridge": {
    "platform": "greenhouse",
    "board": "designbridge",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 1,
+   "total": 23,
+   "name": "Design Bridge and Partners",
+   "status": "ok"
   },
   "greenhouse:designedconveyorsystems": {
    "platform": "greenhouse",
    "board": "designedconveyorsystems",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 20,
+   "status": "filtered",
+   "reason": "20 jobs, none in India"
   },
   "greenhouse:deterrencedefenseinc": {
    "platform": "greenhouse",
    "board": "deterrencedefenseinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 13,
+   "status": "filtered",
+   "reason": "13 jobs, none in India"
   },
   "greenhouse:devries": {
    "platform": "greenhouse",
    "board": "devries",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:dhigroupinc": {
    "platform": "greenhouse",
    "board": "dhigroupinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:dhpace": {
    "platform": "greenhouse",
    "board": "dhpace",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 416,
+   "status": "filtered",
+   "reason": "416 jobs, none in India"
   },
   "greenhouse:dianthustherapeutics": {
    "platform": "greenhouse",
    "board": "dianthustherapeutics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:digible": {
    "platform": "greenhouse",
    "board": "digible",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:digisecuritysystems": {
    "platform": "greenhouse",
    "board": "digisecuritysystems",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:digitalassetcorp": {
    "platform": "greenhouse",
    "board": "digitalassetcorp",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 13,
+   "status": "filtered",
+   "reason": "13 jobs, none in India"
   },
   "greenhouse:digitalcurrencygroup": {
    "platform": "greenhouse",
    "board": "digitalcurrencygroup",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:digitalreach": {
    "platform": "greenhouse",
    "board": "digitalreach",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:digitaltrends": {
    "platform": "greenhouse",
    "board": "digitaltrends",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:digs": {
    "platform": "greenhouse",
    "board": "digs",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:discoveryeducation": {
    "platform": "greenhouse",
    "board": "discoveryeducation",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:distantjob": {
    "platform": "greenhouse",
    "board": "distantjob",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
   },
   "greenhouse:divcowest": {
    "platform": "greenhouse",
    "board": "divcowest",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:divergent": {
    "platform": "greenhouse",
    "board": "divergent",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 145,
+   "status": "filtered",
+   "reason": "145 jobs, none in India"
   },
   "greenhouse:dkatalislabs": {
    "platform": "greenhouse",
    "board": "dkatalislabs",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 13,
+   "status": "filtered",
+   "reason": "13 jobs, none in India"
   },
   "greenhouse:dlhcorporation": {
    "platform": "greenhouse",
    "board": "dlhcorporation",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 28,
+   "status": "filtered",
+   "reason": "28 jobs, none in India"
   },
   "greenhouse:dlrgroup": {
    "platform": "greenhouse",
    "board": "dlrgroup",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 139,
+   "status": "filtered",
+   "reason": "139 jobs, none in India"
   },
   "greenhouse:dna": {
    "platform": "greenhouse",
    "board": "dna",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:dnli": {
    "platform": "greenhouse",
    "board": "dnli",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:documocareers": {
    "platform": "greenhouse",
    "board": "documocareers",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:dodgshunmedlin": {
    "platform": "greenhouse",
    "board": "dodgshunmedlin",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:dogacademy": {
    "platform": "greenhouse",
    "board": "dogacademy",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:dollarshaveclub": {
    "platform": "greenhouse",
    "board": "dollarshaveclub",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:dolly": {
    "platform": "greenhouse",
    "board": "dolly",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:donorbox": {
    "platform": "greenhouse",
    "board": "donorbox",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:donorschoosestaffandreferrals": {
    "platform": "greenhouse",
    "board": "donorschoosestaffandreferrals",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:doordashaustralia": {
    "platform": "greenhouse",
    "board": "doordashaustralia",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 24,
+   "status": "filtered",
+   "reason": "24 jobs, none in India"
   },
   "greenhouse:doordashcanada": {
    "platform": "greenhouse",
    "board": "doordashcanada",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 35,
+   "status": "filtered",
+   "reason": "35 jobs, none in India"
   },
   "greenhouse:doordashindia": {
    "platform": "greenhouse",
    "board": "doordashindia",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 14,
+   "total": 14,
+   "name": "DoorDash India",
+   "status": "ok"
   },
   "greenhouse:doordashinternational": {
    "platform": "greenhouse",
    "board": "doordashinternational",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 18,
+   "status": "filtered",
+   "reason": "18 jobs, none in India"
   },
   "greenhouse:doordashmexico": {
    "platform": "greenhouse",
    "board": "doordashmexico",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 20,
+   "status": "filtered",
+   "reason": "20 jobs, none in India"
   },
   "greenhouse:dorsia": {
    "platform": "greenhouse",
    "board": "dorsia",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 18,
+   "status": "filtered",
+   "reason": "18 jobs, none in India"
   },
   "greenhouse:dotdotdash": {
    "platform": "greenhouse",
    "board": "dotdotdash",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:dotmatics": {
    "platform": "greenhouse",
    "board": "dotmatics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 35,
+   "status": "filtered",
+   "reason": "35 jobs, none in India"
   },
   "greenhouse:doublegood": {
    "platform": "greenhouse",
    "board": "doublegood",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:doubleverify": {
    "platform": "greenhouse",
    "board": "doubleverify",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:downtownmusic": {
    "platform": "greenhouse",
    "board": "downtownmusic",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:doxim": {
    "platform": "greenhouse",
    "board": "doxim",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:drayerpt": {
    "platform": "greenhouse",
    "board": "drayerpt",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 151,
+   "status": "filtered",
+   "reason": "151 jobs, none in India"
   },
   "greenhouse:dreamboxlearning": {
    "platform": "greenhouse",
    "board": "dreamboxlearning",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:drivewhip": {
    "platform": "greenhouse",
    "board": "drivewhip",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 14,
+   "status": "filtered",
+   "reason": "14 jobs, none in India"
   },
   "greenhouse:drizquierdocharterschools": {
    "platform": "greenhouse",
    "board": "drizquierdocharterschools",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:dropbox": {
    "platform": "greenhouse",
    "board": "dropbox",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 78,
+   "status": "filtered",
+   "reason": "78 jobs, none in India"
   },
   "greenhouse:drwfr": {
    "platform": "greenhouse",
    "board": "drwfr",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:ds2llc": {
    "platform": "greenhouse",
    "board": "ds2llc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:dubber": {
    "platform": "greenhouse",
    "board": "dubber",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:duckworksmillworksolutions": {
    "platform": "greenhouse",
    "board": "duckworksmillworksolutions",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:dudeperfect": {
    "platform": "greenhouse",
    "board": "dudeperfect",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:dunamu": {
    "platform": "greenhouse",
    "board": "dunamu",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dunnhumby": {
    "platform": "greenhouse",
    "board": "dunnhumby",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 5,
+   "total": 34,
+   "name": "dunnhumby",
+   "status": "ok"
   },
   "greenhouse:dxacirca": {
    "platform": "greenhouse",
    "board": "dxacirca",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:dynamisinc": {
    "platform": "greenhouse",
    "board": "dynamisinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 25,
+   "status": "filtered",
+   "reason": "25 jobs, none in India"
   },
   "greenhouse:eaglebusinesscredit": {
    "platform": "greenhouse",
    "board": "eaglebusinesscredit",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:eamesinstitute": {
    "platform": "greenhouse",
    "board": "eamesinstitute",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:eastacademy": {
    "platform": "greenhouse",
    "board": "eastacademy",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:eastsidedermatology": {
    "platform": "greenhouse",
    "board": "eastsidedermatology",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:echo": {
    "platform": "greenhouse",
    "board": "echo",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 33,
+   "status": "filtered",
+   "reason": "33 jobs, none in India"
   },
   "greenhouse:eclipse": {
    "platform": "greenhouse",
    "board": "eclipse",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:ecoatmgazelle": {
    "platform": "greenhouse",
    "board": "ecoatmgazelle",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:ecpcareers": {
    "platform": "greenhouse",
    "board": "ecpcareers",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 440,
+   "status": "filtered",
+   "reason": "440 jobs, none in India"
   },
   "greenhouse:edb": {
    "platform": "greenhouse",
    "board": "edb",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 2,
+   "total": 53,
+   "name": "EDB",
+   "status": "ok"
   },
   "greenhouse:edelmanfinancialenginesllc": {
    "platform": "greenhouse",
    "board": "edelmanfinancialenginesllc",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 1,
+   "total": 45,
+   "name": "Edelman Financial Engines, LLC",
+   "status": "ok"
   },
   "greenhouse:edgewoodpartnersinsurancecenter": {
    "platform": "greenhouse",
    "board": "edgewoodpartnersinsurancecenter",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 25,
+   "status": "filtered",
+   "reason": "25 jobs, none in India"
   },
   "greenhouse:edgile": {
    "platform": "greenhouse",
    "board": "edgile",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:edreports": {
    "platform": "greenhouse",
    "board": "edreports",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:educare": {
    "platform": "greenhouse",
    "board": "educare",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:educate": {
    "platform": "greenhouse",
    "board": "educate",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 12,
+   "status": "filtered",
+   "reason": "12 jobs, none in India"
   },
   "greenhouse:education": {
    "platform": "greenhouse",
    "board": "education",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:effectiveschoolsolutions": {
    "platform": "greenhouse",
    "board": "effectiveschoolsolutions",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 62,
+   "status": "filtered",
+   "reason": "62 jobs, none in India"
   },
   "greenhouse:effectual": {
    "platform": "greenhouse",
    "board": "effectual",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:efficientcomputer": {
    "platform": "greenhouse",
    "board": "efficientcomputer",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 16,
+   "status": "filtered",
+   "reason": "16 jobs, none in India"
   },
   "greenhouse:eigenlabs": {
    "platform": "greenhouse",
    "board": "eigenlabs",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:eko": {
    "platform": "greenhouse",
    "board": "eko",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:electraaero": {
    "platform": "greenhouse",
    "board": "electraaero",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 28,
+   "status": "filtered",
+   "reason": "28 jobs, none in India"
   },
   "greenhouse:electrasteel": {
    "platform": "greenhouse",
    "board": "electrasteel",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:electriphi": {
    "platform": "greenhouse",
    "board": "electriphi",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:electrosoft": {
    "platform": "greenhouse",
    "board": "electrosoft",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 18,
+   "status": "filtered",
+   "reason": "18 jobs, none in India"
   },
   "greenhouse:elephantenergy": {
    "platform": "greenhouse",
    "board": "elephantenergy",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:elevationscreditunion": {
    "platform": "greenhouse",
    "board": "elevationscreditunion",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
   },
   "greenhouse:eleviassociates": {
    "platform": "greenhouse",
    "board": "eleviassociates",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 43,
+   "status": "filtered",
+   "reason": "43 jobs, none in India"
   },
   "greenhouse:eliotcommunityhumanservices": {
    "platform": "greenhouse",
    "board": "eliotcommunityhumanservices",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 210,
+   "status": "filtered",
+   "reason": "210 jobs, none in India"
   },
   "greenhouse:elitedentalpartnersllc": {
    "platform": "greenhouse",
    "board": "elitedentalpartnersllc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 61,
+   "status": "filtered",
+   "reason": "61 jobs, none in India"
   },
   "greenhouse:elitetechnology": {
    "platform": "greenhouse",
    "board": "elitetechnology",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 13,
+   "status": "filtered",
+   "reason": "13 jobs, none in India"
   },
   "greenhouse:elly": {
    "platform": "greenhouse",
    "board": "elly",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:elo": {
    "platform": "greenhouse",
    "board": "elo",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 17,
+   "status": "filtered",
+   "reason": "17 jobs, none in India"
   },
   "greenhouse:eltropyinc": {
    "platform": "greenhouse",
    "board": "eltropyinc",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 1,
+   "total": 4,
+   "name": "Eltropy Inc.",
+   "status": "ok"
   },
   "greenhouse:elwoodtechnologies": {
    "platform": "greenhouse",
    "board": "elwoodtechnologies",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:emarketer": {
    "platform": "greenhouse",
    "board": "emarketer",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 11,
+   "status": "filtered",
+   "reason": "11 jobs, none in India"
   },
   "greenhouse:accompanyhealth": {
    "platform": "greenhouse",
@@ -25082,9 +25748,11 @@
   "greenhouse:encoura": {
    "platform": "greenhouse",
    "board": "encoura",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 10,
+   "status": "filtered",
+   "reason": "10 jobs, none in India"
   },
   "greenhouse:flix": {
    "platform": "greenhouse",
@@ -25313,9 +25981,11 @@
   "greenhouse:enformion": {
    "platform": "greenhouse",
    "board": "enformion",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:bseglobal": {
    "platform": "greenhouse",
@@ -25396,149 +26066,189 @@
   "greenhouse:embrace": {
    "platform": "greenhouse",
    "board": "embrace",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:emergenceai": {
    "platform": "greenhouse",
    "board": "emergenceai",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 6,
+   "total": 18,
+   "name": "Emergence AI",
+   "status": "ok"
   },
   "greenhouse:emergentlabsinc": {
    "platform": "greenhouse",
    "board": "emergentlabsinc",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 13,
+   "total": 22,
+   "name": "Emergent Labs",
+   "status": "ok"
   },
   "greenhouse:emigrantbank": {
    "platform": "greenhouse",
    "board": "emigrantbank",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:emigrantcapital": {
    "platform": "greenhouse",
    "board": "emigrantcapital",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:emotainizioengage": {
    "platform": "greenhouse",
    "board": "emotainizioengage",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 11,
+   "status": "filtered",
+   "reason": "11 jobs, none in India"
   },
   "greenhouse:employerdirecthealthcare": {
    "platform": "greenhouse",
    "board": "employerdirecthealthcare",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 30,
+   "status": "filtered",
+   "reason": "30 jobs, none in India"
   },
   "greenhouse:empowerbrands": {
    "platform": "greenhouse",
    "board": "empowerbrands",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
   },
   "greenhouse:empowerpharmacy": {
    "platform": "greenhouse",
    "board": "empowerpharmacy",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 34,
+   "status": "filtered",
+   "reason": "34 jobs, none in India"
   },
   "greenhouse:enavatecareers": {
    "platform": "greenhouse",
    "board": "enavatecareers",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 9,
+   "status": "filtered",
+   "reason": "9 jobs, none in India"
   },
   "greenhouse:encora10": {
    "platform": "greenhouse",
    "board": "encora10",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 250,
+   "status": "filtered",
+   "reason": "250 jobs, none in India"
   },
   "greenhouse:encorem": {
    "platform": "greenhouse",
    "board": "encorem",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 44,
+   "status": "filtered",
+   "reason": "44 jobs, none in India"
   },
   "greenhouse:endpoint": {
    "platform": "greenhouse",
    "board": "endpoint",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:energizecapital": {
    "platform": "greenhouse",
    "board": "energizecapital",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:energyexemplarllc": {
    "platform": "greenhouse",
    "board": "energyexemplarllc",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 9,
+   "total": 39,
+   "name": "Energy Exemplar",
+   "status": "ok"
   },
   "greenhouse:energyfoundation": {
    "platform": "greenhouse",
    "board": "energyfoundation",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:energyprojectsolutionsllc": {
    "platform": "greenhouse",
    "board": "energyprojectsolutionsllc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 23,
+   "status": "filtered",
+   "reason": "23 jobs, none in India"
   },
   "greenhouse:energysolutionsinternships": {
    "platform": "greenhouse",
    "board": "energysolutionsinternships",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:enforce": {
    "platform": "greenhouse",
    "board": "enforce",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 12,
+   "status": "filtered",
+   "reason": "12 jobs, none in India"
   },
   "greenhouse:engageseniortherapy": {
    "platform": "greenhouse",
    "board": "engageseniortherapy",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 22,
+   "status": "filtered",
+   "reason": "22 jobs, none in India"
   },
   "greenhouse:englishcanada": {
    "platform": "greenhouse",
    "board": "englishcanada",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 30,
+   "status": "filtered",
+   "reason": "30 jobs, none in India"
   },
   "greenhouse:ensafeinc": {
    "platform": "greenhouse",
@@ -38410,135 +39120,170 @@
   "greenhouse:cresteo": {
    "platform": "greenhouse",
    "board": "cresteo",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:criticalmassgroup": {
    "platform": "greenhouse",
    "board": "criticalmassgroup",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:csgconsultants": {
    "platform": "greenhouse",
    "board": "csgconsultants",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:curiholdingsinc": {
    "platform": "greenhouse",
    "board": "curiholdingsinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:current": {
    "platform": "greenhouse",
    "board": "current",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:currentsmanagement": {
    "platform": "greenhouse",
    "board": "currentsmanagement",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:decibelfoundation": {
    "platform": "greenhouse",
    "board": "decibelfoundation",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:discmedicine": {
    "platform": "greenhouse",
    "board": "discmedicine",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 28,
+   "status": "filtered",
+   "reason": "28 jobs, none in India"
   },
   "greenhouse:docnetwork": {
    "platform": "greenhouse",
    "board": "docnetwork",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:docs": {
    "platform": "greenhouse",
    "board": "docs",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:donorschoosefellowship": {
    "platform": "greenhouse",
    "board": "donorschoosefellowship",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:doppel": {
    "platform": "greenhouse",
    "board": "doppel",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 22,
+   "status": "filtered",
+   "reason": "22 jobs, none in India"
   },
   "greenhouse:dscout": {
    "platform": "greenhouse",
    "board": "dscout",
-   "checked": null,
-   "india": 0,
-   "total": 0
+   "checked": "2026-12-21T00:12:02.411Z",
+   "india": 1,
+   "total": 13,
+   "name": "Dscout",
+   "status": "ok"
   },
   "greenhouse:duda": {
    "platform": "greenhouse",
    "board": "duda",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:dynamitegames": {
    "platform": "greenhouse",
    "board": "dynamitegames",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:eclipsetrading": {
    "platform": "greenhouse",
    "board": "eclipsetrading",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 17,
+   "status": "filtered",
+   "reason": "17 jobs, none in India"
   },
   "greenhouse:ejaf": {
    "platform": "greenhouse",
    "board": "ejaf",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:elementalimpact": {
    "platform": "greenhouse",
    "board": "elementalimpact",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:elend": {
    "platform": "greenhouse",
    "board": "elend",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:astspacemobile": {
    "platform": "greenhouse",
@@ -38679,37 +39424,47 @@
   "greenhouse:emplifimonster": {
    "platform": "greenhouse",
    "board": "emplifimonster",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:emporiarevolutionizinghomeenergy": {
    "platform": "greenhouse",
    "board": "emporiarevolutionizinghomeenergy",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:endeavourinspiredinfrastructure": {
    "platform": "greenhouse",
    "board": "endeavourinspiredinfrastructure",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:energage": {
    "platform": "greenhouse",
    "board": "energage",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:energycx": {
    "platform": "greenhouse",
    "board": "energycx",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 11,
+   "status": "filtered",
+   "reason": "11 jobs, none in India"
   },
   "greenhouse:enhesa": {
    "platform": "greenhouse",
@@ -42006,30 +42761,37 @@
   "greenhouse:dmcengineering2024": {
    "platform": "greenhouse",
    "board": "dmcengineering2024",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dmsi": {
    "platform": "greenhouse",
    "board": "dmsi",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:doctorswithoutborders": {
    "platform": "greenhouse",
    "board": "doctorswithoutborders",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:docugami": {
    "platform": "greenhouse",
    "board": "docugami",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:domo": {
    "platform": "greenhouse",
@@ -42045,86 +42807,109 @@
   "greenhouse:dovetail": {
    "platform": "greenhouse",
    "board": "dovetail",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:drbocaraton": {
    "platform": "greenhouse",
    "board": "drbocaraton",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:durable": {
    "platform": "greenhouse",
    "board": "durable",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dustyrobotics": {
    "platform": "greenhouse",
    "board": "dustyrobotics",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:dwelly": {
    "platform": "greenhouse",
    "board": "dwelly",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 22,
+   "status": "filtered",
+   "reason": "22 jobs, none in India"
   },
   "greenhouse:earlymedical": {
    "platform": "greenhouse",
    "board": "earlymedical",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:eclipsyssolutions": {
    "platform": "greenhouse",
    "board": "eclipsyssolutions",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:ecoinc": {
    "platform": "greenhouse",
    "board": "ecoinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:edo": {
    "platform": "greenhouse",
    "board": "edo",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:eleventhhourgames": {
    "platform": "greenhouse",
    "board": "eleventhhourgames",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:elliginthealth": {
    "platform": "greenhouse",
    "board": "elliginthealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:elvahgmbh": {
    "platform": "greenhouse",
    "board": "elvahgmbh",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:aift": {
    "platform": "greenhouse",
@@ -42191,9 +42976,11 @@
   "greenhouse:dfo": {
    "platform": "greenhouse",
    "board": "dfo",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:hoppr": {
    "platform": "greenhouse",
@@ -42331,9 +43118,11 @@
   "greenhouse:digitalbridge": {
    "platform": "greenhouse",
    "board": "digitalbridge",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:lakecountry": {
    "platform": "greenhouse",
@@ -42359,23 +43148,28 @@
   "greenhouse:emplifi": {
    "platform": "greenhouse",
    "board": "emplifi",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 10,
+   "status": "filtered",
+   "reason": "10 jobs, none in India"
   },
   "greenhouse:energybbdo": {
    "platform": "greenhouse",
    "board": "energybbdo",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:engelhart": {
    "platform": "greenhouse",
    "board": "engelhart",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 6,
+   "status": "filtered",
+   "reason": "6 jobs, none in India"
   },
   "greenhouse:enscoaus": {
    "platform": "greenhouse",
@@ -131050,23 +131844,29 @@
   "greenhouse:democracyworks": {
    "platform": "greenhouse",
    "board": "democracyworks",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:devine": {
    "platform": "greenhouse",
    "board": "devine",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 4,
+   "status": "filtered",
+   "reason": "4 jobs, none in India"
   },
   "greenhouse:dialership": {
    "platform": "greenhouse",
    "board": "dialership",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:havenenglish": {
    "platform": "greenhouse",
@@ -131972,177 +132772,223 @@
   "greenhouse:coursemojo": {
    "platform": "greenhouse",
    "board": "coursemojo",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:cppreparatoryschool": {
    "platform": "greenhouse",
    "board": "cppreparatoryschool",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:creditunionofcolorado": {
    "platform": "greenhouse",
    "board": "creditunionofcolorado",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 8,
+   "status": "filtered",
+   "reason": "8 jobs, none in India"
   },
   "greenhouse:crestwoodziprecruiterjobs": {
    "platform": "greenhouse",
    "board": "crestwoodziprecruiterjobs",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 20,
+   "status": "filtered",
+   "reason": "20 jobs, none in India"
   },
   "greenhouse:crowdpharm": {
    "platform": "greenhouse",
    "board": "crowdpharm",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:csgconsultantsbuilding-inspector-i-2": {
    "platform": "greenhouse",
    "board": "csgconsultantsbuilding-inspector-i-2",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:csglinkedinindeed": {
    "platform": "greenhouse",
    "board": "csglinkedinindeed",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:csw": {
    "platform": "greenhouse",
    "board": "csw",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:culthealth": {
    "platform": "greenhouse",
    "board": "culthealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:currentglobal": {
    "platform": "greenhouse",
    "board": "currentglobal",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 2,
+   "status": "filtered",
+   "reason": "2 jobs, none in India"
   },
   "greenhouse:customcomputerspecialists": {
    "platform": "greenhouse",
    "board": "customcomputerspecialists",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 21,
+   "status": "filtered",
+   "reason": "21 jobs, none in India"
   },
   "greenhouse:cuyana": {
    "platform": "greenhouse",
    "board": "cuyana",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:czimaginginstitute": {
    "platform": "greenhouse",
    "board": "czimaginginstitute",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:darkhorseemergency": {
    "platform": "greenhouse",
    "board": "darkhorseemergency",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:davidzwirnergallery": {
    "platform": "greenhouse",
    "board": "davidzwirnergallery",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 5,
+   "status": "filtered",
+   "reason": "5 jobs, none in India"
   },
   "greenhouse:daylight": {
    "platform": "greenhouse",
    "board": "daylight",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:ddbhealth": {
    "platform": "greenhouse",
    "board": "ddbhealth",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:dealerinspire": {
    "platform": "greenhouse",
    "board": "dealerinspire",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:definian": {
    "platform": "greenhouse",
    "board": "definian",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 7,
+   "status": "filtered",
+   "reason": "7 jobs, none in India"
   },
   "greenhouse:delawaretitleloansinc": {
    "platform": "greenhouse",
    "board": "delawaretitleloansinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "empty"
   },
   "greenhouse:deltadentalofnewjerseyinc": {
    "platform": "greenhouse",
    "board": "deltadentalofnewjerseyinc",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 3,
+   "status": "filtered",
+   "reason": "3 jobs, none in India"
   },
   "greenhouse:dermbiont": {
    "platform": "greenhouse",
    "board": "dermbiont",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:designitnorthamerica": {
    "platform": "greenhouse",
    "board": "designitnorthamerica",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 0,
+   "status": "error",
+   "reason": "HTTP 404"
   },
   "greenhouse:detect94": {
    "platform": "greenhouse",
    "board": "detect94",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 1,
+   "status": "filtered",
+   "reason": "1 jobs, none in India"
   },
   "greenhouse:diginnother": {
    "platform": "greenhouse",
    "board": "diginnother",
-   "checked": null,
+   "checked": "2026-12-21T00:12:02.411Z",
    "india": 0,
-   "total": 0
+   "total": 229,
+   "status": "filtered",
+   "reason": "229 jobs, none in India"
   },
   "greenhouse:evolutioncloudservicesevocs": {
    "platform": "greenhouse",
