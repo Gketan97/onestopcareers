@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:12:02.411Z",
+ "generated_at": "2026-12-28T00:35:05.370Z",
  "platforms": {
   "greenhouse": [
    {
@@ -34,6 +34,17 @@
     "india": 46,
     "total": 800,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "Ensono",
+    "s": "ensono",
+    "t": 3,
+    "c": "#334155",
+    "status": "active",
+    "src": "discovered",
+    "india": 41,
+    "total": 86,
+    "checked": "2026-12-28T00:35:05.370Z"
    },
    {
     "n": "InMobi",
@@ -111,6 +122,17 @@
     "india": 27,
     "total": 88,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "Flix",
+    "s": "flix",
+    "t": 3,
+    "c": "#B45309",
+    "status": "active",
+    "src": "discovered",
+    "india": 26,
+    "total": 166,
+    "checked": "2026-12-28T00:35:05.370Z"
    },
    {
     "n": "Celonis",
@@ -201,6 +223,17 @@
     "checked": "2026-12-14T09:21:44.651Z"
    },
    {
+    "n": "Five9",
+    "s": "five9",
+    "t": 3,
+    "c": "#0F766E",
+    "status": "active",
+    "src": "discovered",
+    "india": 17,
+    "total": 96,
+    "checked": "2026-12-28T00:35:05.370Z"
+   },
+   {
     "n": "Roblox",
     "s": "roblox",
     "t": 3,
@@ -232,6 +265,17 @@
     "india": 15,
     "total": 180,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "Fivetran",
+    "s": "fivetran",
+    "t": 3,
+    "c": "#0F766E",
+    "status": "active",
+    "src": "discovered",
+    "india": 15,
+    "total": 170,
+    "checked": "2026-12-28T00:35:05.370Z"
    },
    {
     "n": "Oliver Agency",
@@ -353,6 +397,17 @@
     "india": 11,
     "total": 62,
     "checked": "2026-12-14T09:21:44.651Z"
+   },
+   {
+    "n": "Fresh Prints",
+    "s": "freshprints",
+    "t": 3,
+    "c": "#334155",
+    "status": "active",
+    "src": "discovered",
+    "india": 11,
+    "total": 33,
+    "checked": "2026-12-28T00:35:05.370Z"
    },
    {
     "n": "GoMotive",
@@ -916,6 +971,28 @@
     "checked": "2026-12-14T09:21:44.651Z"
    },
    {
+    "n": "Fanatics Commerce",
+    "s": "fanaticscommerce",
+    "t": 3,
+    "c": "#15803D",
+    "status": "active",
+    "src": "discovered",
+    "india": 5,
+    "total": 206,
+    "checked": "2026-12-28T00:35:05.370Z"
+   },
+   {
+    "n": "FIRY",
+    "s": "firy",
+    "t": 3,
+    "c": "#BE185D",
+    "status": "active",
+    "src": "discovered",
+    "india": 5,
+    "total": 18,
+    "checked": "2026-12-28T00:35:05.370Z"
+   },
+   {
     "n": "InnoPhase IoT",
     "s": "innophaseiot",
     "t": 3,
@@ -1191,6 +1268,17 @@
     "checked": "2026-12-21T00:12:02.411Z"
    },
    {
+    "n": "Flexport",
+    "s": "flexport",
+    "t": 3,
+    "c": "#334155",
+    "status": "active",
+    "src": "discovered",
+    "india": 3,
+    "total": 232,
+    "checked": "2026-12-28T00:35:05.370Z"
+   },
+   {
     "n": "Gather AI",
     "s": "gatherai",
     "t": 3,
@@ -1431,6 +1519,50 @@
     "india": 2,
     "total": 37,
     "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Episode Six US",
+    "s": "episodesixlinkedin",
+    "t": 3,
+    "c": "#0F766E",
+    "status": "active",
+    "src": "discovered",
+    "india": 2,
+    "total": 22,
+    "checked": "2026-12-28T00:35:05.370Z"
+   },
+   {
+    "n": "ePlus Technology, inc.",
+    "s": "eplusinc",
+    "t": 3,
+    "c": "#0F766E",
+    "status": "active",
+    "src": "discovered",
+    "india": 2,
+    "total": 43,
+    "checked": "2026-12-28T00:35:05.370Z"
+   },
+   {
+    "n": "FourKites",
+    "s": "fourkites",
+    "t": 3,
+    "c": "#15803D",
+    "status": "active",
+    "src": "discovered",
+    "india": 2,
+    "total": 13,
+    "checked": "2026-12-28T00:35:05.370Z"
+   },
+   {
+    "n": "Genea",
+    "s": "genea",
+    "t": 3,
+    "c": "#2563EB",
+    "status": "active",
+    "src": "discovered",
+    "india": 2,
+    "total": 12,
+    "checked": "2026-12-28T00:35:05.370Z"
    },
    {
     "n": "Reltio",
@@ -1761,6 +1893,39 @@
     "india": 1,
     "total": 4,
     "checked": "2026-12-21T00:12:02.411Z"
+   },
+   {
+    "n": "Epic Kids Inc.",
+    "s": "epickids",
+    "t": 3,
+    "c": "#BE185D",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 7,
+    "checked": "2026-12-28T00:35:05.370Z"
+   },
+   {
+    "n": "Fastly",
+    "s": "fastly",
+    "t": 3,
+    "c": "#C2410C",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 49,
+    "checked": "2026-12-28T00:35:05.370Z"
+   },
+   {
+    "n": "Fever",
+    "s": "feverup",
+    "t": 3,
+    "c": "#BE185D",
+    "status": "active",
+    "src": "discovered",
+    "india": 1,
+    "total": 572,
+    "checked": "2026-12-28T00:35:05.370Z"
    },
    {
     "n": "Figma",
