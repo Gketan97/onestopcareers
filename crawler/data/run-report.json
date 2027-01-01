@@ -1,21 +1,27 @@
 {
-  "at": "2026-12-31T01:06:59.035Z",
+  "at": "2027-01-01T00:54:45.262Z",
   "mode": "INCREMENTAL",
-  "count": 21737,
-  "previous": 14105,
+  "count": 21413,
+  "previous": 21737,
   "healthy": true,
   "protect": false,
   "problems": [],
   "bySource": {
     "greenhouse": {
-      "companies": 223,
+      "companies": 225,
       "ok": 204,
       "filtered": 17,
       "empty": 1,
-      "error": 1,
-      "jobs": 2463,
-      "received": 19786,
+      "error": 3,
+      "jobs": 2460,
+      "received": 19729,
       "problems": [
+        {
+          "company": "Porter",
+          "slug": "porter",
+          "status": "filtered",
+          "reason": "11 jobs, none in India"
+        },
         {
           "company": "Digit",
           "slug": "digit",
@@ -23,10 +29,10 @@
           "reason": null
         },
         {
-          "company": "Porter",
-          "slug": "porter",
+          "company": "Cloudflare",
+          "slug": "cloudflare",
           "status": "filtered",
-          "reason": "11 jobs, none in India"
+          "reason": "531 jobs, none in India"
         },
         {
           "company": "TCS",
@@ -35,10 +41,10 @@
           "reason": "95 jobs, none in India"
         },
         {
-          "company": "Cloudflare",
-          "slug": "cloudflare",
-          "status": "filtered",
-          "reason": "534 jobs, none in India"
+          "company": "Qualcomm",
+          "slug": "qualcomm",
+          "status": "error",
+          "reason": "HTTP 404"
         },
         {
           "company": "Airtable",
@@ -50,7 +56,7 @@
           "company": "Asana",
           "slug": "asana",
           "status": "filtered",
-          "reason": "117 jobs, none in India"
+          "reason": "116 jobs, none in India"
         },
         {
           "company": "Intercom",
@@ -68,13 +74,7 @@
           "company": "Klaviyo",
           "slug": "klaviyo",
           "status": "filtered",
-          "reason": "111 jobs, none in India"
-        },
-        {
-          "company": "Pinterest",
-          "slug": "pinterest",
-          "status": "filtered",
-          "reason": "135 jobs, none in India"
+          "reason": "112 jobs, none in India"
         },
         {
           "company": "Reddit",
@@ -83,10 +83,22 @@
           "reason": "167 jobs, none in India"
         },
         {
+          "company": "Pinterest",
+          "slug": "pinterest",
+          "status": "filtered",
+          "reason": "135 jobs, none in India"
+        },
+        {
           "company": "Discord",
           "slug": "discord",
           "status": "filtered",
           "reason": "26 jobs, none in India"
+        },
+        {
+          "company": "Myntra",
+          "slug": "myntra",
+          "status": "error",
+          "reason": "HTTP 404"
         },
         {
           "company": "Sporty Group",
@@ -95,8 +107,8 @@
           "reason": "35 jobs, none in India"
         },
         {
-          "company": "Ocrolus",
-          "slug": "ocrolusinc",
+          "company": "Anchanto",
+          "slug": "anchanto",
           "status": "error",
           "reason": "HTTP 404"
         },
@@ -116,7 +128,7 @@
           "company": "Atlas HXM",
           "slug": "atlasxhm",
           "status": "filtered",
-          "reason": "8 jobs, none in India"
+          "reason": "7 jobs, none in India"
         },
         {
           "company": "Bugcrowd",
@@ -133,19 +145,31 @@
       ]
     },
     "lever": {
-      "companies": 55,
+      "companies": 57,
       "ok": 54,
       "filtered": 1,
       "empty": 0,
-      "error": 0,
-      "jobs": 2281,
-      "received": 6469,
+      "error": 2,
+      "jobs": 2298,
+      "received": 6550,
       "problems": [
+        {
+          "company": "Upstox",
+          "slug": "upstox",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
         {
           "company": "Xsolla",
           "slug": "xsolla",
           "status": "filtered",
           "reason": "176 jobs, none in India"
+        },
+        {
+          "company": "Sprinto",
+          "slug": "sprinto",
+          "status": "error",
+          "reason": "HTTP 404"
         }
       ]
     },
@@ -155,14 +179,14 @@
       "filtered": 13,
       "empty": 4,
       "error": 0,
-      "jobs": 746,
-      "received": 7612,
+      "jobs": 740,
+      "received": 7603,
       "problems": [
         {
-          "company": "Vercel",
-          "slug": "vercel",
-          "status": "empty",
-          "reason": null
+          "company": "Linear",
+          "slug": "linear",
+          "status": "filtered",
+          "reason": "31 jobs, none in India"
         },
         {
           "company": "Navi",
@@ -171,10 +195,10 @@
           "reason": "5 jobs, none in India"
         },
         {
-          "company": "Linear",
-          "slug": "linear",
-          "status": "filtered",
-          "reason": "31 jobs, none in India"
+          "company": "Vercel",
+          "slug": "vercel",
+          "status": "empty",
+          "reason": null
         },
         {
           "company": "Loom",
@@ -186,13 +210,13 @@
           "company": "Ramp",
           "slug": "ramp",
           "status": "filtered",
-          "reason": "176 jobs, none in India"
+          "reason": "175 jobs, none in India"
         },
         {
           "company": "Perplexity",
           "slug": "perplexity",
           "status": "filtered",
-          "reason": "152 jobs, none in India"
+          "reason": "155 jobs, none in India"
         },
         {
           "company": "Neon",
@@ -258,7 +282,7 @@
           "company": "Trm Labs",
           "slug": "trm-labs",
           "status": "filtered",
-          "reason": "77 jobs, none in India"
+          "reason": "79 jobs, none in India"
         }
       ]
     },
@@ -272,8 +296,8 @@
       "received": 487,
       "problems": [
         {
-          "company": "Exotel",
-          "slug": "exotel",
+          "company": "Zoho",
+          "slug": "zoho",
           "status": "empty",
           "reason": null
         },
@@ -284,8 +308,8 @@
           "reason": null
         },
         {
-          "company": "Zoho",
-          "slug": "zoho",
+          "company": "Exotel",
+          "slug": "exotel",
           "status": "empty",
           "reason": null
         }
@@ -297,18 +321,18 @@
       "filtered": 3,
       "empty": 5,
       "error": 0,
-      "jobs": 5500,
-      "received": 5682,
+      "jobs": 5508,
+      "received": 5689,
       "problems": [
         {
-          "company": "Booking.com",
-          "slug": "Booking",
+          "company": "Zalando",
+          "slug": "Zalando",
           "status": "empty",
           "reason": null
         },
         {
-          "company": "Zalando",
-          "slug": "Zalando",
+          "company": "Booking.com",
+          "slug": "Booking",
           "status": "empty",
           "reason": null
         },
@@ -351,31 +375,73 @@
       ]
     },
     "eightfold": {
-      "companies": 11,
+      "companies": 13,
       "ok": 10,
       "filtered": 0,
       "empty": 0,
-      "error": 1,
-      "jobs": 1207,
-      "received": 1211,
+      "error": 3,
+      "jobs": 1030,
+      "received": 1035,
       "problems": [
+        {
+          "company": "American Express",
+          "slug": "aexp.eightfold.ai",
+          "status": "error",
+          "reason": "HTTP 404"
+        },
         {
           "company": "Wells Fargo",
           "slug": "wellsfargo.eightfold.ai",
           "status": "error",
           "reason": "HTTP 403"
+        },
+        {
+          "company": "NTT DATA",
+          "slug": "nttdata.eightfold.ai",
+          "status": "error",
+          "reason": "HTTP 404"
         }
       ]
     },
     "workday": {
-      "companies": 558,
-      "ok": 534,
-      "filtered": 22,
+      "companies": 563,
+      "ok": 530,
+      "filtered": 26,
       "empty": 1,
-      "error": 1,
-      "jobs": 21117,
-      "received": 98425,
+      "error": 6,
+      "jobs": 21046,
+      "received": 98260,
       "problems": [
+        {
+          "company": "KPMG India",
+          "slug": "KPMG India",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "Texas Instruments",
+          "slug": "Texas Instruments",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "SAP",
+          "slug": "SAP",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "Expedia Group",
+          "slug": "Expedia Group",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
+        {
+          "company": "Zelis",
+          "slug": "Zelis",
+          "status": "error",
+          "reason": "HTTP 422"
+        },
         {
           "company": "Icon",
           "slug": "icon.wd3.myworkdayjobs.com/broadbean_external",
@@ -404,7 +470,7 @@
           "company": "Allstate",
           "slug": "allstate.wd5.myworkdayjobs.com/allstate_careers",
           "status": "filtered",
-          "reason": "358 jobs, none in India"
+          "reason": "357 jobs, none in India"
         },
         {
           "company": "Sandvik",
@@ -416,7 +482,7 @@
           "company": "Saabgroup",
           "slug": "saabgroup.wd116.myworkdayjobs.com/Saab_careers",
           "status": "filtered",
-          "reason": "811 jobs, none in India"
+          "reason": "807 jobs, none in India"
         },
         {
           "company": "Talentmanagementsolution",
@@ -428,7 +494,13 @@
           "company": "Unhcr",
           "slug": "unhcr.wd3.myworkdayjobs.com/formerstaff",
           "status": "filtered",
-          "reason": "129 jobs, none in India"
+          "reason": "116 jobs, none in India"
+        },
+        {
+          "company": "Airproducts",
+          "slug": "airproducts.wd5.myworkdayjobs.com/AP0001",
+          "status": "filtered",
+          "reason": "413 jobs, none in India"
         },
         {
           "company": "Boeing",
@@ -437,22 +509,28 @@
           "reason": "6 jobs, none in India"
         },
         {
+          "company": "Safeguardglobal",
+          "slug": "safeguardglobal.wd3.myworkdayjobs.com/External_Careers",
+          "status": "filtered",
+          "reason": "13 jobs, none in India"
+        },
+        {
           "company": "Sunlife",
           "slug": "sunlife.wd3.myworkdayjobs.com/Experienced-Jobs",
           "status": "filtered",
-          "reason": "232 jobs, none in India"
+          "reason": "229 jobs, none in India"
         },
         {
           "company": "Sunlife",
           "slug": "sunlife.wd3.myworkdayjobs.com/Experienced",
           "status": "filtered",
-          "reason": "206 jobs, none in India"
+          "reason": "203 jobs, none in India"
         },
         {
           "company": "Telastra",
           "slug": "telstra.wd3.myworkdayjobs.com/Telstra_Careers",
           "status": "filtered",
-          "reason": "54 jobs, none in India"
+          "reason": "99 jobs, none in India"
         },
         {
           "company": "Unhcr",
@@ -467,16 +545,22 @@
           "reason": "10 jobs, none in India"
         },
         {
+          "company": "Astrazeneca",
+          "slug": "astrazeneca.wd3.myworkdayjobs.com/Alexion",
+          "status": "filtered",
+          "reason": "81 jobs, none in India"
+        },
+        {
           "company": "Cbh",
           "slug": "cbh.wd12.myworkdayjobs.com/CherryBekaert",
           "status": "filtered",
-          "reason": "148 jobs, none in India"
+          "reason": "52 jobs, none in India"
         },
         {
           "company": "Mckesson",
           "slug": "mckesson.wd3.myworkdayjobs.com/external_careers",
           "status": "filtered",
-          "reason": "709 jobs, none in India"
+          "reason": "704 jobs, none in India"
         },
         {
           "company": "Monotype",
@@ -491,6 +575,12 @@
           "reason": "26 jobs, none in India"
         },
         {
+          "company": "Pfizer",
+          "slug": "pfizer.wd1.myworkdayjobs.com/internaljobs",
+          "status": "filtered",
+          "reason": "222 jobs, none in India"
+        },
+        {
           "company": "Sandvik",
           "slug": "sandvik.wd3.myworkdayjobs.com/sigmatek-jobs",
           "status": "filtered",
@@ -500,7 +590,7 @@
           "company": "SciPlay",
           "slug": "lnw.wd5.myworkdayjobs.com/SciPlayExternalCareersSite",
           "status": "filtered",
-          "reason": "11 jobs, none in India"
+          "reason": "10 jobs, none in India"
         },
         {
           "company": "Spectris",
@@ -555,8 +645,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 440,
-      "received": 8100,
+      "jobs": 397,
+      "received": 8000,
       "problems": []
     },
     "phenom": {
@@ -565,8 +655,8 @@
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 124,
-      "received": 1133,
+      "jobs": 118,
+      "received": 1129,
       "problems": []
     },
     "avature": {
@@ -592,24 +682,24 @@
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 1976,
-      "received": 1976,
+      "jobs": 1978,
+      "received": 1978,
       "problems": []
     },
     "jibe": {
       "companies": 1,
       "ok": 0,
       "filtered": 0,
-      "empty": 1,
-      "error": 0,
+      "empty": 0,
+      "error": 1,
       "jobs": 0,
       "received": 0,
       "problems": [
         {
           "company": "ZS Associates",
           "slug": "jobs.zs.com",
-          "status": "empty",
-          "reason": null
+          "status": "error",
+          "reason": "HTTP 404"
         }
       ]
     },
@@ -619,19 +709,12 @@
       "filtered": 0,
       "empty": 0,
       "error": 0,
-      "jobs": 3232,
-      "received": 171938,
+      "jobs": 3240,
+      "received": 171750,
       "problems": []
     }
   },
   "parked": [
-    {
-      "method": "greenhouse",
-      "company": "Qualcomm",
-      "slug": "qualcomm",
-      "error": "HTTP 404",
-      "failures": 10
-    },
     {
       "method": "greenhouse",
       "company": "Coursera",
@@ -641,29 +724,8 @@
     },
     {
       "method": "greenhouse",
-      "company": "Myntra",
-      "slug": "myntra",
-      "error": "HTTP 404",
-      "failures": 6
-    },
-    {
-      "method": "greenhouse",
-      "company": "Anchanto",
-      "slug": "anchanto",
-      "error": "HTTP 404",
-      "failures": 6
-    },
-    {
-      "method": "lever",
-      "company": "Upstox",
-      "slug": "upstox",
-      "error": "HTTP 404",
-      "failures": 6
-    },
-    {
-      "method": "lever",
-      "company": "Sprinto",
-      "slug": "sprinto",
+      "company": "Ocrolus",
+      "slug": "ocrolusinc",
       "error": "HTTP 404",
       "failures": 6
     },
@@ -673,48 +735,6 @@
       "slug": "raycast",
       "error": "HTTP 404",
       "failures": 5
-    },
-    {
-      "method": "eightfold",
-      "company": "American Express",
-      "slug": "aexp.eightfold.ai",
-      "error": "HTTP 404",
-      "failures": 10
-    },
-    {
-      "method": "eightfold",
-      "company": "NTT DATA",
-      "slug": "nttdata.eightfold.ai",
-      "error": "HTTP 404",
-      "failures": 6
-    },
-    {
-      "method": "workday",
-      "company": "SAP",
-      "slug": "SAP",
-      "error": "HTTP 422",
-      "failures": 10
-    },
-    {
-      "method": "workday",
-      "company": "KPMG India",
-      "slug": "KPMG India",
-      "error": "HTTP 422",
-      "failures": 10
-    },
-    {
-      "method": "workday",
-      "company": "Texas Instruments",
-      "slug": "Texas Instruments",
-      "error": "HTTP 422",
-      "failures": 10
-    },
-    {
-      "method": "workday",
-      "company": "Zelis",
-      "slug": "Zelis",
-      "error": "HTTP 422",
-      "failures": 6
     }
   ]
 }
